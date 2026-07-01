@@ -1,0 +1,180 @@
+{
+  "id": "paneer",
+  "slug": "paneer",
+  "name": "Paneer",
+  "scientificName": "Acid-coagulated milk solid (no specific binomial — a dairy product, not an organism)",
+  "nova": 3,
+  "icon": "🧀",
+  "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&auto=format&fit=crop",
+  "origin": "Indian subcontinent; possibly introduced/popularized via Persian and Central Asian culinary influence, widely established by the medieval period",
+  "category": "Milk & Dairy",
+  "subcategory": "dairy_fermented",
+  "overview": "Paneer is a NOVA 3 fresh, unripened dairy product made by acid-coagulating hot milk — distinct from rennet-coagulated cheeses because it uses food acid (citric/lactic/tartaric acid or sour whey) rather than enzymatic coagulation, and is not aged or fermented after formation. Only 2 ingredients: milk and a food-grade acid/acidulant. Central to North Indian vegetarian cuisine as a primary protein source.",
+  "nutrition": {
+    "moisture": 55,
+    "protein": 18,
+    "fat": 20,
+    "ash": 1.5,
+    "fibre": 0,
+    "carbs": 5.5
+  },
+  "labValues": {
+    "moisture": 55,
+    "protein": 18,
+    "fat": 20,
+    "ash": 1.5,
+    "fibre": 0,
+    "carbs": 5.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 70% (FSSAI standard for paneer)",
+      "unit": "%",
+      "principle": "Higher moisture reduces shelf life and is sometimes manipulated to increase yield fraudulently; controlled pressing time/weight determines final moisture",
+      "method": "Air oven method (102°C to constant weight, AOAC 926.08)",
+      "typical": "50–60% (commercial paneer)"
+    },
+    {
+      "name": "Fat Content",
+      "fssai": "Min 50% of dry matter (i.e., roughly proportional to milk fat used)",
+      "unit": "% of dry matter",
+      "principle": "Reflects the fat content of milk used; directly affects texture, mouthfeel, and frying behavior (paneer tikka/paneer butter masala applications)",
+      "method": "Gerber method or Soxhlet extraction (after moisture removal)",
+      "typical": "Min 50% of dry matter (cow milk paneer); higher for buffalo milk paneer"
+    },
+    {
+      "name": "Titratable Acidity",
+      "fssai": "Not strictly limited but monitored for freshness",
+      "unit": "% lactic acid equivalent",
+      "principle": "Fresh paneer should have low residual acidity from the coagulation acid; rising acidity over storage indicates microbial spoilage onset",
+      "method": "Titration with 0.1N NaOH, phenolphthalein endpoint",
+      "typical": "0.1–0.3% (fresh); rising values indicate spoilage progression"
+    },
+    {
+      "name": "Coagulation Temperature & pH",
+      "fssai": "Not a labelled standard but a critical process parameter",
+      "unit": "°C / pH units",
+      "principle": "Coagulation must occur at 70–80°C and pH ~5.0–5.3 (casein isoelectric point) for optimal curd formation, yield, and texture",
+      "method": "In-process thermometer and pH meter monitoring during manufacture",
+      "typical": "70–80°C, pH 5.0–5.3 at coagulation point"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Milk Standardization",
+      "icon": "🥛",
+      "specs": {
+        "Fat Target": "5–6% (high-fat milk preferred for better yield/texture)",
+        "SNF Target": "9% min",
+        "Equipment": "Cream separator/standardization tank"
+      },
+      "description": "Adjustment of milk fat content — paneer yield and texture are strongly influenced by source milk fat percentage, with buffalo milk (higher fat) traditionally preferred for better-textured paneer",
+      "defects": "Low-fat milk → crumbly, lower-yield paneer; excessively high fat → softer, harder-to-handle curd",
+      "fssaiImpact": "Milk quality at intake is the foundational quality determinant"
+    },
+    {
+      "step": "Pasteurization",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "HTST 72°C/15 sec, or batch heating to 90°C briefly before coagulation",
+        "Purpose": "Destroy pathogens and spoilage organisms in source milk before paneer-making"
+      },
+      "description": "Thermal treatment of milk to ensure microbiological safety before the coagulation step",
+      "defects": "Insufficient heat treatment → pathogens (Listeria, E. coli) carried into final product",
+      "fssaiImpact": "Mandatory food-safety control point — paneer made from unpasteurized milk carries materially higher pathogen risk given its short, unripened nature"
+    },
+    {
+      "step": "Heating & Coagulation",
+      "icon": "🔥",
+      "specs": {
+        "Temp": "Heat milk to 80–90°C, then add coagulant at 70–80°C",
+        "Coagulant": "Citric acid (1–2% solution), lactic acid, or sour whey/buttermilk, added slowly with gentle stirring",
+        "Target pH": "5.0–5.3 (casein isoelectric point)"
+      },
+      "description": "Hot milk is acidified to the casein isoelectric point, causing the milk proteins to coagulate into curd while whey separates as a liquid by-product",
+      "defects": "Coagulating at too high/low temperature or pH → poor curd formation, excessive whey loss, low yield, or grainy texture",
+      "fssaiImpact": "This step's precision determines both yield (commercial viability) and final texture quality — the single most technically critical step in paneer manufacture"
+    },
+    {
+      "step": "Draining & Pressing",
+      "icon": "⚙️",
+      "specs": {
+        "Draining": "Curd collected in muslin cloth, whey drained by gravity",
+        "Pressing": "Light weight applied for 15–30 minutes to expel residual whey and form a cohesive block",
+        "Target Moisture": "50–60% in final pressed block"
+      },
+      "description": "The coagulated curd is drained of whey and lightly pressed to form a firm, sliceable block while retaining enough moisture for soft texture",
+      "defects": "Over-pressing → dry, crumbly, low-yield paneer; under-pressing → excess moisture, shorter shelf life, soft/mushy texture",
+      "fssaiImpact": "Pressing time/weight directly determines the final moisture content relevant to the FSSAI 70% moisture ceiling"
+    },
+    {
+      "step": "Cooling & Cutting",
+      "icon": "❄️",
+      "specs": {
+        "Cooling": "Chilled water immersion immediately after pressing (cools block, firms texture)",
+        "Cutting": "Cut into standard blocks/cubes for retail or bulk packaging"
+      },
+      "description": "Rapid cooling in chilled water firms the paneer block and halts further moisture loss, after which it is portioned",
+      "defects": "Slow cooling → continued moisture loss and softer, less cohesive texture",
+      "fssaiImpact": "Rapid cooling also limits the window for microbial growth immediately post-formation, when the product is still warm and vulnerable"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Vacuum-sealed pouches (commercial) or water-immersion tubs (fresh/local)",
+        "Shelf Life": "3–5 days (refrigerated, fresh); 2–3 months (vacuum-packed, refrigerated); 3–6 months (frozen)",
+        "Storage Temp": "4°C refrigerated / -18°C frozen"
+      },
+      "description": "Final packaging under refrigerated or frozen conditions to maximize shelf life of this high-moisture, minimally preserved product",
+      "defects": "Inadequate refrigeration → rapid souring and pathogen growth risk; poor seal integrity → contamination, dehydration of surface",
+      "fssaiImpact": "Label must declare: FSSAI license, MFG/EXP date, storage instructions ('keep refrigerated') given the genuine perishability and Listeria-relevant risk profile"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Staphylococcus aureus (post-process handling contamination)",
+      "Listeria monocytogenes (soft, high-moisture, unripened dairy product — genuine risk category)",
+      "E. coli (if source milk inadequately pasteurized)"
+    ],
+    "spoilage": [
+      "Lactic acid bacteria (natural, causes gradual souring)",
+      "Yeasts and molds (surface growth in warm/humid storage)",
+      "Pseudomonas spp. (slime formation, off-odor in refrigerated storage if hygiene is poor)"
+    ],
+    "storage": "4°C refrigerated, submerged in water or vacuum-sealed, consume within 3–5 days fresh; frozen paneer (blanched/treated) can extend to 3–6 months with some texture change. Paneer is in the same general risk category as soft cheeses for Listeria — a genuine concern for at-risk groups (pregnant women, elderly, immunocompromised) if hygiene during production/storage is inadequate."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Starch addition (to increase weight/yield fraudulently)",
+      "detection": "Iodine test — blue-black color confirms starch presence; should be completely absent in pure paneer",
+      "health": "Economic fraud; misrepresents nutritional composition (dilutes protein content per gram sold)"
+    },
+    {
+      "adulterant": "Detergent/synthetic milk used in the source milk before paneer-making (a known broader dairy adulteration risk, not paneer-specific)",
+      "detection": "Detergent test (shake test producing excessive lather); pH abnormalities; taste/odor anomalies",
+      "health": "Detergent residues are gastrointestinal irritants and indicate use of adulterated source milk, a serious food-safety violation"
+    },
+    {
+      "adulterant": "Use of skim milk powder reconstituted with vegetable fat instead of whole milk (vanaspati-paneer)",
+      "detection": "Fat composition analysis (GC fatty acid profile would show vegetable fat sterol patterns rather than milk fat sterols); Baudouin test for sesame marker if vanaspati specifically used",
+      "health": "Trans-fat exposure risk if vanaspati is used; economic fraud since the product is not genuine dairy paneer"
+    }
+  ],
+  "storage": "4°C refrigerated / frozen",
+  "shelfLife": "3–5 days (fresh); 6 months (frozen)",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — A.11.04 Paneer/Chhana standard: Min fat 50% of dry matter (cow milk basis), Max moisture 70%. Starch must be absent (tested via iodine test). FSS (Labelling & Display) Regulations 2020 — refrigeration storage instructions mandatory given perishability.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

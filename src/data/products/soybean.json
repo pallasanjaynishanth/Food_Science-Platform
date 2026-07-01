@@ -1,0 +1,172 @@
+{
+  "id": "soybean",
+  "slug": "soybean",
+  "name": "Soybean (Whole)",
+  "scientificName": "Glycine max (L.) Merr.",
+  "nova": 1,
+  "icon": "🫘",
+  "image": "https://images.unsplash.com/photo-1605197584547-7df56172ab16?w=600&auto=format&fit=crop",
+  "origin": "Northeast China (domesticated from wild Glycine soja); introduced to India relatively recently in agricultural terms (significant commercial cultivation expanding from the mid-20th century), now concentrated heavily in Madhya Pradesh and Maharashtra, which together produce the large majority of India's soybean crop",
+  "category": "Pulses & Legumes",
+  "subcategory": null,
+  "overview": "Soybean is a NOVA 1 legume, harvested and dried with no substances added. It is nutritionally distinctive among common legumes for its unusually high and complete protein content (containing all essential amino acids, unlike most plant proteins which are limiting in one or more), and its substantial oil content — properties that make it simultaneously a major protein-crop and the dominant raw material for one of the world's most widely used vegetable oils. Raw soybean also contains several anti-nutritional factors (notably trypsin inhibitors and lectins) that necessitate proper heat treatment before the bean or its protein products are nutritionally usable, a genuinely important processing consideration distinct from most other common legumes.",
+  "nutrition": {
+    "moisture": 8,
+    "protein": 36,
+    "fat": 19.5,
+    "ash": 4.6,
+    "fibre": 9.3,
+    "carbs": 22.6
+  },
+  "labValues": {
+    "moisture": 8,
+    "protein": 36,
+    "fat": 19.5,
+    "ash": 4.6,
+    "fibre": 9.3,
+    "carbs": 22.6
+  },
+  "qualityParameters": [
+    {
+      "name": "Trypsin Inhibitor Activity (TIA)",
+      "fssai": "Not specifically capped under a single FSSAI number, though adequate heat-processing is implicitly required for safe consumption and is a recognized food-science quality benchmark",
+      "unit": "TIU/mg (trypsin inhibitor units per mg)",
+      "principle": "Raw soybean contains trypsin inhibitors that block the digestive enzyme trypsin, significantly reducing protein digestibility and bioavailability if the bean/derived product is not adequately heat-treated — this is a genuinely important, often underappreciated processing consideration distinct from most other legumes, which generally don't carry this specific anti-nutritional concern at meaningful levels",
+      "method": "Standardized enzymatic inhibition assay (AOCS Ba 12-75 or equivalent)",
+      "typical": "Raw soybean: high TIA; properly heat-processed (toasted/cooked) soybean meal: TIA reduced to a small fraction of raw levels, the standard benchmark for adequate processing in animal feed and food-grade soy protein manufacturing"
+    },
+    {
+      "name": "Oil Content",
+      "fssai": "Not regulated as a mandatory limit for whole soybean; relevant for processing-grade selection",
+      "unit": "%",
+      "principle": "Oil content (typically 18-20%) is what makes soybean simultaneously a major protein crop and the dominant raw material for soybean oil — extraction economics depend significantly on this parameter",
+      "method": "Soxhlet extraction (AOAC 945.16) or NMR-based rapid testing",
+      "typical": "18–20% (good oil-yielding varieties)"
+    },
+    {
+      "name": "Protein Content",
+      "fssai": "Not regulated as a mandatory limit; key compositional/quality indicator",
+      "unit": "%",
+      "principle": "Soybean's protein content (typically 36-40%, notably high among common food crops) combined with its complete essential amino acid profile is the basis for its major dietary and industrial importance, from tofu/soy milk to textured vegetable protein and animal feed",
+      "method": "Kjeldahl method (AOAC 979.09) with appropriate nitrogen-to-protein conversion factor",
+      "typical": "36–40%"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 10–12% for safe storage (general legume storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability and mold/aflatoxin risk; relevant for both food-grade and oil-extraction-grade soybean storage",
+      "method": "Air oven method",
+      "typical": "8–10% (well-dried, properly stored soybean)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🫘",
+      "specs": {
+        "Maturity Indicator": "Pod and leaf color change (yellowing/browning) and moisture content reaching the target harvest range, typically 13–15% for combine harvesting",
+        "Equipment": "Combine harvester (predominant for commercial-scale cultivation)"
+      },
+      "description": "Mechanical harvesting once the crop reaches physiological maturity and an appropriate moisture level for efficient threshing without excessive seed damage",
+      "defects": "Harvesting too wet → inefficient threshing and increased drying burden; harvesting too dry → increased seed cracking/damage during mechanical harvesting",
+      "fssaiImpact": "Harvest moisture management directly affects both immediate seed quality and subsequent storage stability"
+    },
+    {
+      "step": "Drying & Cleaning",
+      "icon": "☀️",
+      "specs": {
+        "Target Moisture": "10–12% for safe storage",
+        "Method": "Natural field drying supplemented by mechanical drying as needed; cleaning via screens/aspirators to remove pods, stems, and foreign matter",
+        "Equipment": "Grain dryers, cleaning screens, aspiration channels"
+      },
+      "description": "Reducing moisture to a storage-stable level and removing foreign plant matter and damaged seeds before storage or processing",
+      "defects": "Inadequate drying → elevated mold/aflatoxin risk during storage; inadequate cleaning → foreign matter affecting downstream processing quality",
+      "fssaiImpact": "Proper drying is the primary control point against aflatoxin development during storage, paralleling the same concern documented for groundnut"
+    },
+    {
+      "step": "Cleaning & Grading (for Food-Grade Use)",
+      "icon": "⚖️",
+      "specs": {
+        "Equipment": "Optical color sorters, size graders, density separators",
+        "Criteria": "Removal of damaged/discolored/foreign material, size/quality classification for food-grade versus feed-grade or oil-extraction-grade material"
+      },
+      "description": "Sorting into appropriate quality/use-grade categories, with food-grade soybean (destined for tofu, soy milk, edamame-type uses) requiring more stringent quality screening than oil-extraction or animal-feed-grade material",
+      "defects": "Inadequate grading → quality-inappropriate material entering food-grade processing streams",
+      "fssaiImpact": "Food-grade versus industrial/feed-grade classification affects which downstream regulatory standards apply"
+    },
+    {
+      "step": "Heat Treatment (Toasting/Cooking — Critical for Food/Feed Use)",
+      "icon": "🔥",
+      "specs": {
+        "Method": "Dry toasting or steam treatment (typically 100–110°C for a controlled duration) specifically to inactivate trypsin inhibitors and other anti-nutritional factors",
+        "Purpose": "Reduce trypsin inhibitor activity to acceptable levels, dramatically improving protein digestibility/bioavailability",
+        "Critical Parameter": "Adequate but not excessive heat treatment — under-treatment leaves anti-nutritional factors active, while over-treatment damages protein quality (reduces lysine availability through Maillard-type reactions)"
+      },
+      "description": "This is the single most distinctive and important processing step for soybean among common legumes — unlike most pulses which are nutritionally adequate after simple cooking, soybean's trypsin inhibitor content specifically requires this more deliberate heat-treatment step to be properly nutritionally available, whether for direct food use, soy protein product manufacture, or animal feed",
+      "defects": "Under-toasting → significant residual trypsin inhibitor activity, reduced protein digestibility despite normal-appearing product; over-toasting → protein quality damage from excessive heat exposure",
+      "fssaiImpact": "This step's adequacy is the primary determinant of whether soy-based protein products deliver their expected nutritional value — a distinctive quality-control consideration specific to this legume"
+    },
+    {
+      "step": "Further Processing (Oil Extraction or Food Product Manufacture, where applicable)",
+      "icon": "🏭",
+      "specs": {
+        "Oil Route": "Solvent extraction (hexane) similar in principle to other oilseeds, yielding soybean oil + defatted soybean meal (a major global animal feed protein source)",
+        "Food Product Route": "Soaking, grinding, and further processing into tofu, soy milk, tempeh, or other soy-based foods, each with distinct downstream processing parameters"
+      },
+      "description": "Soybean's dual major economic role — as an oil crop and as a protein source for both direct food products and animal feed — means downstream processing diverges significantly depending on intended end use, though the upstream harvesting/drying/heat-treatment stages remain broadly similar across routes",
+      "defects": "Processing-route-specific defects apply (e.g. inadequate hexane removal in oil extraction, similar to groundnut/sunflower oil processing already covered on this platform)",
+      "fssaiImpact": "Standard oilseed processing food-safety controls (hexane residue limits, etc.) apply to the oil-extraction route specifically"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Jute/PP bags (bulk), retail pouches for food-grade whole soybean",
+        "Storage": "Cool, dry, airtight, <10% moisture",
+        "Shelf Life": "8–10 months (whole dried soybean, properly stored)"
+      },
+      "description": "Storage and packaging considerations parallel other dried legumes, with somewhat greater attention to oxidative stability given soybean's notably higher oil content than most pulses",
+      "defects": "Poor storage conditions → both mold/aflatoxin risk and accelerated oxidative quality decline in the oil fraction",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date for retail food-grade product"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus (a recognized risk in soybean storage under inadequate moisture control, similar to the broader oilseed/legume risk category)",
+      "Bacillus cereus (relevant for cooked soy products, e.g. soy milk, held warm improperly)"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold growth above safe moisture thresholds)",
+      "Lipoxygenase-driven oxidative rancidity development in the bean's oil fraction if stored improperly or for extended periods — contributes to the characteristic 'beany' off-flavor some consumers associate with soy products, which is actually an enzymatic oxidation phenomenon rather than microbial spoilage"
+    ],
+    "storage": "Cool, dry, airtight storage at <10% moisture, RH <65%. Whole dried soybean stores well for 8–10 months under good conditions; longer-term storage (for oil-extraction-grade material) benefits from cooler temperatures to slow lipoxygenase-driven oxidative changes in the bean's substantial oil content, which is more storage-sensitive than the starch-dominant composition of most other common pulses."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Mixing of damaged, discolored, or aflatoxin-risk beans into bulk lots without proper sorting",
+      "detection": "Visual inspection and sorting; ELISA or HPLC aflatoxin screening for suspect lots",
+      "health": "Aflatoxin contamination risk parallels the same general concern documented for groundnut and other oilseeds; damaged beans also have reduced nutritional/oil-extraction value"
+    },
+    {
+      "adulterant": "Insufficiently heat-processed soy products (e.g. inadequately toasted soy flour/meal) sold without disclosure of residual trypsin inhibitor activity",
+      "detection": "Trypsin inhibitor activity assay against the standard processing-adequacy benchmark",
+      "health": "Inadequately processed soy protein products deliver meaningfully reduced protein digestibility/bioavailability despite appearing nutritionally equivalent on a simple composition label — primarily a processing-quality rather than acute-toxicity concern"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "8–10 months (lipid oxidation)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh/Dried Pulses and Legumes Schedule. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 apply given soybean's documented contamination-risk profile similar to other oilseeds/legumes. FSS (Food Products Standards) Regulations 2011 covers downstream soy-derived food products (soy flour, textured soy protein, soybean oil) under their respective product-specific standards.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1605197584547-7df56172ab16?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

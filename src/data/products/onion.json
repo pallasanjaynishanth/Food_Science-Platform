@@ -1,0 +1,176 @@
+{
+  "id": "onion",
+  "slug": "onion",
+  "name": "Onion",
+  "scientificName": "Allium cepa L.",
+  "nova": 1,
+  "icon": "🧅",
+  "image": "https://images.unsplash.com/photo-1508747703725-719777637510?w=600&auto=format&fit=crop",
+  "origin": "Central Asia (Iran/Pakistan region), cultivated for over 5,000 years",
+  "category": "Vegetables",
+  "subcategory": null,
+  "overview": "Onion is a NOVA 1 bulb vegetable and one of India's most economically significant horticultural crops — both a staple culinary base and a politically sensitive commodity due to its price volatility. As a fresh vegetable it undergoes only harvesting, curing, and grading. Contains organosulfur compounds (responsible for pungency and the eye-irritating syn-propanethial-S-oxide released on cutting), quercetin, and fructooligosaccharides.",
+  "nutrition": {
+    "moisture": 86.8,
+    "protein": 1.2,
+    "fat": 0.1,
+    "ash": 0.4,
+    "fibre": 0.7,
+    "carbs": 9.3
+  },
+  "labValues": {
+    "moisture": 86.8,
+    "protein": 1.2,
+    "fat": 0.1,
+    "ash": 0.4,
+    "fibre": 0.7,
+    "carbs": 9.3
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS)",
+      "fssai": "Not regulated; export grade typically >10°Brix",
+      "unit": "°Brix",
+      "principle": "Higher TSS correlates with better storage life (drier, denser bulbs) and is preferred for dehydration processing",
+      "method": "Refractometer on expressed juice",
+      "typical": "8–14°Brix depending on variety and curing"
+    },
+    {
+      "name": "Pyruvic Acid Content",
+      "fssai": "Not regulated; industry quality indicator",
+      "unit": "µmol/g fresh weight",
+      "principle": "Indirect measure of pungency — formed when alliinase enzyme acts on sulfur compounds released when the bulb is cut; higher pyruvate = more pungent onion, often preferred for processing varieties",
+      "method": "Spectrophotometric assay of pyruvate after enzymatic reaction",
+      "typical": "3–8 µmol/g (mild); >8 µmol/g (pungent, processing-grade)"
+    },
+    {
+      "name": "Bulb Firmness",
+      "fssai": "Not regulated; grading parameter",
+      "unit": "kgf (penetrometer)",
+      "principle": "Firmness indicates proper curing and storage potential; soft bulbs indicate early sprouting, rot, or moisture loss",
+      "method": "Hand-held penetrometer with flat probe",
+      "typical": ">2 kgf (good storage quality)"
+    },
+    {
+      "name": "Moisture Content (for dehydrated onion)",
+      "fssai": "Max 6% for dehydrated onion flakes/powder (FSSAI dehydrated vegetable standard)",
+      "unit": "%",
+      "principle": "Controls microbial stability and shelf life in dehydrated onion products",
+      "method": "Air oven method (105°C to constant weight)",
+      "typical": "4–5% (well-dried flakes/powder)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🧅",
+      "specs": {
+        "Maturity Indicator": "50–75% neck fall (tops bending over) and outer skin drying",
+        "Equipment": "Hand-pulling or mechanical lifter",
+        "Timing": "Avoid harvest during/immediately after rain (increases rot risk)"
+      },
+      "description": "Bulbs are harvested once tops have substantially fallen over, indicating maturity and the onset of dormancy needed for good storage",
+      "defects": "Premature harvest → poor storage life, high moisture; delayed harvest → bulb splitting, increased disease susceptibility",
+      "fssaiImpact": "Maturity at harvest is the single biggest determinant of post-harvest storage success"
+    },
+    {
+      "step": "Curing",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Field curing (windrowing, 3–7 days) or artificial curing (35–45°C forced air, 24–48h)",
+        "Purpose": "Dry outer scales and neck tissue to form a protective barrier, sealing in moisture and blocking pathogen entry"
+      },
+      "description": "Controlled drying of the outer skin and neck to toughen the bulb's natural protective layers before storage",
+      "defects": "Inadequate curing → high storage rot rates; over-curing in direct sun → sunscald damage",
+      "fssaiImpact": "Proper curing is the primary non-chemical control against neck rot and bacterial soft rot during storage"
+    },
+    {
+      "step": "Cleaning, Topping & Grading",
+      "icon": "✂️",
+      "specs": {
+        "Topping": "Trimming dried tops/roots, leaving ~2–3 cm neck",
+        "Equipment": "Mechanical toppers, sizing graders (sieve/belt)",
+        "Grades": "Typically size-graded into small/medium/large/extra-large per Agmark standards"
+      },
+      "description": "Removal of dried foliage and roots, followed by size and quality-based sorting",
+      "defects": "Cutting too close to the bulb → entry point for rot organisms; mixed grading → inconsistent batch pricing",
+      "fssaiImpact": "Agmark grading underlies wholesale market pricing tiers"
+    },
+    {
+      "step": "Storage (Traditional or Cold)",
+      "icon": "📦",
+      "specs": {
+        "Traditional (Indian)": "Ventilated bamboo/mesh structures, ambient temp, good airflow, 3–5 month onion storage capability",
+        "Cold": "0–4°C, 65–70% RH, 6–8 months",
+        "Sprout Inhibitor": "CIPC treatment (where permitted) inhibits sprouting in long-term cold storage"
+      },
+      "description": "Bulk storage under conditions that balance moisture retention against rot/sprouting risk — a major post-harvest loss point in India (10–40% losses reported without cold storage)",
+      "defects": "Poor ventilation → condensation, rot outbreaks; sprouting reduces market value and edible quality",
+      "fssaiImpact": "Post-harvest storage losses are a recognized food-security and price-volatility issue specific to onion in India"
+    },
+    {
+      "step": "Dehydration (for Onion Flakes/Powder)",
+      "icon": "🌡️",
+      "specs": {
+        "Pre-treatment": "Peeling, slicing (3–5mm), optional sulfite dip (SO₂, FSSAI-permitted level) to prevent browning",
+        "Drying": "Hot air tunnel/tray drying, 55–65°C, 6–10 hours",
+        "Target Moisture": "4–6%"
+      },
+      "description": "Industrial dehydration for shelf-stable onion flakes/powder used in spice blends, instant foods, and seasoning manufacturing",
+      "defects": "Over-drying → loss of flavor volatiles; under-drying → mold risk in storage; inadequate sulfite control → excessive browning or residue above permitted limits",
+      "fssaiImpact": "SO₂ residue limits apply under FSSAI permitted-additive regulations for dehydrated vegetables"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Fresh": "Mesh/jute bags (25–50 kg) allowing ventilation — never sealed plastic, which traps moisture and accelerates rot",
+        "Dehydrated": "Moisture-barrier laminate pouches, nitrogen-flushed for extended shelf life",
+        "Shelf Life": "Fresh: 3–8 months (variety/storage dependent); Dehydrated: 12–18 months"
+      },
+      "description": "Fresh onions require breathable packaging to prevent condensation-driven rot; dehydrated products need moisture-barrier protection",
+      "defects": "Sealed plastic on fresh onion → rapid rot from trapped moisture and respiration heat",
+      "fssaiImpact": "FSSAI labelling for dehydrated onion: ingredient declaration, sulfite presence if used, FSSAI license, MFG/EXP"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Clostridium botulinum (low risk in whole onion; relevant if onion-in-oil preparations are made without acidification — anaerobic risk)",
+      "E. coli (surface contamination from contaminated irrigation water/soil)"
+    ],
+    "spoilage": [
+      "Botrytis allii (neck rot — grey mold at the neck, common post-harvest disease)",
+      "Erwinia carotovora (bacterial soft rot — wet, foul-smelling breakdown)",
+      "Aspergillus niger (black mold, especially during high-humidity storage)",
+      "Fusarium oxysporum (basal rot)"
+    ],
+    "storage": "Cool, dry, well-ventilated storage at 0–4°C (long-term) or ambient with good airflow (short-term, traditional Indian storage). RH 65–70% — higher humidity promotes rot and sprouting. Avoid storing with potatoes (ethylene from potatoes can accelerate onion sprouting). Garlic-in-oil and onion-in-oil preparations must be acidified or refrigerated due to genuine C. botulinum anaerobic risk."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Sprouted or rotted onions mixed into retail batches",
+      "detection": "Visual inspection — green sprout emergence, soft/watery texture, off-odor at the neck/base",
+      "health": "Sprouted onions lose quality and flavor; rotted ones may carry Erwinia/Botrytis spoilage organisms and should not be consumed"
+    },
+    {
+      "adulterant": "Excessive pesticide residue from improper pre-harvest interval compliance",
+      "detection": "GC-MS/LC-MS multi-residue pesticide screening",
+      "health": "Chronic pesticide exposure risk; regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs for onion"
+    }
+  ],
+  "storage": "Cool, dry, ventilated",
+  "shelfLife": "4–6 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule (fresh onion); FSS (Food Products Standards) Regulations 2011 — Dehydrated Vegetables Schedule (max moisture 6% for flakes/powder). Pesticide MRLs: FSS (Contaminants, Toxins & Residues) Regulations 2011. Agmark grading standards (DACS) for fresh onion bulb size/quality grades.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1508747703725-719777637510?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

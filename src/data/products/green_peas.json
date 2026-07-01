@@ -1,0 +1,169 @@
+{
+  "id": "green_peas",
+  "slug": "green_peas",
+  "name": "Green Peas (Fresh)",
+  "scientificName": "Pisum sativum L.",
+  "nova": 1,
+  "icon": "🟢",
+  "image": "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=600&auto=format&fit=crop",
+  "origin": "Near East/Mediterranean region; one of the earliest domesticated crops in human agricultural history (archaeological evidence dating back roughly 10,000 years); widely grown across North India, with significant production concentrated in Uttar Pradesh, Madhya Pradesh, and other northern states",
+  "category": "Vegetables",
+  "subcategory": null,
+  "overview": "Fresh green peas are a NOVA 1 legume vegetable, harvested at an immature stage (while still sweet and tender) and either sold fresh-in-pod or shelled, with no substances added. Peas are notable for an unusually rapid post-harvest sugar-to-starch conversion — fresh peas begin converting their sugar content to starch within hours of picking, which is the primary reason commercially frozen peas (frozen within hours of harvest at peak sweetness) often taste noticeably sweeter than 'fresh' peas that have spent days in the supply chain before reaching the consumer.",
+  "nutrition": {
+    "moisture": 78,
+    "protein": 5.4,
+    "fat": 0.4,
+    "ash": 0.8,
+    "fibre": 4.5,
+    "carbs": 14.5
+  },
+  "labValues": {
+    "moisture": 78,
+    "protein": 5.4,
+    "fat": 0.4,
+    "ash": 0.8,
+    "fibre": 4.5,
+    "carbs": 14.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Sugar-to-Starch Conversion Rate",
+      "fssai": "Not regulated; quality/freshness indicator unique to this crop's post-harvest physiology",
+      "unit": "% sucrose content over time",
+      "principle": "Fresh peas contain notably high sucrose at harvest, which converts to starch via ongoing enzymatic activity within the pea itself — this conversion proceeds rapidly even under refrigeration (though much faster at ambient temperature), making peas one of the most time-sensitive common vegetables in terms of peak-quality window",
+      "method": "Sequential sucrose content measurement (HPLC) at intervals post-harvest under different storage temperatures",
+      "typical": "Significant sweetness decline measurable within just 24–48 hours even under refrigeration; this is the specific scientific basis for why immediate post-harvest processing (blanching/freezing) so effectively locks in quality compared to most other vegetables"
+    },
+    {
+      "name": "Pod Maturity / Tenderometer Reading",
+      "fssai": "Not regulated; harvest-timing and processing-grade indicator",
+      "unit": "Tenderometer units (instrumental texture measurement)",
+      "principle": "Used industrially (particularly for processing-grade peas destined for canning/freezing) to objectively assess optimal harvest maturity — peas harvested too mature become starchy and less tender, while those harvested too immature have lower yield and underdeveloped flavor",
+      "method": "Tenderometer instrument (measures resistance/shear force of a pea sample)",
+      "typical": "Processing operations target a specific tenderometer reading window balancing yield against the sweetness/tenderness that defines premium quality"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Not regulated for fresh peas; relevant for processed/dried pea products",
+      "unit": "%",
+      "principle": "Fresh peas are naturally high-moisture; this parameter is far more relevant for dried split pea products than for the fresh vegetable covered in this profile",
+      "method": "Air oven method (for dried products)",
+      "typical": "~75-80% (fresh peas, in-shell or shelled)"
+    },
+    {
+      "name": "Color (Chlorophyll Retention)",
+      "fssai": "Not regulated; quality/processing-success indicator",
+      "unit": "Hunter L*a*b* or visual color comparison",
+      "principle": "Bright green color retention through processing (especially blanching/freezing) is a key visual quality marker — color degradation indicates either over-processing (excessive heat/time) or quality decline from extended storage",
+      "method": "Colorimeter measurement or standardized visual comparison charts",
+      "typical": "Bright, uniform green preferred; dull or yellowing color indicates quality decline"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🟢",
+      "specs": {
+        "Maturity Indicator": "Pod fullness and tenderometer reading (commercial/processing operations) or visual/tactile assessment (smaller-scale/fresh-market harvesting)",
+        "Equipment": "Hand-picking (predominant for fresh market) or mechanical pea harvesters (large-scale processing-destined crops)",
+        "Timing": "Harvest timing is unusually critical given how rapidly post-harvest quality changes begin — commercial processing operations often coordinate harvest scheduling tightly with immediate downstream processing capacity specifically because of this time-sensitivity"
+      },
+      "description": "Peas are picked at peak immaturity-for-sweetness — unlike many vegetables where some harvest-timing flexibility exists, peas have an unusually narrow optimal window where both yield and sweetness are favorable",
+      "defects": "Harvesting too mature → starchy, less sweet peas with reduced market/processing value; harvesting too immature → lower yield and underdeveloped flavor",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is purely a quality-driven commercial consideration, though an unusually time-critical one for this specific crop"
+    },
+    {
+      "step": "Rapid Cooling/Transport to Processing",
+      "icon": "❄️",
+      "specs": {
+        "Method": "For processing-destined peas, extremely rapid transport from field to processing facility (often within hours) is standard industry practice given the sugar-to-starch conversion's speed",
+        "Target": "Minimize the time between harvest and either consumer sale (fresh market) or blanching/freezing (processing-destined)"
+      },
+      "description": "This stage is where peas most dramatically differ from most other vegetables in processing urgency — the industry-standard practice of extremely rapid field-to-factory transport for processing peas exists specifically because of the unusually fast post-harvest quality decline",
+      "defects": "Delayed transport → measurable sweetness loss before processing even begins, regardless of subsequent processing quality",
+      "fssaiImpact": "This logistics-speed requirement is a defining characteristic of pea processing operations, more time-critical than for most other vegetable crops"
+    },
+    {
+      "step": "Shelling (for Shelled Fresh Peas) or Pod Removal",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "Mechanical pea shelling/threshing equipment (commercial scale) or hand-shelling (small-scale/fresh-market)",
+        "Purpose": "Separate peas from pods for sale as shelled product or for further processing"
+      },
+      "description": "Removal of peas from their pods, either for fresh shelled-pea sale or as a step before blanching/freezing in commercial processing",
+      "defects": "Excessive mechanical damage during shelling → bruised/damaged peas with accelerated spoilage onset",
+      "fssaiImpact": "Primarily a quality/yield consideration in commercial processing operations"
+    },
+    {
+      "step": "Blanching (for Frozen Pea Production)",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "90–95°C",
+        "Time": "1–3 minutes (brief, given peas' small size and rapid heat penetration)",
+        "Purpose": "Inactivate enzymes (notably the same enzymes responsible for ongoing sugar-to-starch conversion and chlorophyll degradation) that would otherwise continue degrading quality during frozen storage"
+      },
+      "description": "This brief heat treatment is the specific process step that 'locks in' the sweetness and color that fresh peas would otherwise rapidly lose — by inactivating the relevant enzymes, blanching halts the sugar-to-starch conversion at whatever point it had reached at harvest/processing time",
+      "defects": "Under-blanching → enzymes not fully inactivated, continued quality degradation even in frozen storage; over-blanching → excessive softening, nutrient loss, color degradation",
+      "fssaiImpact": "Blanching adequacy is the single most important processing-quality determinant for frozen pea products, and also provides meaningful microbial load reduction as a secondary benefit"
+    },
+    {
+      "step": "Freezing (for Frozen Pea Production)",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Individual Quick Freezing (IQF) using fluidized-bed or blast freezers",
+        "Temp": "-30 to -40°C (freezing chamber) to rapidly bring product core temperature to -18°C",
+        "Purpose": "Rapid freezing minimizes ice crystal size, better preserving cell structure/texture compared to slow freezing"
+      },
+      "description": "Rapid IQF freezing immediately following blanching is what allows commercially frozen peas to retain quality remarkably close to their just-harvested state, in stark contrast to the rapid quality decline 'fresh' peas experience if not processed promptly",
+      "defects": "Slow freezing → larger ice crystals damaging cell structure, resulting in mushier texture upon thawing/cooking compared to properly IQF-frozen product",
+      "fssaiImpact": "This processing approach is precisely why commercially frozen peas frequently provide a genuinely superior, more consistent quality/nutrition experience than 'fresh' peas that have spent meaningful time in a less time-optimized supply chain — a counterintuitive but well-established food-science reality for this specific crop"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Fresh": "Perforated bags or mesh (in-pod) / simple bags (shelled), very short shelf life",
+        "Frozen": "Moisture-barrier polyethylene bags, often with minimal headspace",
+        "Shelf Life": "3–5 days (fresh); 12+ months (frozen, -18°C)"
+      },
+      "description": "Packaging format reflects the dramatically different shelf-life realities of fresh versus processed peas, with frozen packaging specifically designed for extended low-temperature storage",
+      "defects": "Fresh peas in inadequate packaging → accelerated moisture loss and quality decline atop the already-rapid sugar-to-starch conversion",
+      "fssaiImpact": "FSSAI labelling for frozen peas: FSSAI license, packing/freeze date, '-18°C storage' instructions, net weight"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Listeria monocytogenes (a documented risk specifically associated with frozen vegetables including peas in some international outbreak investigations — notably relevant because frozen vegetables are sometimes consumed without full cooking, e.g. added to salads after only brief thawing, which would not achieve adequate pathogen-killing heat exposure)",
+      "Clostridium botulinum (relevant specifically to home-canning of peas without adequate pressure-canning/thermal process validation, given peas being a low-acid vegetable requiring the full F₀≥3 process rather than simple water-bath canning)"
+    ],
+    "spoilage": [
+      "Erwinia and Pseudomonas spp. (soft rot, particularly in pods with any mechanical damage)",
+      "Botrytis cinerea (grey mold)",
+      "Powdery mildew (Erysiphe pisi — a common field disease affecting pod quality, though primarily a pre-harvest agronomic issue rather than post-harvest food-safety concern)"
+    ],
+    "storage": "0–2°C, 90–95% RH for fresh in-pod or shelled peas — very short practical shelf life (3–5 days) given the rapid sugar-to-starch conversion discussed above, which is a quality rather than safety degradation but renders 'fresh' peas held more than a few days notably inferior to commercially frozen alternatives. Frozen peas (commercially processed): 12+ months at -18°C, with the freezing process specifically timed to occur within hours of harvest to lock in peak sweetness before conversion progresses."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Synthetic green dye applied to processed/frozen peas to mask natural color fading from extended storage or suboptimal processing",
+      "detection": "Visual inspection for unnaturally vivid/uniform color; chemical dye testing if suspected, particularly relevant for unauthorized or excessive use of permitted colors, or any use of non-permitted dyes",
+      "health": "FSSAI permits specific colors at controlled levels for processed vegetables in some categories; the concern is non-disclosure or use beyond permitted limits, both labelling/safety-margin violations"
+    }
+  ],
+  "storage": "0–2°C, 90–95% RH",
+  "shelfLife": "1–2 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule (fresh peas); FSS (Food Products Standards) Regulations 2011 — Frozen Vegetables Schedule covers blanching/freezing process standards for frozen pea products. Home-canning of peas (a low-acid vegetable) requires pressure-canning/full thermal process validation given genuine C. botulinum risk if inadequately processed — this is general low-acid-food canning safety guidance rather than a pea-specific regulation, but directly relevant given peas' common home-preservation use.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

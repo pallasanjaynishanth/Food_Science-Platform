@@ -1,0 +1,349 @@
+{
+  "nova1": {
+    "label": "NOVA 1 — Unprocessed / Minimally Processed",
+    "color": "#16a34a",
+    "badge": "NOVA 1",
+    "subclasses": {
+      "cereals": {
+        "label": "Cereals & Grains",
+        "icon": "🌾",
+        "categories": {
+          "wheat": {
+            "label": "Wheat & Wheat Products",
+            "products": [
+              "wheat_whole",
+              "atta",
+              "maida"
+            ]
+          },
+          "rice": {
+            "label": "Rice & Rice Products",
+            "products": [
+              "rice_raw",
+              "brown_rice",
+              "parboiled_rice"
+            ]
+          },
+          "millets": {
+            "label": "Millets",
+            "products": [
+              "ragi",
+              "bajra",
+              "jowar"
+            ]
+          }
+        }
+      },
+      "pulses": {
+        "label": "Pulses & Legumes",
+        "icon": "🫘",
+        "categories": {
+          "dals": {
+            "label": "Dals & Lentils",
+            "products": [
+              "moong_dal",
+              "masoor_dal",
+              "chana_dal",
+              "toor_dal"
+            ]
+          }
+        }
+      },
+      "fruits": {
+        "label": "Fresh Fruits",
+        "icon": "🍎",
+        "categories": {
+          "tropical": {
+            "label": "Tropical Fruits",
+            "products": [
+              "mango",
+              "banana",
+              "papaya",
+              "pineapple"
+            ]
+          },
+          "temperate": {
+            "label": "Temperate Fruits",
+            "products": [
+              "apple",
+              "grapes",
+              "strawberry"
+            ]
+          }
+        }
+      },
+      "vegetables": {
+        "label": "Vegetables",
+        "icon": "🥦",
+        "categories": {
+          "root": {
+            "label": "Root & Tuber Vegetables",
+            "products": [
+              "potato",
+              "sweet_potato",
+              "carrot",
+              "radish"
+            ]
+          },
+          "leafy": {
+            "label": "Leafy Vegetables",
+            "products": [
+              "spinach",
+              "fenugreek",
+              "cabbage"
+            ]
+          },
+          "fruit_veg": {
+            "label": "Fruit Vegetables",
+            "products": [
+              "tomato",
+              "brinjal",
+              "capsicum",
+              "okra"
+            ]
+          }
+        }
+      },
+      "animal": {
+        "label": "Animal Source Foods",
+        "icon": "🥛",
+        "categories": {
+          "dairy_raw": {
+            "label": "Fresh Dairy",
+            "products": [
+              "fresh_milk",
+              "raw_cream",
+              "colostrum"
+            ]
+          },
+          "eggs": {
+            "label": "Eggs & Egg Products",
+            "products": [
+              "hen_egg",
+              "duck_egg"
+            ]
+          },
+          "meat": {
+            "label": "Fresh Meat & Fish",
+            "products": [
+              "chicken_fresh",
+              "mutton",
+              "fish_fresh",
+              "prawns"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nova2": {
+    "label": "NOVA 2 — Processed Culinary Ingredients",
+    "color": "#d97706",
+    "badge": "NOVA 2",
+    "subclasses": {
+      "oils_fats": {
+        "label": "Oils & Fats",
+        "icon": "🫙",
+        "categories": {
+          "edible_oils": {
+            "label": "Edible Oils",
+            "products": [
+              "mustard_oil",
+              "sunflower_oil",
+              "groundnut_oil",
+              "coconut_oil"
+            ]
+          },
+          "milk_fats": {
+            "label": "Milk-derived Fats",
+            "products": [
+              "ghee",
+              "butter"
+            ]
+          }
+        }
+      },
+      "sweeteners": {
+        "label": "Sweeteners",
+        "icon": "🍯",
+        "categories": {
+          "refined": {
+            "label": "Refined Sugars",
+            "products": [
+              "white_sugar",
+              "brown_sugar"
+            ]
+          },
+          "traditional": {
+            "label": "Traditional Sweeteners",
+            "products": [
+              "jaggery",
+              "honey",
+              "palm_sugar"
+            ]
+          }
+        }
+      },
+      "spices": {
+        "label": "Spices & Condiments",
+        "icon": "🌶️",
+        "categories": {
+          "ground": {
+            "label": "Ground Spices",
+            "products": [
+              "turmeric",
+              "red_chilli_powder",
+              "coriander_powder",
+              "cumin"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nova3": {
+    "label": "NOVA 3 — Processed Foods",
+    "color": "#ea580c",
+    "badge": "NOVA 3",
+    "subclasses": {
+      "fermented": {
+        "label": "Fermented Foods",
+        "icon": "🦠",
+        "categories": {
+          "dairy_fermented": {
+            "label": "Fermented Dairy",
+            "products": [
+              "curd",
+              "paneer",
+              "lassi",
+              "buttermilk"
+            ]
+          },
+          "vegetable_fermented": {
+            "label": "Fermented Vegetables",
+            "products": [
+              "idli_batter",
+              "dosa_batter",
+              "kimchi"
+            ]
+          }
+        }
+      },
+      "preserved": {
+        "label": "Preserved & Canned",
+        "icon": "🥫",
+        "categories": {
+          "pickles": {
+            "label": "Pickles & Chutneys",
+            "products": [
+              "mango_pickle",
+              "lime_pickle",
+              "mixed_pickle"
+            ]
+          },
+          "canned": {
+            "label": "Canned Foods",
+            "products": [
+              "canned_tomato",
+              "canned_chickpea",
+              "canned_fish"
+            ]
+          }
+        }
+      },
+      "baked": {
+        "label": "Baked Foods",
+        "icon": "🍞",
+        "categories": {
+          "breads": {
+            "label": "Breads & Rotis",
+            "products": [
+              "wheat_bread",
+              "rye_bread",
+              "sourdough"
+            ]
+          },
+          "roasted": {
+            "label": "Roasted & Dried",
+            "products": [
+              "roasted_peanuts",
+              "roasted_chana",
+              "dried_raisins"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nova4": {
+    "label": "NOVA 4 — Ultra-Processed Foods",
+    "color": "#dc2626",
+    "badge": "NOVA 4",
+    "subclasses": {
+      "snacks": {
+        "label": "Packaged Snacks",
+        "icon": "🍟",
+        "categories": {
+          "extruded": {
+            "label": "Extruded Snacks",
+            "products": [
+              "potato_chips",
+              "corn_puffs",
+              "cheese_balls"
+            ]
+          },
+          "biscuits": {
+            "label": "Biscuits & Cookies",
+            "products": [
+              "cream_biscuits",
+              "marie_biscuits",
+              "glucose_biscuits"
+            ]
+          }
+        }
+      },
+      "beverages": {
+        "label": "Packaged Beverages",
+        "icon": "🥤",
+        "categories": {
+          "carbonated": {
+            "label": "Carbonated Soft Drinks",
+            "products": [
+              "cola",
+              "lemon_soda",
+              "orange_drink"
+            ]
+          },
+          "energy": {
+            "label": "Energy & Sports Drinks",
+            "products": [
+              "energy_drink",
+              "sports_drink"
+            ]
+          },
+          "juice": {
+            "label": "Packaged Juices (reconstituted)",
+            "products": [
+              "packaged_mango_juice",
+              "mixed_fruit_juice"
+            ]
+          }
+        }
+      },
+      "instant": {
+        "label": "Instant & Ready-to-Eat",
+        "icon": "🍜",
+        "categories": {
+          "instant_meals": {
+            "label": "Instant Meals",
+            "products": [
+              "instant_noodles",
+              "instant_soup",
+              "instant_upma"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

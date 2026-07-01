@@ -1,0 +1,172 @@
+{
+  "id": "cashew_nut",
+  "slug": "cashew_nut",
+  "name": "Cashew Nut",
+  "scientificName": "Anacardium occidentale L.",
+  "nova": 1,
+  "icon": "🌰",
+  "image": "https://images.unsplash.com/photo-1536591375667-2b3045d0d201?w=600&auto=format&fit=crop",
+  "origin": "Northeastern Brazil; introduced to India (notably Goa) by Portuguese traders in the 16th century, where it adapted so successfully that India became one of the world's largest producers and the dominant global processor",
+  "category": "Nuts & Seeds",
+  "subcategory": null,
+  "overview": "Cashew is a NOVA 1 tree nut, technically the seed found at the end of the cashew apple (the swollen fruit stalk), shelled and dried with no substances added. Unlike most nuts, the raw cashew shell contains urushiol-related caustic compounds (anacardic acid) that are mildly toxic/irritant to skin — this is why cashews are never sold truly 'raw' in the shell to consumers and always undergo a controlled shelling/roasting process even for 'raw' cashew kernels.",
+  "nutrition": {
+    "moisture": 5.9,
+    "protein": 18.2,
+    "fat": 46.4,
+    "ash": 2.4,
+    "fibre": 3.3,
+    "carbs": 23.8
+  },
+  "labValues": {
+    "moisture": 5.9,
+    "protein": 18.2,
+    "fat": 46.4,
+    "ash": 2.4,
+    "fibre": 3.3,
+    "carbs": 23.8
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 5% (FSSAI standard for cashew kernels)",
+      "unit": "%",
+      "principle": "Controls storage stability and rancidity onset; cashew's high fat content makes moisture control particularly important since residual moisture accelerates both microbial and lipid-oxidative spoilage pathways",
+      "method": "Air oven method (105°C to constant weight)",
+      "typical": "3–5% (well-dried kernels)"
+    },
+    {
+      "name": "Kernel Grade / Breakage Classification",
+      "fssai": "Not FSSAI-regulated directly; governed by Cashew Export Promotion Council (CEPC) and trade grading standards",
+      "unit": "qualitative grade categories (Whole Wholes, Splits, Pieces, Baby Bits)",
+      "principle": "Whole, unbroken kernels command premium prices; breakage occurs primarily during the shelling process and is a major processing-yield/quality metric",
+      "method": "Visual/manual sorting and weighing by grade category",
+      "typical": "Premium operations target high whole-kernel recovery (W240, W320 etc. size grades by kernel count per pound)"
+    },
+    {
+      "name": "Peroxide Value (Rancidity Indicator)",
+      "fssai": "Max 10 mEq/kg (general edible-fat-containing food guidance, applied to high-fat nuts)",
+      "unit": "mEq O₂/kg fat",
+      "principle": "Cashew's high fat content (primarily monounsaturated, but still oxidation-prone with age/poor storage) makes PV a relevant freshness/rancidity indicator",
+      "method": "Iodometric titration on extracted fat",
+      "typical": "<5 (fresh); rising with storage age and exposure to heat/light/oxygen"
+    },
+    {
+      "name": "Anacardic Acid Residue (Shell Liquid Contamination)",
+      "fssai": "Not specifically limited but a recognized processing-quality concern",
+      "unit": "qualitative/sensory + chemical screening if suspected",
+      "principle": "Cashew Nut Shell Liquid (CNSL), the caustic liquid in the shell, must be fully removed/separated during processing — any residual contamination on the kernel surface can cause skin/mouth irritation",
+      "method": "Visual inspection and sensory evaluation; specialized chemical testing in quality disputes",
+      "typical": "Should be fully absent in properly processed kernels"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting & Drying (Raw Cashew Nut)",
+      "icon": "🌰",
+      "specs": {
+        "Method": "Cashew apples with attached nuts fall naturally when ripe and are collected from the ground, or the nut is detached and the apple discarded (apple is highly perishable and rarely commercially processed at scale in India, unlike in some other producing regions)",
+        "Sun Drying": "Raw cashew nuts (in-shell) dried to ~8–9% moisture before storage/processing"
+      },
+      "description": "Whole nuts (still in their hard outer shell, with the caustic CNSL liquid contained within the shell wall) are collected and dried to a stable moisture level for storage before processing",
+      "defects": "Inadequate initial drying → mold risk during the storage period before processing, particularly relevant given cashew's typical multi-month gap between harvest season and processing capacity",
+      "fssaiImpact": "Initial drying quality affects the entire downstream processing chain's success rate"
+    },
+    {
+      "step": "Shelling (Decortication)",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "Roasting/steaming the in-shell nut (typically 180–200°C brief exposure, or steam treatment) to make the shell brittle, followed by mechanical or hand-cracking",
+        "Purpose": "Make the hard shell brittle enough for safe, efficient cracking while the caustic CNSL liquid is still contained"
+      },
+      "description": "This is the most technically distinctive and labor-intensive step in cashew processing — workers (predominantly, historically, women in India's cashew processing industry) hand-crack shells using specialized cutting tools, requiring significant skill to maximize whole-kernel recovery and minimize CNSL skin exposure",
+      "defects": "Improper shell pre-treatment → high kernel breakage during cracking (reduces whole-kernel yield, the primary commercial value driver); inadequate protective measures → CNSL skin irritation risk to processing workers, a genuine occupational health consideration in this industry",
+      "fssaiImpact": "Worker safety/CNSL exposure management is an occupational health matter; kernel breakage rate is the primary commercial yield/quality metric"
+    },
+    {
+      "step": "Peeling (Testa Removal)",
+      "icon": "🧹",
+      "specs": {
+        "Method": "Removal of the thin reddish-brown skin (testa) covering the kernel, typically after a brief drying/conditioning step that makes the skin brittle and easy to remove",
+        "Equipment": "Manual peeling (predominant in India) or mechanical peeling drums at larger-scale operations"
+      },
+      "description": "Removal of the thin inner skin layer to produce the smooth, cream-colored kernel recognized as the final cashew nut product",
+      "defects": "Incomplete peeling → retained skin fragments affecting visual grade/quality; aggressive peeling → kernel breakage",
+      "fssaiImpact": "Peeling completeness affects final visual grading, a key commercial quality parameter"
+    },
+    {
+      "step": "Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Equipment": "Manual visual sorting (predominant) or optical/mechanical grading at larger operations",
+        "Criteria": "Whole vs. broken classification, size grading (by kernel count per pound, e.g. W180, W210, W240, W320, W450), color uniformity",
+        "Grades": "Per CEPC (Cashew Export Promotion Council) standardized trade grade definitions"
+      },
+      "description": "Sorting into standardized commercial grades based on wholeness, size, and visual quality — this grading system is internationally recognized and directly determines market price",
+      "defects": "Inconsistent grading → trade disputes and pricing inconsistency",
+      "fssaiImpact": "CEPC grading standards function similarly to a quality-regulation framework specific to this commodity"
+    },
+    {
+      "step": "Roasting (for Retail Roasted/Salted Cashews)",
+      "icon": "🔥",
+      "specs": {
+        "Method": "Dry roasting (150–160°C, 15–20 minutes) or oil roasting",
+        "Salt Addition": "Brine spray or dry salt application post-roasting for salted varieties"
+      },
+      "description": "Optional further processing for retail roasted cashew products, developing additional flavor through Maillard browning while reducing residual moisture further",
+      "defects": "Over-roasting → bitter, burnt flavor and accelerated subsequent rancidity; under-roasting → raw/starchy taste",
+      "fssaiImpact": "Roasted/salted cashew (NOVA 3, since salt is added — distinct from plain raw cashew kernel which remains NOVA 1) requires appropriate labelling of added ingredients"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Vacuum-sealed pouches or nitrogen-flushed bags (commercial, extends shelf life significantly by limiting oxygen exposure to the fat-rich kernel), tins (premium retail)",
+        "Storage": "Cool, dry; refrigeration recommended for extended shelf life given fat content",
+        "Shelf Life": "6–9 months (ambient, sealed); 12+ months (refrigerated/frozen, vacuum-sealed)"
+      },
+      "description": "Packaging under reduced-oxygen conditions is particularly important for cashew given its high unsaturated fat content and consequent oxidative rancidity susceptibility",
+      "defects": "Inadequate oxygen-barrier packaging → accelerated rancidity development, a primary quality-loss mechanism for this product",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date, allergen declaration (tree nut allergen labelling is a significant consideration given cashew's status as a common food allergen)"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus (a recognized risk in tree nuts broadly, including cashew, particularly if drying/storage moisture control is inadequate)",
+      "Salmonella spp. (documented contamination risk in tree nuts internationally, typically traced to processing/handling hygiene rather than the nut's inherent properties)"
+    ],
+    "spoilage": [
+      "Oxidative rancidity of the high fat content (primary, non-microbial shelf-life-limiting mechanism)",
+      "Aspergillus and Penicillium spp. (mold growth if moisture exceeds safe storage thresholds)",
+      "Insect infestation (various nut-boring pests) in poorly sealed storage"
+    ],
+    "storage": "Cool, dry, airtight, ideally refrigerated or frozen for extended storage given cashew's relatively high unsaturated fat content and consequent rancidity susceptibility. Ambient storage: 6–9 months; refrigerated: 12 months; frozen: up to 18–24 months. Roasting (common before retail sale) further reduces shelf life compared to raw kernels due to additional oxidative exposure during the roasting process itself."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Substitution of broken/lower-grade pieces sold as whole premium-grade kernels",
+      "detection": "Visual inspection and standardized size/grade verification against CEPC trade grading definitions",
+      "health": "Primarily economic fraud rather than a direct health hazard"
+    },
+    {
+      "adulterant": "Inadequately processed kernels retaining residual CNSL (cashew shell liquid) contamination",
+      "detection": "Sensory evaluation (irritant taste/mouth-burning sensation); specialized chemical analysis in quality disputes",
+      "health": "CNSL is a skin/mucous membrane irritant — inadequately processed cashews can cause mouth and throat irritation, a genuine processing-quality-control failure rather than deliberate adulteration in most cases"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "9–12 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Nuts and Nut Products Schedule. Moisture max 5%. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 apply to tree nuts broadly. CEPC (Cashew Export Promotion Council) grading standards govern trade classification. Allergen labelling (tree nut) mandatory under FSS (Labelling & Display) Regulations 2020 given cashew's recognized allergen status.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1536591375667-2b3045d0d201?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

@@ -1,0 +1,155 @@
+{
+  "id": "pomegranate",
+  "slug": "pomegranate",
+  "name": "Pomegranate",
+  "scientificName": "Punica granatum L.",
+  "nova": 1,
+  "icon": "🌰",
+  "image": "https://images.unsplash.com/photo-1541344999736-83eca272f6fc?w=600&auto=format&fit=crop",
+  "origin": "Iran/Central Asia region; India is among the world's largest pomegranate producers, with Maharashtra (particularly the Solapur region) being the dominant growing area, producing a significant share of national output",
+  "category": "Fruits",
+  "subcategory": null,
+  "overview": "Pomegranate is a NOVA 1 fruit, harvested and graded with no substances added. It is structurally distinctive — the edible portion consists of hundreds of individual juice-filled seed sacs (arils) packed within internal chambers separated by bitter, inedible white membrane (the pith/mesocarp), all enclosed within a tough, leathery outer rind. This structure gives pomegranate notably good storage characteristics among fresh fruits (the tough rind provides excellent natural protection), while also making it one of the more labor-intensive fruits to process for value-added products like pomegranate juice or fresh arils, since efficient aril extraction without including bitter pith fragments requires careful technique.",
+  "nutrition": {
+    "moisture": 77.9,
+    "protein": 1.7,
+    "fat": 1.2,
+    "ash": 0.6,
+    "fibre": 4,
+    "carbs": 14.5
+  },
+  "labValues": {
+    "moisture": 77.9,
+    "protein": 1.7,
+    "fat": 1.2,
+    "ash": 0.6,
+    "fibre": 4,
+    "carbs": 14.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated; key harvest-maturity/sweetness indicator",
+      "unit": "°Brix",
+      "principle": "Reflects sugar accumulation; pomegranate, like grapes and citrus, is generally considered non-climacteric or only weakly climacteric, meaning harvest timing is similarly consequential for final sweetness",
+      "method": "Refractometer on extracted juice from sample arils",
+      "typical": "14–17°Brix at good harvest maturity, variety-dependent"
+    },
+    {
+      "name": "Titratable Acidity",
+      "fssai": "Not regulated; quality/balance indicator",
+      "unit": "% as citric acid",
+      "principle": "The sugar-acid balance significantly affects perceived flavor quality, with pomegranate varieties ranging from notably sweet to distinctly tart-sweet depending on cultivar and growing region",
+      "method": "Titration with 0.1N NaOH",
+      "typical": "Variable by variety, contributing to the wide flavor-profile diversity across pomegranate cultivars"
+    },
+    {
+      "name": "Aril Color/Anthocyanin Content",
+      "fssai": "Not regulated; quality and bioactive-compound indicator",
+      "unit": "visual color assessment; anthocyanin content quantifiable via HPLC for research purposes",
+      "principle": "Deep red aril color (driven by anthocyanin pigments) is both a visual quality marker and correlates with antioxidant compound content that contributes to pomegranate's recognized nutritional reputation",
+      "method": "Visual color assessment; HPLC anthocyanin quantification in research contexts",
+      "typical": "Deep red color generally preferred and associated with the fruit's characteristic antioxidant-rich reputation"
+    },
+    {
+      "name": "Rind Condition (Husk Scald/Cracking)",
+      "fssai": "Not regulated; quality/storage-life indicator",
+      "unit": "visual assessment",
+      "principle": "Despite the rind's generally good protective properties, certain storage conditions can cause husk scald (browning/discoloration) or cracking, both of which compromise the fruit's storage advantage and create pathogen-entry points",
+      "method": "Visual inspection",
+      "typical": "Smooth, undamaged rind preferred and associated with good storage potential"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌰",
+      "specs": {
+        "Maturity Indicator": "Rind color development (typically deepening red/pink, variety-dependent) and a characteristic metallic sound when tapped, combined with TSS testing of sample fruit",
+        "Equipment": "Hand-picking with clippers (cutting rather than pulling, to avoid rind damage at the stem attachment point, similar in principle to the citrus harvest-technique consideration already discussed)"
+      },
+      "description": "Harvest timing assessment combines visual rind characteristics with the practical tap-sound test and, ideally, periodic TSS sampling to confirm sweetness given the fruit's limited post-harvest ripening capacity",
+      "defects": "Premature harvest → under-sweet fruit with limited capacity to improve post-harvest; harvest-technique damage to the rind (pulling rather than clipping) → entry points for spoilage organisms",
+      "fssaiImpact": "No formal regulatory standard; harvest timing and technique are quality/loss-prevention considerations"
+    },
+    {
+      "step": "Washing & Grading",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Water washing to remove field debris",
+        "Criteria": "Size, rind color/condition, absence of cracks or insect damage",
+        "Equipment": "Manual sorting (predominant) or mechanical grading at larger operations"
+      },
+      "description": "Cleaning and classification into market grades based on external rind characteristics",
+      "defects": "Including rind-damaged fruit in market lots → spoilage risk during subsequent storage/transport",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level"
+    },
+    {
+      "step": "Storage (Whole Fruit)",
+      "icon": "📦",
+      "specs": {
+        "Storage Temp": "5–8°C, 90–95% RH",
+        "Shelf Life": "2–3 months — notably good storage life leveraging the protective rind structure"
+      },
+      "description": "Whole pomegranate's relatively favorable storage characteristics among fresh fruits supports extended market availability and reduced post-harvest loss compared to many more perishable fruits already covered on this platform",
+      "defects": "Storage outside the optimal temperature/humidity range → husk scald or cracking, compromising the fruit's storage advantage",
+      "fssaiImpact": "No specific regulatory storage mandate beyond general fresh-produce provisions"
+    },
+    {
+      "step": "Aril Extraction (For Fresh Arils or Juice, Where Applicable)",
+      "icon": "🔪",
+      "specs": {
+        "Method": "Manual or mechanical separation of the juice-filled arils from the bitter pith/membrane — a notably more labor-intensive process than juicing most other fruits, given the need to avoid pith inclusion which would introduce unwanted bitterness",
+        "Equipment": "Manual extraction (common for fresh arils) or specialized mechanical extractors/juicers designed to minimize pith contact for commercial juice production"
+      },
+      "description": "This extraction step is genuinely more technically demanding than for most fruits given pomegranate's distinctive internal structure — efficient, pith-free extraction requires either careful manual technique or purpose-designed mechanical equipment, distinguishing pomegranate processing from simpler fruit juice extraction",
+      "defects": "Excessive pith inclusion during extraction → unwanted bitterness in the final juice/aril product, a genuine, specific quality-control challenge for this fruit",
+      "fssaiImpact": "Extraction technique/equipment quality directly determines whether the resulting juice or fresh aril product achieves the characteristic flavor profile consumers expect, without the bitter notes that improper extraction introduces"
+    },
+    {
+      "step": "Juice Pasteurization (For Packaged Pomegranate Juice)",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "HTST or batch pasteurization, similar in principle to other fruit juice pasteurization already covered on this platform",
+        "Temp": "85–95°C, brief duration",
+        "Purpose": "Ensure microbiological safety and extend shelf life of the packaged juice product"
+      },
+      "description": "Standard thermal pasteurization for packaged pomegranate juice, following similar principles to other fruit juice processing already documented on this platform",
+      "defects": "Inadequate pasteurization → microbiological safety risk in the packaged product",
+      "fssaiImpact": "FSSAI mandates appropriate thermal processing for commercially packaged fruit juices, consistent with general fruit juice safety standards"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally lower documented direct pathogen-outbreak association for the whole fruit given the tough protective rind; risk increases for processed products (juice, fresh arils) where the protective barrier is breached"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (fungal rot, can develop internally even with limited external rind symptoms in some cases, since internal chamber conditions can support fungal growth somewhat independently of obvious external rind damage)",
+      "Botrytis cinerea (grey mold)",
+      "Bacterial soft rot, particularly relevant once the rind is breached (e.g. for aril extraction)"
+    ],
+    "storage": "Whole fruit: 5–8°C, 90–95% RH, 2–3 months — notably good storage life among fresh fruits given the protective rind structure. Once cut/arils extracted: refrigerate at 4°C and consume within 3-5 days, since removing the protective rind barrier substantially shortens the safe storage window, similar in principle to the cut-fruit risk pattern already discussed for watermelon."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Sale of pomegranate juice diluted with water/sugar/cheaper fruit juice without disclosure, or made from lower-quality fruit including excessive pith",
+      "detection": "Sugar/acid profile analysis; anthocyanin content testing (genuine pomegranate juice should show characteristic anthocyanin levels); sensory evaluation for excessive bitterness indicating pith contamination",
+      "health": "Primarily economic fraud and nutritional misrepresentation; excessive pith inclusion, while not acutely toxic, significantly degrades the genuine product's characteristic quality"
+    }
+  ],
+  "storage": "5–8°C, 90–95% RH",
+  "shelfLife": "2–3 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Fruits Schedule (whole fruit); FSS (Food Products Standards) Regulations 2011 covers packaged pomegranate juice under general fruit juice product standards requiring appropriate pasteurization. Agmark grading standards (DACS) for fresh pomegranate, with Maharashtra's Solapur region being a particularly significant production area relevant to domestic grading/trade practices.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1541344999736-83eca272f6fc?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

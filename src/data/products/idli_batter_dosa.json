@@ -1,0 +1,159 @@
+{
+  "id": "idli_batter_dosa",
+  "slug": "idli_batter_dosa",
+  "name": "Idli Batter (Fermented)",
+  "scientificName": "Fermented rice and urad dal batter (Leuconostoc mesenteroides, Enterococcus faecalis, and other lactic acid bacteria-mediated fermentation)",
+  "nova": 3,
+  "icon": "🍚",
+  "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&auto=format&fit=crop",
+  "origin": "South India; idli is documented in South Indian culinary/literary references dating back over a thousand years, making it one of the oldest continuously-practiced fermented food traditions still in everyday use across the subcontinent",
+  "category": "Fermented Foods",
+  "subcategory": null,
+  "overview": "Idli batter is a NOVA 3 fermented food — par-boiled rice and de-husked split black gram (urad dal) are soaked, ground, and naturally fermented using the lactic acid bacteria and yeasts naturally present on the raw materials and in the environment (no added starter culture in traditional practice), using only Group 1 ingredients (rice, urad dal, salt) combined via a traditional fermentation process with no industrial additives. The fermentation serves multiple genuinely important functions beyond flavor: it leavens the batter (CO₂ production gives idli its characteristic light, spongy texture without any added baking powder), meaningfully improves protein digestibility and B-vitamin content (notably riboflavin and folate) compared to the unfermented raw ingredients, and reduces certain anti-nutritional factors present in the raw legume/cereal combination.",
+  "nutrition": {
+    "moisture": 50,
+    "protein": 4.5,
+    "fat": 0.8,
+    "ash": 0.6,
+    "fibre": 0.5,
+    "carbs": 24
+  },
+  "labValues": {
+    "moisture": 50,
+    "protein": 4.5,
+    "fat": 0.8,
+    "ash": 0.6,
+    "fibre": 0.5,
+    "carbs": 24
+  },
+  "qualityParameters": [
+    {
+      "name": "Batter pH",
+      "fssai": "Not specifically regulated; the standard practical fermentation-progress indicator used in both home and commercial production",
+      "unit": "pH units",
+      "principle": "Fermentation by lactic acid bacteria progressively lowers pH from the initial near-neutral ground-batter value to approximately 4.5–5.0 at proper fermentation completion — this pH drop is both a flavor/quality marker and provides some inherent antimicrobial benefit",
+      "method": "pH meter or, in traditional practice, simple taste/smell and visual rise assessment",
+      "typical": "Starting pH ~6.0–6.5 (fresh ground batter); properly fermented batter typically reaches pH 4.5–5.0"
+    },
+    {
+      "name": "Batter Volume Increase (Leavening)",
+      "fssai": "Not regulated; the primary visual/practical fermentation-success indicator in both home and commercial settings",
+      "unit": "% volume increase",
+      "principle": "CO₂ gas production by fermenting microorganisms causes the batter to visibly rise — this volume increase is the most immediately observable sign of adequate fermentation, analogous in principle (though biologically distinct, being bacterial/yeast rather than purely yeast-driven) to bread dough rising",
+      "method": "Visual/volumetric comparison before and after fermentation",
+      "typical": "Properly fermented batter shows substantial visible volume increase, often described as doubling or more under good fermentation conditions"
+    },
+    {
+      "name": "Rice-to-Urad Dal Ratio",
+      "fssai": "Not regulated; a key recipe/quality parameter affecting both texture and fermentation characteristics",
+      "unit": "ratio (by volume or weight)",
+      "principle": "The relative proportion of rice to urad dal affects both the final texture (urad dal contributes to the batter's characteristic stickiness/structure, partly from its mucilaginous polysaccharide content) and fermentation dynamics, since the two ingredients contribute somewhat different nutrient substrates to the fermenting microbial community",
+      "method": "Standard recipe formulation (commonly cited traditional ratios fall in a range, with some regional/recipe variation)",
+      "typical": "Traditional ratios commonly range around 3:1 to 4:1 (rice:urad dal) by volume, with meaningful regional and recipe-specific variation"
+    },
+    {
+      "name": "Fermentation Temperature",
+      "fssai": "Not regulated; critical practical process parameter",
+      "unit": "°C",
+      "principle": "Fermentation rate and microbial community development are temperature-dependent — warmer ambient temperatures (typical of South Indian climate) generally support faster fermentation, which is part of why this specific fermented-food tradition developed and remains practical in this particular climatic region, while batter fermentation in cooler climates requires longer time or supplemental warming",
+      "method": "Ambient temperature monitoring; practical experience-based timing adjustment",
+      "typical": "Faster fermentation (6–12 hours) in warm ambient conditions (typically South Indian climate); considerably slower in cooler conditions, sometimes requiring 18–24+ hours or supplemental warmth (e.g. a slightly warmed oven or insulated container) in colder climates/seasons"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Soaking",
+      "icon": "💧",
+      "specs": {
+        "Method": "Parboiled rice and de-husked split urad dal soaked separately in water",
+        "Time": "4–8 hours (rice); 4–6 hours (urad dal) — soaked separately because the two ingredients have different optimal soaking times and water absorption characteristics",
+        "Purpose": "Soften the grains/legume for efficient grinding and to begin hydrating the substrate for the subsequent fermentation stage"
+      },
+      "description": "Separate soaking of the two main ingredients accounts for their different physical/hydration characteristics, setting up both for efficient subsequent grinding",
+      "defects": "Insufficient soaking → difficult grinding, coarser batter texture; excessive soaking → some nutrient leaching into soak water",
+      "fssaiImpact": "No formal regulatory standard; this is purely a traditional process-quality consideration"
+    },
+    {
+      "step": "Grinding",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "Traditional stone wet-grinder (still widely preferred, including commercially, for the specific aeration and texture characteristics it imparts to the batter) or motorized wet-grinder/mixer at modern/commercial scale",
+        "Consistency": "Smooth but with some characteristic texture retained, particularly for the urad dal component, which contributes notably to the batter's final aerated structure"
+      },
+      "description": "Wet-grinding of the soaked ingredients into a smooth batter — traditional stone-grinding is specifically credited (in both popular and some food-science discussion) with incorporating air into the batter in a way that supports better fermentation and final texture compared to high-speed motorized grinding, though motorized grinding remains the dominant practical method at commercial scale",
+      "defects": "Over-grinding into an overly smooth, dense paste → reduced air incorporation and potentially less optimal fermentation/final texture; under-grinding → coarse, gritty texture",
+      "fssaiImpact": "Grinding method/quality is a genuine, food-science-relevant determinant of final product texture, an area where traditional method retains some demonstrable advantage recognized even in commercial practice"
+    },
+    {
+      "step": "Mixing & Salting",
+      "icon": "🥣",
+      "specs": {
+        "Method": "Ground rice and urad dal batters combined, salt added",
+        "Salt Level": "Typically a modest proportion, primarily for flavor at this stage rather than significant preservative function (unlike the much higher-salt fermented condiments covered elsewhere on this platform)",
+        "Purpose": "Combine the two ground components into the final batter base for fermentation"
+      },
+      "description": "Combining the separately-ground components into the unified batter that will undergo fermentation, with salt addition primarily serving a flavor role at this stage",
+      "defects": "Uneven mixing → inconsistent fermentation across the batch",
+      "fssaiImpact": "No specific regulatory consideration at this stage beyond general food-handling hygiene"
+    },
+    {
+      "step": "Fermentation",
+      "icon": "🦠",
+      "specs": {
+        "Method": "Batter left covered at warm ambient temperature, relying on naturally-occurring lactic acid bacteria (e.g. Leuconostoc mesenteroides, which also plays an analogous early-stage role in sauerkraut/kimchi fermentation discussed elsewhere on this platform) and yeasts present on the raw materials and in the environment — no added starter culture in traditional home/small-vendor practice",
+        "Time": "6–12 hours (warm climate) to 18–24+ hours (cooler conditions)",
+        "Temp": "Ideally 25–30°C for efficient fermentation",
+        "Endpoint": "Visible volume increase (rise) and characteristic mild sour aroma development"
+      },
+      "description": "This is the defining transformation step — natural fermentation by the ambient/raw-material-borne microbial community produces CO₂ (leavening the batter) and lactic acid (lowering pH, developing characteristic flavor, and improving nutritional digestibility/B-vitamin content compared to the unfermented raw ingredients)",
+      "defects": "Under-fermentation (too short a time or too cool a temperature) → dense, flat idli/dosa with inadequate leavening and underdeveloped flavor; over-fermentation → excessively sour flavor and potential textural/structural breakdown",
+      "fssaiImpact": "Fermentation adequacy is the single most important quality determinant for this product — there is no other process step that can compensate for inadequate fermentation, making this the defining technical control point analogous to the curd fermentation step already covered in depth on this platform"
+    },
+    {
+      "step": "Cooking (Steaming for Idli / Pan-cooking for Dosa)",
+      "icon": "🔥",
+      "specs": {
+        "Idli": "Steamed in dedicated idli molds/stands, 95–100°C, 10–15 minutes",
+        "Dosa": "Spread thin on a hot griddle (tava), 200–250°C surface temperature, 1–3 minutes per side, often with oil",
+        "Purpose": "Set the fermented batter's structure through heat (protein coagulation, starch gelatinization) into the final cooked product"
+      },
+      "description": "The same fermented batter base is cooked via two quite different methods depending on the intended final product — steaming preserves and sets the batter's aerated, risen structure for soft, spongy idli, while griddle-cooking creates dosa's characteristic thin, crisp-edged form",
+      "defects": "Idli: under-steaming → gummy, undercooked texture; over-steaming → excessive dryness/toughness. Dosa: insufficient griddle temperature → pale, undercooked, sticking dosa; excessive temperature → burning before adequate spreading/cooking",
+      "fssaiImpact": "Adequate cooking temperature for both formats provides a final thermal food-safety step beyond the fermentation process's inherent acidification benefit"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Bacillus cereus and other spore-formers can be a concern if fermented batter is held at unsafe temperatures for extended periods after the fermentation process completes, similar to general cooked/fermented starchy-food holding-temperature principles",
+      "Generally low pathogen risk during active, properly-progressing fermentation itself given the rapidly acidifying, increasingly inhospitable environment for most pathogens as lactic acid bacteria establish dominance"
+    ],
+    "spoilage": [
+      "Over-fermentation leading to excessive sourness and eventual off-flavor/spoilage if held too long, particularly in warm conditions",
+      "Unwanted mold growth on the batter surface if exposed to air for very extended periods or in unhygienic conditions",
+      "Yeasts contributing to the fermentation are generally beneficial in this context (contributing to leavening and flavor) rather than spoilage organisms, distinguishing the desired fermentation community from spoilage-pattern microbial growth"
+    ],
+    "storage": "Fermented batter: 4°C refrigerated, 3–5 days (fermentation continues very slowly under refrigeration, gradually increasing sourness over this period — many regular consumers actually prefer batter with a few days' refrigerated aging for enhanced sour flavor development). Unrefrigerated, actively fermenting batter at warm ambient temperature should be used within about 1-2 days of reaching peak fermentation to avoid excessive over-souring or spoilage onset."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Use of inferior, old, or improperly stored rice/urad dal that ferments poorly or inconsistently, sometimes addressed informally with shortcuts (e.g. excessive added commercial yeast/baking soda) that depart from the traditional natural-fermentation process",
+      "detection": "Sensory evaluation (texture, rise quality, characteristic fermented aroma); informal practice rather than a formal regulatory testing matter for this largely home/small-vendor-produced food",
+      "health": "Primarily a quality/authenticity rather than acute safety concern when raw materials are otherwise sound; using baking soda as a leavening shortcut instead of genuine fermentation forfeits the nutritional digestibility/B-vitamin enhancement that proper fermentation provides"
+    }
+  ],
+  "storage": "4°C refrigerated",
+  "shelfLife": "3–5 days (refrigerated)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — general food-safety/hygiene provisions for fermented cereal-legume products; idli/dosa batter is predominantly home-made or small-vendor-produced in India, placing it largely under general food-handling hygiene guidance rather than a dedicated product-specific compositional FSSAI standard. Commercially packaged/branded idli-dosa batter products fall under FSS (Food Products Standards) Regulations 2011 general processed-food labelling and safety requirements.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

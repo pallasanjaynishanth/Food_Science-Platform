@@ -1,0 +1,160 @@
+{
+  "id": "orange",
+  "slug": "orange",
+  "name": "Orange",
+  "scientificName": "Citrus sinensis (L.) Osbeck (sweet orange); Citrus reticulata (mandarin/loose-skin types like the widely grown Nagpur orange) are also commonly marketed as 'orange' in India",
+  "nova": 1,
+  "icon": "🍊",
+  "image": "https://images.unsplash.com/photo-1611080626919-7cf5a9dfa713?w=600&auto=format&fit=crop",
+  "origin": "Southeast/East Asia (China region); Nagpur in Maharashtra is India's most significant orange-growing region, historically earning the city the moniker 'Orange City'",
+  "category": "Fruits",
+  "subcategory": null,
+  "overview": "Orange is a NOVA 1 citrus fruit, harvested and graded with no substances added. Like grapes, citrus fruits are non-climacteric — they do not continue ripening or sweetening meaningfully after harvest, making harvest-timing similarly consequential. Oranges are rich in vitamin C and various flavonoids (notably hesperidin), and the characteristic peel oil (containing limonene and other terpenes) is responsible for the fruit's distinctive aroma, released when the skin is broken/zested.",
+  "nutrition": {
+    "moisture": 87.6,
+    "protein": 0.9,
+    "fat": 0.1,
+    "ash": 0.4,
+    "fibre": 0.4,
+    "carbs": 10.9
+  },
+  "labValues": {
+    "moisture": 87.6,
+    "protein": 0.9,
+    "fat": 0.1,
+    "ash": 0.4,
+    "fibre": 0.4,
+    "carbs": 10.9
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated for fresh fruit; key harvest-maturity indicator given non-climacteric ripening",
+      "unit": "°Brix",
+      "principle": "Reflects sugar accumulation at harvest, critical given citrus's non-climacteric nature meaning sweetness will not improve post-harvest",
+      "method": "Refractometer on expressed juice",
+      "typical": "9–12°Brix at proper harvest maturity, variety-dependent"
+    },
+    {
+      "name": "TSS/Acid Ratio (Brix-to-Acid Ratio)",
+      "fssai": "Often used informally/regionally as a harvest-maturity index; not a formal FSSAI standard but a widely-applied practical citrus industry benchmark",
+      "unit": "ratio",
+      "principle": "This ratio is the standard citrus industry maturity index — a properly balanced ratio indicates optimal harvest timing, while a low ratio (high acid relative to sugar) indicates immaturity",
+      "method": "Combined TSS (refractometer) and titratable acidity (titration) measurement, then calculated as a ratio",
+      "typical": "Target ratios vary by variety and regional standard, but the ratio approach itself is a widely recognized citrus maturity assessment method internationally"
+    },
+    {
+      "name": "Peel Color Development",
+      "fssai": "Not regulated; visual maturity/market-appeal indicator",
+      "unit": "visual color assessment",
+      "principle": "In many growing regions, orange peel color does not perfectly correlate with internal ripeness (a fruit can be internally mature while the peel remains partially green, particularly in warmer growing climates) — this is a recognized citrus-specific quality/marketing consideration distinct from internal eating quality",
+      "method": "Visual assessment against color reference standards; sometimes supplemented with TSS/acid testing for more reliable maturity confirmation",
+      "typical": "Variable; color alone can be a somewhat unreliable maturity indicator for citrus compared to TSS/acid measurement"
+    },
+    {
+      "name": "Juice Content/Yield",
+      "fssai": "Not regulated for fresh fruit; quality/processing-suitability indicator",
+      "unit": "% juice by weight",
+      "principle": "Relevant both for direct consumer eating-quality assessment and for processing-grade selection (juice extraction)",
+      "method": "Mechanical juice extraction and weighing",
+      "typical": "Varies by variety; processing-grade oranges are often selected partly for favorable juice yield characteristics"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🍊",
+      "specs": {
+        "Maturity Indicator": "TSS/acid ratio testing combined with size and color assessment — critical given citrus's non-climacteric nature",
+        "Equipment": "Hand-picking with clippers (cutting the stem rather than pulling, to avoid 'plugging' — a peel puncture at the stem attachment point that becomes a significant disease-entry point)"
+      },
+      "description": "Careful hand-harvesting with attention to avoiding stem-end injury, which represents the primary entry point for the dominant post-harvest spoilage fungi (Penicillium species) affecting this fruit",
+      "defects": "Pulling fruit rather than clipping → stem-end peel puncture ('plugging'), creating a direct entry point for Penicillium rot organisms — a well-documented, specific harvest-technique concern for citrus",
+      "fssaiImpact": "Harvest technique (clipping versus pulling) is a genuinely significant, specific determinant of subsequent storage disease incidence for this fruit"
+    },
+    {
+      "step": "Degreening (Where Applicable)",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "Ethylene gas treatment (similar in principle to the ripening treatments already covered for mango, banana, and tomato on this platform, though serving a somewhat different purpose here)",
+        "Purpose": "Accelerate peel color change (chlorophyll breakdown) in fruit that is internally mature but still shows green peel coloration, addressing the color-maturity disconnect noted in the parameters section"
+      },
+      "description": "Unlike climacteric fruit ripening treatments that advance overall fruit maturity, citrus degreening specifically targets peel color development in already-internally-mature fruit, an important distinction reflecting citrus's non-climacteric biology",
+      "defects": "Excessive degreening exposure → peel quality issues; this treatment does not and cannot improve internal eating quality, only peel appearance, given the fruit's non-climacteric nature",
+      "fssaiImpact": "FSSAI permits ethylene-based degreening treatment as a legitimate practice distinct from any prohibited or unauthorized coloring methods"
+    },
+    {
+      "step": "Washing & Waxing",
+      "icon": "🚿",
+      "specs": {
+        "Washing": "Water washing with mild sanitizer to remove field debris and surface contaminants",
+        "Waxing": "Food-grade wax application (similar in principle to the practice already discussed for apple and other fruits on this platform) to restore shine lost during washing and reduce moisture loss during distribution"
+      },
+      "description": "Cleaning and optional waxing to improve appearance and extend distribution shelf life",
+      "defects": "Excessive or non-food-grade wax → the adulteration concern discussed for other waxed produce on this platform",
+      "fssaiImpact": "FSSAI permits specific food-grade waxes at controlled levels"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size, color, absence of peel damage/disease, juice-content-correlated density characteristics",
+        "Equipment": "Manual sorting or mechanical/optical grading lines at larger operations",
+        "Grades": "Size and visual-quality based per Agmark standards"
+      },
+      "description": "Sorting into market grades, with particular attention to removing fruit showing any early Penicillium infection signs given this disease's rapid spread potential in storage",
+      "defects": "Including infected fruit in bulk storage → significant spoilage spread risk, similar in principle to the Botrytis concern already discussed for grapes",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Corrugated fiberboard cartons (premium/export), mesh bags or crates (domestic retail)",
+        "Storage Temp": "5–8°C, 90–95% RH",
+        "Shelf Life": "3–8 weeks depending on variety and conditions"
+      },
+      "description": "Final packaging and storage leveraging citrus's reasonably favorable storage characteristics among common fresh fruits",
+      "defects": "Inadequate cold-chain maintenance → accelerated Penicillium development, particularly at any pre-existing peel injury sites",
+      "fssaiImpact": "No specific FSSAI packaging mandate beyond general fresh-produce provisions; Agmark grading underlies wholesale classification"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally lower documented direct pathogen-outbreak association for whole fresh citrus compared to some other produce categories, given the fruit's relatively protective peel and naturally acidic juice (low pH is itself somewhat inhibitory to many pathogens, distinguishing citrus from less-acidic produce)"
+    ],
+    "spoilage": [
+      "Penicillium digitatum (green mold) and Penicillium italicum (blue mold) — the two dominant post-harvest citrus spoilage fungi, both characteristically starting at injury sites on the peel and spreading as powdery colored mold",
+      "Geotrichum candidum ('sour rot')",
+      "Diplodia natalensis (stem-end rot)"
+    ],
+    "storage": "5–8°C, 90–95% RH for medium-term storage (citrus shows somewhat less extreme chilling sensitivity than some tropical fruits like mango or banana already covered on this platform, though prolonged storage below this range can still cause some quality issues for certain varieties). Shelf life 3–8 weeks depending on variety and storage conditions — citrus generally offers reasonably good storage life among common fruits, supporting extended market availability."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Artificial color/dye application to enhance peel color appearance, particularly relevant given the color-maturity disconnect noted above that can make some properly mature fruit appear less visually appealing without treatment",
+      "detection": "Visual inspection for unnaturally uniform/intense coloring; chemical dye testing if suspected",
+      "health": "Unauthorized synthetic colorants carry toxicity/allergy risk; FSSAI permits specific approved treatments at controlled levels, with the concern being unauthorized substances or excessive application"
+    },
+    {
+      "adulterant": "Excessive pesticide/fungicide residue, relevant to citrus given susceptibility to various pests and post-harvest fungal diseases",
+      "detection": "Multi-residue GC-MS/LC-MS screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "3–8°C, 90–95% RH",
+  "shelfLife": "4–8 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Fruits Schedule. Ethylene-based degreening permitted; unauthorized/excessive synthetic coloring prohibited. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. Food-grade wax coating permitted under FSS Food Additive Regulations. Agmark grading standards (DACS) for fresh citrus.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1611080626919-7cf5a9dfa713?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

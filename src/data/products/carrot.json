@@ -1,0 +1,176 @@
+{
+  "id": "carrot",
+  "slug": "carrot",
+  "name": "Carrot",
+  "scientificName": "Daucus carota subsp. sativus",
+  "nova": 1,
+  "icon": "🥕",
+  "image": "https://images.unsplash.com/photo-1447175008436-054170c2e979?w=600&auto=format&fit=crop",
+  "origin": "Central Asia/Persia (modern Afghanistan/Iran region); the original domesticated carrots were purple/yellow, with the now-dominant orange variety developed primarily in the Netherlands by the 17th century (selected to be rich in beta-carotene)",
+  "category": "Vegetables",
+  "subcategory": "root",
+  "overview": "Carrot is a NOVA 1 root vegetable, harvested, washed, and graded with no substances added. It is one of the richest common dietary sources of beta-carotene (pro-vitamin A), whose absorption is notably enhanced by the presence of dietary fat and by cooking, which ruptures the tough plant cell walls that otherwise limit raw carotenoid bioavailability. India grows both temperate (orange, European-origin) and indigenous tropical (often red/black, e.g. the Black Carrot used in North Indian 'kanji') carrot types.",
+  "nutrition": {
+    "moisture": 88.2,
+    "protein": 0.9,
+    "fat": 0.2,
+    "ash": 1,
+    "fibre": 1.2,
+    "carbs": 9.6
+  },
+  "labValues": {
+    "moisture": 88.2,
+    "protein": 0.9,
+    "fat": 0.2,
+    "ash": 1,
+    "fibre": 1.2,
+    "carbs": 9.6
+  },
+  "qualityParameters": [
+    {
+      "name": "Beta-Carotene Content",
+      "fssai": "Not regulated for fresh carrot; declared on nutritional labels for processed products",
+      "unit": "mg/100g or µg/100g",
+      "principle": "Beta-carotene gives carrot its characteristic orange color and serves as a pro-vitamin A source; content varies significantly by variety, with deep orange varieties bred specifically for higher beta-carotene than pale or purple heritage types",
+      "method": "HPLC with UV-Vis detection, or spectrophotometric extraction",
+      "typical": "6,000–12,000 µg/100g (orange varieties); lower in pale/white carrot types"
+    },
+    {
+      "name": "Total Soluble Solids (TSS)",
+      "fssai": "Not regulated; quality/sweetness and processing-suitability indicator",
+      "unit": "°Brix",
+      "principle": "Higher TSS correlates with sweetness (carrots accumulate sugars, particularly after cold exposure post-harvest) and is relevant for processing-grade selection (juice, baby food purees)",
+      "method": "Refractometer on expressed juice",
+      "typical": "7–11°Brix"
+    },
+    {
+      "name": "Core-to-Cortex Ratio / Core Color",
+      "fssai": "Not regulated; quality/grading parameter",
+      "unit": "qualitative/visual + instrumental",
+      "principle": "A smaller, less woody core relative to the outer cortex generally indicates better eating quality (more tender, less fibrous); core color uniformity with the outer flesh is also a quality marker",
+      "method": "Cross-sectional visual assessment, sometimes supported by texture analyzer measurements",
+      "typical": "Smaller core proportion preferred in premium fresh-market grades"
+    },
+    {
+      "name": "Nitrate Content",
+      "fssai": "Not specifically capped for fresh carrot in India",
+      "unit": "mg/kg fresh weight",
+      "principle": "Like spinach, carrot can accumulate nitrate from fertilizer application, though typically at lower levels than leafy greens given the root (rather than leaf) tissue's different nitrate handling",
+      "method": "Ion-selective electrode or HPLC nitrate quantification",
+      "typical": "Generally lower than leafy greens; variable with fertilization practice"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🥕",
+      "specs": {
+        "Maturity Indicator": "Root diameter and color development reaching target size/grade, typically 70–100 days after sowing depending on variety",
+        "Equipment": "Hand-pulling (smallholder) or mechanical carrot harvesters (larger commercial operations)"
+      },
+      "description": "Roots are lifted once they reach target market size — carrots can be left in the ground somewhat longer than many vegetables without major quality loss, providing some harvest timing flexibility",
+      "defects": "Harvesting damage (broken/cracked roots from mechanical harvesting) → entry points for soft rot organisms during storage",
+      "fssaiImpact": "Mechanical harvest damage is a primary determinant of subsequent storage rot rates"
+    },
+    {
+      "step": "Washing & Cleaning",
+      "icon": "🚿",
+      "specs": {
+        "Method": "High-pressure water washing/brushing to remove adhering soil",
+        "Equipment": "Rotary brush washers or high-pressure spray lines at commercial packing facilities",
+        "Purpose": "Remove soil (which can carry soil-borne pathogens) and improve visual market appeal"
+      },
+      "description": "Thorough washing is particularly important for carrots given their direct soil contact and documented association with soil-borne pathogen contamination",
+      "defects": "Using contaminated wash water → cross-contamination risk across the washed batch; inadequate washing → retained soil and associated microbial load",
+      "fssaiImpact": "Wash water quality is a meaningful food-safety control point given carrot's soil-contact growing environment"
+    },
+    {
+      "step": "Topping & Grading",
+      "icon": "✂️",
+      "specs": {
+        "Topping": "Removal of the green leafy top (if sold topped rather than with greens attached)",
+        "Equipment": "Mechanical toppers, size/length graders",
+        "Grades": "Size and visual-quality based grading per Agmark standards"
+      },
+      "description": "Removal of foliage (where applicable) and sorting by size, straightness, and absence of defects/cracks/forking",
+      "defects": "Poor grading → mixed-quality batches with inconsistent market value",
+      "fssaiImpact": "Agmark grading underlies wholesale market classification"
+    },
+    {
+      "step": "Cooling & Storage",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Hydrocooling or forced-air cooling immediately post-harvest, followed by cold storage",
+        "Storage Temp": "0–2°C, 95–98% RH",
+        "Shelf Life": "4–6 months under proper cold storage — notably long among common vegetables"
+      },
+      "description": "Rapid cooling and subsequent cold storage exploit carrot's relatively good storage characteristics compared to many vegetables, supporting extended market availability",
+      "defects": "Storage with ethylene-producing produce (apples, pears) → bitterness development in carrots from ethylene exposure, a well-documented cross-commodity storage incompatibility",
+      "fssaiImpact": "No specific regulatory storage mandate, though proper cold storage is the primary determinant of extended shelf-life market supply"
+    },
+    {
+      "step": "Processing (for Juice/Baby Food, where applicable)",
+      "icon": "🏭",
+      "specs": {
+        "Pre-treatment": "Washing, peeling, blanching (90–95°C, 2–3 minutes — inactivates enzymes that would otherwise cause off-flavors/color loss)",
+        "Juice Extraction": "Mechanical pressing or pulping",
+        "Pasteurization": "85–90°C for juice/puree to ensure microbiological safety given documented pathogen risk in unpasteurized carrot juice"
+      },
+      "description": "Industrial processing for juice or baby food purees requires enzyme inactivation (blanching) and thermal pasteurization, both critical given carrot juice's specific documented history of pathogen-related illness when sold unpasteurized",
+      "defects": "Skipping pasteurization on juice products → genuine, documented pathogen risk (notably implicated in historical botulism and other foodborne illness outbreaks internationally when unpasteurized)",
+      "fssaiImpact": "FSSAI mandates pasteurization for commercially sold carrot juice given this established risk history — unpasteurized fresh-pressed juice for immediate consumption is a different risk category than packaged shelf product"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Fresh": "Perforated plastic bags or mesh nets (retail), bulk crates (wholesale)",
+        "Processed": "Aseptic cartons/bottles (juice), retort pouches/jars (baby food puree)",
+        "Shelf Life": "4–6 months (fresh, cold-stored); 9–12 months (pasteurized juice, sealed); 12–18 months (retort-processed baby food)"
+      },
+      "description": "Packaging format matched to product type and intended shelf-stability requirement",
+      "defects": "Inadequate packaging on fresh carrots → moisture loss and limpness over time, though this is primarily a quality rather than safety concern for whole fresh roots",
+      "fssaiImpact": "FSSAI labelling requirements apply fully to processed carrot products (juice, baby food) including pasteurization/thermal-process declaration"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "E. coli O157:H7 and Salmonella spp. (root vegetables can carry soil-borne pathogens on the surface, with documented outbreak associations particularly in minimally processed/pre-cut carrot products and unpasteurized carrot juice)",
+      "Listeria monocytogenes (relevant for pre-cut/bagged carrot products under refrigeration)"
+    ],
+    "spoilage": [
+      "Sclerotinia sclerotiorum (white mold/watery soft rot, common in cold storage)",
+      "Botrytis cinerea (grey mold)",
+      "Erwinia carotovora (bacterial soft rot — wet, foul-smelling breakdown, similar to onion/potato soft rot)",
+      "Natural sprouting/regreening at the crown if exposed to light during storage"
+    ],
+    "storage": "0–2°C, 95–98% RH for long-term storage (carrots store notably well among root vegetables, lasting weeks to months under proper refrigeration). Avoid storing with ethylene-producing fruits (apples, pears) — carrots are sensitive to ethylene exposure, which causes bitterness development. Fresh-cut/pre-peeled carrot products require strict refrigeration given documented pathogen-risk in minimally processed formats."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Synthetic orange dye coating to enhance color appearance, particularly on lower-grade or slightly aged carrots",
+      "detection": "Visual inspection for unnaturally uniform/bright coloring; chemical dye testing if suspected",
+      "health": "Unauthorized synthetic colorants carry allergy/toxicity risk and represent a clear regulatory violation when detected"
+    },
+    {
+      "adulterant": "Excessive pesticide residue from non-compliant pre-harvest intervals",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs; root vegetables generally show lower residue risk than leafy greens due to soil barrier, but residues can still occur from soil-applied pesticides"
+    }
+  ],
+  "storage": "0–2°C, 95–98% RH",
+  "shelfLife": "4–6 months (cold storage)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. FSS (Food Products Standards) Regulations 2011 covers processed carrot products (juice, baby food) including mandatory pasteurization/thermal processing standards given documented pathogen-risk history in unpasteurized carrot juice internationally. Agmark grading standards (DACS) for fresh carrot.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1447175008436-054170c2e979?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

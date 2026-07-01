@@ -1,0 +1,134 @@
+{
+  "id": "banana",
+  "slug": "banana",
+  "name": "Banana (Musa acuminata)",
+  "scientificName": "Musa acuminata Colla / Musa paradisiaca L.",
+  "nova": 1,
+  "icon": "🍌",
+  "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&auto=format&fit=crop",
+  "origin": "Southeast Asia / Papua New Guinea",
+  "category": "Fruits",
+  "subcategory": "tropical",
+  "overview": "Banana is a NOVA 1 climacteric fruit — harvested green and ripened under ethylene. Among the world's most consumed fruits. Rich in potassium (358 mg/100g), vitamin B6, resistant starch (unripe), and pectin. Cultivar Cavendish dominates global trade (>50% of exports).",
+  "nutrition": {
+    "moisture": 74.9,
+    "protein": 1.1,
+    "fat": 0.2,
+    "ash": 0.8,
+    "fibre": 2.6,
+    "carbs": 22.8
+  },
+  "labValues": {
+    "moisture": 74.9,
+    "protein": 1.1,
+    "fat": 0.2,
+    "ash": 0.8,
+    "fibre": 2.6,
+    "carbs": 22.8
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS)",
+      "fssai": "Min 18°Brix (ripe Cavendish)",
+      "unit": "°Brix",
+      "principle": "Sugar content index; increases from ~5°Brix (green) to 18–22°Brix (ripe yellow)",
+      "method": "Refractometer at 20°C",
+      "typical": "20–23°Brix (fully ripe)"
+    },
+    {
+      "name": "Peel Color (DOLE scale)",
+      "fssai": "Stage 5–7 for retail consumption",
+      "unit": "Color Stage 1–7",
+      "principle": "Banana ripeness index: 1=all green → 7=all yellow with brown patches. Chlorophyll breakdown (green→yellow) via ethylene-induced chlorophyllase",
+      "method": "Visual assessment against DOLE banana color chart",
+      "typical": "Stage 6–7 (retail ripe)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting (Bunch Stage)",
+      "icon": "🍌",
+      "specs": {
+        "Harvest Stage": "75–80% maturity (full, green fingers; no angular ridges)",
+        "Days After Flower Emergence": "75–90 days (Cavendish)",
+        "Equipment": "Machete, harvesting poles, padded crates"
+      },
+      "description": "Manual cutting of banana bunches at correct physiological stage — harvested green for export and delayed for domestic",
+      "defects": "Under-mature: poor eating quality; Over-mature: short shelf life, field disease entry",
+      "fssaiImpact": "No quality standard for fresh banana under FSSAI; Agmark grade applies"
+    },
+    {
+      "step": "Dehanding & Washing",
+      "icon": "🚿",
+      "specs": {
+        "Chemical": "Alum or 100 ppm sodium hypochlorite wash",
+        "Purpose": "Remove crown latex (causes staining), debris, surface organisms",
+        "Equipment": "Washing tank, debudding tool"
+      },
+      "description": "Separation of individual hands (clusters of fingers) from main bunch stalk; washing to remove latex and surface contamination",
+      "defects": "Excessive latex → dark staining; inadequate washing → crown rot spread",
+      "fssaiImpact": "Wash water quality (potable) mandated under GHP for export"
+    },
+    {
+      "step": "Ripening (Ethylene Chamber)",
+      "icon": "🌡️",
+      "specs": {
+        "Ethylene": "100–150 ppm C₂H₄ gas",
+        "Temp": "16–18°C (ideal)",
+        "RH": "90–95%",
+        "Time": "24–48 hours (Stage 1→3)",
+        "Banned": "CaC₂ — absolutely prohibited"
+      },
+      "description": "Controlled climacteric ripening initiation using food-grade ethylene gas in sealed ripening rooms",
+      "defects": "Uneven ripening (hot/cold spots); degreening without sugar development (immature bananas)",
+      "fssaiImpact": "Only food-grade ethylene or approved ethephon permitted. CaC₂ = criminal offense."
+    },
+    {
+      "step": "Packaging & Cold Chain",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "5-layer corrugated fiber board (CFB) boxes, 13–18 kg net",
+        "Lining": "Polyethylene liner with ethylene absorber (KMnO₄) for export",
+        "Temp": "13–14°C (sea freight), 13–15°C (air freight)",
+        "Transit": "3–6 weeks (sea) for Cavendish to Europe"
+      },
+      "description": "Packing in vented CFB boxes for controlled atmosphere sea freight or retail",
+      "defects": "Chilling injury below 12°C; bruising from poor packing; ethylene build-up without absorber",
+      "fssaiImpact": "Ethylene absorbers (KMnO₄) must comply with FSSAI food-contact material regulations"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella (fresh-cut, contaminated wash water)",
+      "E. coli O157:H7 (fresh-cut banana products)"
+    ],
+    "spoilage": [
+      "Colletotrichum musae (Crown Rot, Anthracnose)",
+      "Fusarium oxysporum f.sp. cubense (Panama Disease — devastating monoculture risk)",
+      "Pestalotiopsis spp. (stem-end rot)"
+    ],
+    "storage": "Green (unripe): 13–15°C, 85–90% RH, 3–5 weeks. Do NOT refrigerate ripe bananas — chilling injury below 12°C causes grey skin. Ripe: ambient 3–5 days."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Calcium carbide ripening",
+      "detection": "Acetylene detection (Dräger tube); silver nitrate test; pH >9 of surface water",
+      "health": "Arsenic and phosphorus impurities in CaC₂ are carcinogenic. FSSAI prohibition same as mango."
+    }
+  ],
+  "storage": "13–15°C, 85–90% RH",
+  "shelfLife": "3–5 weeks (green)",
+  "fssai": {
+    "reference": "FSS Act 2006 — Fresh Fruits. CaC₂ Prohibition Circular 2016. Agmark Grade Standards for Banana (DACS). Export: APEDA phytosanitary certificate, MRL compliance (FSS Contaminants Regs 2011).",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

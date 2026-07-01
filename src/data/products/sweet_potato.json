@@ -1,0 +1,146 @@
+{
+  "id": "sweet_potato",
+  "slug": "sweet_potato",
+  "name": "Sweet Potato",
+  "scientificName": "Ipomoea batatas (L.) Lam.",
+  "nova": 1,
+  "icon": "🍠",
+  "image": "https://images.unsplash.com/photo-1596097635121-14b63b7a0c20?w=600&auto=format&fit=crop",
+  "origin": "Central/South America; widely cultivated across India, notably significant as a fasting-period (vrat) food in many regional traditions, alongside its general culinary use — distinct from regular potato (Solanum tuberosum, already covered in depth on this platform) despite the similar common name, as sweet potato belongs to an entirely different plant family (Convolvulaceae, the morning glory family, versus potato's Solanaceae/nightshade family)",
+  "category": "Vegetables",
+  "subcategory": "root",
+  "overview": "Sweet potato is a NOVA 1 root vegetable (botanically a true root rather than a stem tuber like regular potato, a genuinely important distinction despite their similar culinary treatment), harvested, cured, and stored with no substances added. It is notably rich in beta-carotene (particularly the orange-fleshed varieties, similar in principle to the carotenoid-richness already discussed for carrot on this platform), and unlike regular potato, sweet potato does not carry the same glycoalkaloid/solanine concern, since it belongs to a botanically unrelated plant family that doesn't produce those specific compounds.",
+  "nutrition": {
+    "moisture": 68.5,
+    "protein": 1.6,
+    "fat": 0.3,
+    "ash": 1,
+    "fibre": 3,
+    "carbs": 27.9
+  },
+  "labValues": {
+    "moisture": 68.5,
+    "protein": 1.6,
+    "fat": 0.3,
+    "ash": 1,
+    "fibre": 3,
+    "carbs": 27.9
+  },
+  "qualityParameters": [
+    {
+      "name": "Beta-Carotene Content",
+      "fssai": "Not regulated; key nutritional indicator, particularly for orange-fleshed varieties",
+      "unit": "µg/100g",
+      "principle": "Orange-fleshed sweet potato varieties are notably rich in beta-carotene, similar in principle to carrot already covered on this platform, while white/pale-fleshed varieties show considerably lower content — this varietal distinction is nutritionally significant and has been a focus of biofortification breeding efforts in some agricultural development contexts",
+      "method": "HPLC with UV-Vis detection",
+      "typical": "Substantially higher in orange-fleshed varieties compared to white-fleshed types, a key varietal nutritional distinction"
+    },
+    {
+      "name": "Starch-to-Sugar Conversion (Curing-Related)",
+      "fssai": "Not regulated; quality/sweetness development indicator",
+      "unit": "% sugar content change during curing",
+      "principle": "Similar in underlying enzymatic principle to the curing processes already discussed for onion and garlic (though serving a different specific purpose here), sweet potato curing allows enzymatic conversion of some starch to sugar, meaningfully increasing sweetness compared to freshly-harvested, uncured roots — this is a genuine, deliberate quality-enhancement step distinct from simple storage-stability curing",
+      "method": "Sequential sugar content measurement (HPLC) before and after curing",
+      "typical": "Measurable sweetness increase following proper curing treatment, a recognized, deliberate quality-improvement process for this specific crop"
+    },
+    {
+      "name": "Specific Gravity",
+      "fssai": "Not regulated; dry-matter/quality indicator",
+      "unit": "g/cm³",
+      "principle": "Correlates with dry matter content and starch concentration, relevant to both eating quality and processing-grade selection",
+      "method": "Water displacement method",
+      "typical": "Higher specific gravity generally associated with higher dry matter, preferred for certain processing applications"
+    },
+    {
+      "name": "Chilling Injury Susceptibility Indicator",
+      "fssai": "Not regulated; storage-management consideration",
+      "unit": "qualitative visual assessment (internal discoloration, surface pitting) following cold exposure",
+      "principle": "Sweet potato is notably chilling-sensitive, more so than regular potato — storage below the recommended temperature range causes internal discoloration and decay susceptibility, a genuinely important distinction from regular potato's different (though also temperature-sensitive in its own ways) storage requirements already covered on this platform",
+      "method": "Visual inspection following cold storage periods",
+      "typical": "Should show no internal discoloration if storage temperature has been properly maintained above the chilling-sensitive threshold"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🍠",
+      "specs": {
+        "Maturity Indicator": "Foliage yellowing and root size reaching target market specification, typically 90-120 days after planting depending on variety",
+        "Equipment": "Hand-digging or mechanical harvesters, with care needed given the roots' relatively thin, easily-damaged skin"
+      },
+      "description": "Roots are lifted once mature, with particular care needed during harvesting given the skin's vulnerability to scuffing/damage, which creates entry points for the black rot and other spoilage organisms noted above",
+      "defects": "Mechanical damage during harvest → significant entry points for spoilage organisms, a meaningfully practical concern for this thin-skinned crop",
+      "fssaiImpact": "Harvest care directly affects subsequent curing success and storage life given the skin's particular vulnerability"
+    },
+    {
+      "step": "Curing",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "29–32°C",
+        "RH": "85–90%",
+        "Time": "4–7 days",
+        "Purpose": "Heal harvest wounds (forming a protective layer over any skin damage), convert some starch to sugar (increasing sweetness), and toughen the skin for improved storage"
+      },
+      "description": "This is a genuinely important, deliberate processing step for sweet potato — distinct from simply drying the crop, curing at the specific warm, humid conditions noted both heals physical damage and meaningfully improves the eating-quality sweetness through starch-to-sugar conversion, making this a dual-purpose (storage-life AND quality-improvement) step",
+      "defects": "Inadequate curing → poor wound healing (increased storage rot susceptibility) and missed sweetness-development opportunity; the curing condition requirements (warm AND humid) are notably specific and important to achieve properly",
+      "fssaiImpact": "Proper curing is the single most important post-harvest step for sweet potato, directly determining both storage success and final eating quality in a way not paralleled by most other root vegetables on this platform"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size, shape, skin condition (absence of damage/rot), color (relevant to varietal/nutritional positioning, e.g. orange-fleshed versus white-fleshed marketing)",
+        "Equipment": "Manual sorting (predominant) or mechanical grading at larger operations"
+      },
+      "description": "Sorting into market grades, with particular attention to skin damage given its direct link to subsequent storage rot risk",
+      "defects": "Including skin-damaged roots in bulk storage → spoilage spread risk to adjacent roots",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level"
+    },
+    {
+      "step": "Storage",
+      "icon": "📦",
+      "specs": {
+        "Storage Temp": "13–15°C (notably warmer than most root vegetables, given chilling sensitivity)",
+        "RH": "85–90%",
+        "Shelf Life": "4–7 months following proper curing"
+      },
+      "description": "Storage at this specific, warmer-than-typical temperature range is essential given sweet potato's particular chilling sensitivity — a genuinely distinct storage requirement from most other root vegetables already covered on this platform, including regular potato",
+      "defects": "Storage below the recommended temperature (even at temperatures that would be perfectly fine for most other root vegetables) → chilling injury, internal discoloration, and increased decay susceptibility",
+      "fssaiImpact": "No specific regulatory storage mandate; proper warmer-range storage is a critical, crop-specific commercial practice given the documented chilling-sensitivity"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally lower documented direct pathogen-outbreak association compared to some other fresh produce categories, though standard soil-contact contamination pathways remain applicable in principle"
+    ],
+    "spoilage": [
+      "Ceratocystis fimbriata (black rot — a significant sweet potato-specific disease)",
+      "Rhizopus stolonifer (soft rot, particularly at any wound/injury sites)",
+      "Fusarium spp. (various rot-causing species)",
+      "Chilling injury (internal discoloration, surface pitting) if stored too cold — a physiological disorder rather than microbial spoilage, but a genuinely important practical storage-management consideration specific to this crop's notable chilling sensitivity"
+    ],
+    "storage": "13–15°C, 85–90% RH — notably warmer optimal storage temperature than most other root vegetables already covered on this platform, reflecting sweet potato's particular chilling sensitivity; storage below ~10-13°C risks chilling injury rather than the shelf-life extension benefit colder storage typically provides for most produce. Shelf life 4–7 months under proper (warmer-than-typical) storage conditions following adequate curing."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive pesticide residue from conventional cultivation practices",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "13–15°C, 85–90% RH",
+  "shelfLife": "4–7 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. Agmark grading standards (DACS) for fresh sweet potato. No solanine/glycoalkaloid concern applicable to this crop given its botanically distinct (non-Solanaceae) family classification, distinguishing its safety profile from regular potato already covered on this platform.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1596097635121-14b63b7a0c20?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

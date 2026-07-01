@@ -1,0 +1,163 @@
+{
+  "id": "banana_chips",
+  "slug": "banana_chips",
+  "name": "Banana Chips (Fried)",
+  "scientificName": "Musa paradisiaca / Musa × paradisiaca (raw/unripe cooking banana, fried slice)",
+  "nova": 3,
+  "icon": "🍌",
+  "image": "https://images.unsplash.com/photo-1599629954294-14df9ec8bc05?w=600&auto=format&fit=crop",
+  "origin": "Kerala, India (a regional specialty, locally called 'Kaya Varuthathu' or 'Upperi') and widely produced across South/Southeast Asia",
+  "category": "Packaged Foods",
+  "subcategory": null,
+  "overview": "Banana chips are a NOVA 3 traditional snack — thinly sliced raw (unripe) banana, deep-fried, typically with only salt and turmeric added, using a traditional process with no industrial additives. This distinguishes them from many Western-style flavored/seasoned chip products, which would shift to NOVA 4. Kerala-style banana chips made from the Nendran banana cultivar carry significant regional/GI recognition.",
+  "nutrition": {
+    "moisture": 3.5,
+    "protein": 2,
+    "fat": 30,
+    "ash": 2.5,
+    "fibre": 3,
+    "carbs": 58.5
+  },
+  "labValues": {
+    "moisture": 3.5,
+    "protein": 2,
+    "fat": 30,
+    "ash": 2.5,
+    "fibre": 3,
+    "carbs": 58.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 5–7% (typical for fried snack foods under FSSAI)",
+      "unit": "%",
+      "principle": "Controls crispness and shelf stability; excess moisture promotes softening and rancidity acceleration",
+      "method": "Air oven method (105°C/5h)",
+      "typical": "2–5%"
+    },
+    {
+      "name": "Free Fatty Acid (FFA) of Frying Oil",
+      "fssai": "Frying oil FFA should not exceed 0.5–1% during use (industry/FSSAI guidance for repeated-use frying oil)",
+      "unit": "% as oleic acid",
+      "principle": "Rising FFA indicates oil degradation from repeated frying — correlates with rancidity development in the final chip product",
+      "method": "Titration with standard NaOH/KOH (AOAC 940.28-equivalent)",
+      "typical": "<0.5% (fresh/well-managed frying oil)"
+    },
+    {
+      "name": "Peroxide Value (of product oil content)",
+      "fssai": "Max 10 mEq/kg (general edible oil/fried product guidance)",
+      "unit": "mEq O₂/kg fat",
+      "principle": "Indicates oxidative rancidity progression in the absorbed frying oil within the chip over its shelf life",
+      "method": "Iodometric titration (AOAC 965.33)",
+      "typical": "<5 (fresh); rising over shelf life as oxidation progresses"
+    },
+    {
+      "name": "Starch/Sugar Ratio of Raw Banana",
+      "fssai": "Not regulated; quality/maturity indicator",
+      "unit": "qualitative/instrumental",
+      "principle": "Fully unripe (green) bananas have high starch, low sugar — essential for proper frying behavior (ripe bananas with higher sugar would brown/burn excessively and not crisp properly)",
+      "method": "Visual maturity grading; starch-iodine test for confirmation of unripe state",
+      "typical": "Fully green, hard, starchy bananas required for chip-making"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Raw Material Selection",
+      "icon": "🍌",
+      "specs": {
+        "Variety": "Nendran or similar starchy cooking banana cultivars (not dessert/Cavendish-type bananas)",
+        "Maturity": "Fully mature but completely unripe (green, hard, high-starch, low-sugar)",
+        "Equipment": "Manual visual/firmness selection"
+      },
+      "description": "Selection of the correct banana cultivar and maturity stage is essential — only starchy, unripe cooking bananas fry properly into crisp chips; ripe or dessert bananas would caramelize/burn rather than crisp",
+      "defects": "Using partially ripe banana → excess browning, poor crisp texture, higher sugar content causing burning during frying",
+      "fssaiImpact": "Raw material selection is the primary quality determinant with no later process step able to fully compensate for incorrect maturity"
+    },
+    {
+      "step": "Peeling & Slicing",
+      "icon": "🔪",
+      "specs": {
+        "Peeling": "Manual or mechanical peeling (raw banana peel adheres more firmly than ripe banana, requiring more effort)",
+        "Slicing": "1.5–2.5 mm thickness, by hand (traditional, often using a specialized slicing blade directly over the frying oil) or mechanical slicer",
+        "Equipment": "Banana slicer (manual blade or motorized slicing machine)"
+      },
+      "description": "Peeling and uniform thin-slicing of the raw banana immediately before frying to minimize enzymatic browning exposure time",
+      "defects": "Uneven slice thickness → inconsistent frying/crisping; excessive delay between slicing and frying → browning from polyphenol oxidase activity",
+      "fssaiImpact": "Minimizing the peeling-to-frying time window is the main practical control against enzymatic browning, since no anti-browning chemical treatment is typically used in traditional production"
+    },
+    {
+      "step": "Frying",
+      "icon": "🔥",
+      "specs": {
+        "Oil Temp": "160–180°C",
+        "Oil Type": "Coconut oil (traditional, especially in Kerala) or palm/vegetable oil (commercial scale)",
+        "Frying Time": "3–5 minutes per batch, until golden and crisp",
+        "Salt/Turmeric Addition": "Salt water or turmeric-salt solution often added directly to the frying oil during the process (traditional method) rather than post-fry seasoning"
+      },
+      "description": "Deep frying rapidly removes moisture from the banana slices, gelatinizes the starch, and develops the characteristic golden color and crisp texture, with salt/turmeric incorporated during frying in the traditional method",
+      "defects": "Oil too cool → soggy, undercooked chips with excess oil absorption; oil too hot → burnt, bitter chips with surface scorching before the interior crisps",
+      "fssaiImpact": "Frying oil temperature control and oil-reuse management are the key food-safety/quality control points, since degraded oil directly transfers oxidation products into the final product"
+    },
+    {
+      "step": "Draining & Cooling",
+      "icon": "🌬️",
+      "specs": {
+        "Method": "Mesh trays or centrifugal oil-draining baskets",
+        "Time": "10–20 minutes to room temperature before packaging"
+      },
+      "description": "Excess surface oil is drained and chips are cooled to room temperature, preventing condensation inside the eventual sealed package",
+      "defects": "Packaging while still warm → condensation inside pack, leading to moisture-driven sogginess and faster spoilage",
+      "fssaiImpact": "Adequate cooling before sealing is a simple but important shelf-life control measure"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Metallized/laminated pouches (commercial), often with partial vacuum or minimal headspace to limit oxygen exposure",
+        "Weight": "Common retail sizes: 100g, 200g, 500g, 1kg bulk",
+        "Shelf Life": "2–3 months (well-packaged); 1–2 weeks (loose/open, traditional retail)"
+      },
+      "description": "Sealing in oxygen-limiting packaging to slow oxidative rancidity of the absorbed oil, the primary shelf-life-limiting factor for this product",
+      "defects": "Poor seal/high-oxygen packaging → faster rancidity development, shortened shelf life, and loss of crisp texture from moisture ingress",
+      "fssaiImpact": "FSSAI labelling: ingredient declaration (banana, oil type, salt, turmeric), FSSAI license, MFG/EXP date; this product is generally NOVA 3 only if no further synthetic flavoring/preservative additives are used, which would shift it to NOVA 4"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk in the fried product itself — low aw (~0.2–0.3) and high-temperature frying process are both strongly inhibitory",
+      "Aflatoxin risk is theoretical if raw banana flour/byproduct inputs were contaminated, though this is not a typical risk pathway for fresh-sliced banana chips"
+    ],
+    "spoilage": [
+      "Oxidative rancidity of the absorbed frying oil (primary shelf-life-limiting mechanism — not microbial)",
+      "Moisture re-absorption leading to loss of crispness and, in humid conditions, surface mold growth if packaging seal fails"
+    ],
+    "storage": "Cool, dry (<30°C), low humidity, sealed packaging (preferably with some oxygen barrier/desiccant for premium products). Shelf life 2–3 months under good packaging; quality (crispness, rancidity) rather than microbial safety is typically the limiting factor for this low-moisture fried product."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Reused/repeatedly-degraded frying oil (cost-cutting in small-scale/informal production)",
+      "detection": "FFA and Peroxide Value testing of extracted chip oil; rancid odor/taste on sensory evaluation",
+      "health": "Oxidized lipid compounds (aldehydes, polymers) from degraded oil are associated with cytotoxicity and chronic disease risk at sustained exposure"
+    },
+    {
+      "adulterant": "Excess/unauthorized synthetic color addition to mask use of slightly riped (less ideal) bananas",
+      "detection": "Visual inspection for unnaturally uniform/bright coloring; paper chromatography or HPLC for unauthorized dye identification",
+      "health": "Unauthorized synthetic colors carry allergy/toxicity risk and are a labelling/regulatory violation if undeclared"
+    }
+  ],
+  "storage": "Cool, dry, sealed",
+  "shelfLife": "2–3 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Fried/Extruded Snack Foods Schedule. GI Tag: relevant Kerala banana chips/Nendran banana varieties carry regional GI recognition. Frying oil quality (FFA/PV monitoring) falls under general FSSAI oil-reuse and food-safety guidance for commercial fryers.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1599629954294-14df9ec8bc05?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

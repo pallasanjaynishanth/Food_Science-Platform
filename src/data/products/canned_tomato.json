@@ -1,0 +1,162 @@
+{
+  "id": "canned_tomato",
+  "slug": "canned_tomato",
+  "name": "Canned Tomatoes",
+  "scientificName": "Lycopersicon esculentum Mill. (processed)",
+  "nova": 3,
+  "icon": "🥫",
+  "image": "https://images.unsplash.com/photo-1589135233689-5e9e11e2c8da?w=600&auto=format&fit=crop",
+  "origin": "Italy, USA (industrial canning ~1900s)",
+  "category": "Packaged Foods",
+  "subcategory": "canned",
+  "overview": "Canned tomatoes are a NOVA 3 food — only tomatoes + salt (or citric acid). Traditional thermal sterilization process. Rich in lycopene (bioavailability enhanced by processing — up to 3× versus raw), vitamin C, and minerals. pH typically 4.0–4.4 making it a high-acid food (PA category).",
+  "nutrition": {
+    "moisture": 94,
+    "protein": 0.9,
+    "fat": 0.2,
+    "ash": 0.5,
+    "fibre": 1.2,
+    "carbs": 3.9
+  },
+  "labValues": {
+    "moisture": 94,
+    "protein": 0.9,
+    "fat": 0.2,
+    "ash": 0.5,
+    "fibre": 1.2,
+    "carbs": 3.9
+  },
+  "qualityParameters": [
+    {
+      "name": "pH",
+      "fssai": "Max 4.5 (high-acid canned food classification)",
+      "unit": "pH units",
+      "principle": "pH < 4.6 = high-acid food — prevents C. botulinum toxin production without retort sterilization equivalent to low-acid foods. pH 4.0–4.4 typical.",
+      "method": "Calibrated glass electrode pH meter",
+      "typical": "4.0–4.4"
+    },
+    {
+      "name": "Drained Weight",
+      "fssai": "Min 50–55% of net weight (label declared)",
+      "unit": "% of net weight",
+      "principle": "Consumer protection — minimum tomato content vs. packing liquid",
+      "method": "Sieve drainage (AOAC/Codex method)",
+      "typical": "55–65%"
+    },
+    {
+      "name": "Lycopene Content",
+      "fssai": "Not specified (nutritional label)",
+      "unit": "mg/100g",
+      "principle": "Powerful antioxidant; bioavailability increases 3× in processed/heated tomatoes vs. raw",
+      "method": "HPLC with UV detection at 503 nm",
+      "typical": "10–15 mg/100g (canned; higher than raw ~3 mg)"
+    },
+    {
+      "name": "Can Integrity / Seam Quality",
+      "fssai": "Zero defect (hermetic seal mandatory)",
+      "unit": "visual + dimensional check",
+      "principle": "Hermetic seal prevents post-process contamination and recontamination; paneled or swollen cans = rejection",
+      "method": "Seam micrometer; visual inspection; pressure test",
+      "typical": "No paneling, no swelling, no rust, no dents at seam"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Tomato Receiving & Sorting",
+      "icon": "🍅",
+      "specs": {
+        "Brix": ">5°Brix (maturity)",
+        "Color": "Red (lycopene ≥ 5 mg/100g)",
+        "Rejection": "Green, cracked, diseased, insect-damaged tomatoes",
+        "Equipment": "Optical color sorters, inspection belts"
+      },
+      "description": "Field-to-factory fresh tomatoes sorted by ripeness, color, and defect — only ripe red tomatoes proceed",
+      "defects": "Green tomatoes → poor flavor, low lycopene; moldy tomatoes → patulin contamination risk",
+      "fssaiImpact": "Incoming material control critical for final product quality and safety"
+    },
+    {
+      "step": "Washing & Blanching",
+      "icon": "🚿",
+      "specs": {
+        "Washing": "Chlorinated water (50–200 ppm); drum washers",
+        "Blanching": "95–100°C steam or water, 2–3 min",
+        "Purpose": "Inactivate pectinase enzymes (maintain pectin gel structure); loosen skins; reduce microbial load"
+      },
+      "description": "Hot water blanching inactivates pectic enzymes preventing soft, watery texture, and loosens skin for easy removal",
+      "defects": "Inadequate blanching → enzymatic liquefaction, poor consistency",
+      "fssaiImpact": "Blanching step significantly reduces microbial load before filling"
+    },
+    {
+      "step": "Peeling, Crushing & Filling",
+      "icon": "⚙️",
+      "specs": {
+        "Peeling": "Steam peeling or lye peeling (NaOH 1–2%, 85°C, 30 sec) — NaOH thoroughly rinsed",
+        "Filling": "Hot-fill at 85–90°C",
+        "Headspace": "5–10 mm (for vacuum formation on cooling)"
+      },
+      "description": "Skin removal, crushing/whole tomato preparation, and hot-filling into cans with headspace",
+      "defects": "Lye residue → off-flavor, alkaline pH shift; insufficient headspace → poor vacuum",
+      "fssaiImpact": "Lye (NaOH) is a food-grade processing aid; must be rinsed thoroughly"
+    },
+    {
+      "step": "Seaming & Retort Processing",
+      "icon": "🥫",
+      "specs": {
+        "Double Seam": "Hermetic double-seam by automated seamer",
+        "pH Check": "< 4.5 confirmed before retort",
+        "Process": "PA (acidified) foods: water bath at 100°C or HTST — much less severe than low-acid F₀≥3",
+        "Hot-Fill Hold": "90°C for 5–10 min for high-acid equivalence"
+      },
+      "description": "Can seaming followed by thermal process validation. High-acid pH <4.6 makes this a PA food — less severe thermal process required versus low-acid foods",
+      "defects": "pH > 4.6 → must be treated as low-acid food (F₀≥3 at 121°C); poor seam → non-hermetic → product rejection",
+      "fssaiImpact": "FSSAI HACCP mandatory for canning. High-acid vs low-acid process determination is critical CCP."
+    },
+    {
+      "step": "Cooling, Labelling & Storage",
+      "icon": "📦",
+      "specs": {
+        "Cooling": "Rapid water cooling to <40°C to prevent thermophilic spoilage",
+        "Labelling": "FSSAI compliant — product name, ingredients, net weight, drained weight, MFG/EXP, batch no., FSSAI license",
+        "Shelf Life": "2–5 years (ambient, undamaged can)"
+      },
+      "description": "Post-process cooling, external drying, labelling, and palletized storage",
+      "defects": "Slow cooling → thermophilic spoilage (B. coagulans flat sour); wet cans in storage → rusting and seam failure",
+      "fssaiImpact": "Label must declare: salt content, FSSAI license, nutrition info per FSS Labelling Regs 2020"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Virtually zero risk in properly processed canned tomatoes — hermetically sealed high-acid food",
+      "If pH > 4.6 → C. botulinum theoretical risk (rare in tomatoes)",
+      "Post-process contamination via seam defect → any organism"
+    ],
+    "spoilage": [
+      "Flat sour spoilage: Bacillus coagulans (thermophilic, produces lactic acid without gas — can appears normal but sour taste)",
+      "Thermophilic anaerobic spoilage: Thermoanaerobacter spp. (swollen, fermented)",
+      "Hydrogen swell: Reaction of tin with tomato acids → H₂ gas → swollen can"
+    ],
+    "storage": "Ambient shelf-stable for 2–5 years (intact, undamaged cans). Once opened: refrigerate in glass/plastic container, use within 3–5 days. Never store acidic food in opened tin cans."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Tin/lead migration from damaged cans",
+      "detection": "ICP-OES for tin (<200 ppm per EU/FSSAI) and lead (<0.1 ppm); visual inspection for damaged lacquer",
+      "health": "Tin > 200 ppm causes gastrointestinal irritation. Lead: neurotoxic, carcinogenic (IARC Group 1)."
+    }
+  ],
+  "storage": "Ambient; refrigerate after opening",
+  "shelfLife": "2–5 years (sealed can)",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Canned Foods Section. Tin: max 200 mg/kg. Lead: max 0.1 mg/kg. pH < 4.5 classification. Hermetic seal mandatory. HACCP required for all canning operations.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1589135233689-5e9e11e2c8da?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

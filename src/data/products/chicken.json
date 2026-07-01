@@ -1,0 +1,174 @@
+{
+  "id": "chicken",
+  "slug": "chicken",
+  "name": "Chicken (Fresh)",
+  "scientificName": "Gallus gallus domesticus",
+  "nova": 1,
+  "icon": "🍗",
+  "image": "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=600&auto=format&fit=crop",
+  "origin": "Domesticated from red junglefowl in South/Southeast Asia over 7,000 years ago; broiler (meat-type) chicken farming as a distinct, intensively bred industry developed primarily in the 20th century and has grown rapidly in India over recent decades",
+  "category": "Meat & Poultry",
+  "subcategory": null,
+  "overview": "Fresh chicken meat is a NOVA 1 animal-source food — slaughtered, dressed, and cut with no substances added. It is simultaneously one of the most widely consumed proteins in India's rapidly growing non-vegetarian food sector and one of the most significant vehicles for Campylobacter and Salmonella foodborne illness globally, given how commonly these organisms naturally colonize poultry gut flora without making the bird itself visibly sick — meaning apparently healthy-looking, normal chicken can still carry these pathogens at slaughter.",
+  "nutrition": {
+    "moisture": 75,
+    "protein": 20,
+    "fat": 4,
+    "ash": 1,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "labValues": {
+    "moisture": 75,
+    "protein": 20,
+    "fat": 4,
+    "ash": 1,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "qualityParameters": [
+    {
+      "name": "pH (Post-Slaughter)",
+      "fssai": "Not regulated as a mandatory limit; quality/freshness indicator",
+      "unit": "pH units",
+      "principle": "Post-slaughter pH decline (as muscle glycogen converts to lactic acid in the absence of blood oxygen supply) is a normal, expected process — abnormal pH patterns (too high, indicating stressed-bird/poor bleed-out, or unusual decline patterns) can indicate quality issues affecting texture and shelf life",
+      "method": "pH meter on muscle tissue, typically measured at intervals post-slaughter",
+      "typical": "pH ~7.0 (immediately post-slaughter) declining to ~5.7–6.1 (normal range, ~24h post-slaughter)"
+    },
+    {
+      "name": "Drip Loss",
+      "fssai": "Not regulated as a mandatory limit; quality/water-holding-capacity indicator",
+      "unit": "% weight loss",
+      "principle": "Reflects the meat's water-holding capacity — excessive drip loss indicates lower quality (often linked to rapid post-slaughter pH decline or genetic/handling-stress factors) and represents both an economic yield loss and a quality/texture concern",
+      "method": "Standardized drip-loss testing (weighing a sample before/after a defined storage period under controlled conditions)",
+      "typical": "Lower drip loss generally preferred; specific acceptable ranges vary by processing standard and intended use"
+    },
+    {
+      "name": "Microbial Load — Total Plate Count",
+      "fssai": "Not specifically capped for fresh dressed chicken under a single universal FSSAI number, though general food-safety/hygiene principles and process-control expectations apply; relevant primarily as an industry/process quality-control parameter",
+      "unit": "CFU/g or CFU/cm² (surface)",
+      "principle": "Reflects overall slaughter/dressing hygiene; elevated counts indicate processing-hygiene gaps even before considering specific pathogen presence",
+      "method": "Standard plate count method on meat surface swabs or tissue samples",
+      "typical": "Lower counts indicate better process hygiene; specific numerical benchmarks vary by processing standard/certification scheme rather than a single universal regulatory figure"
+    },
+    {
+      "name": "Antibiotic Residue",
+      "fssai": "Maximum Residue Limits (MRLs) apply under FSS (Contaminants, Toxins & Residues) Regulations 2011 for specific veterinary drugs used in poultry farming",
+      "unit": "µg/kg or mg/kg (compound-specific)",
+      "principle": "Antibiotics used therapeutically or (controversially, and increasingly restricted) for growth promotion in poultry farming must clear appropriate withdrawal periods before slaughter to ensure residues fall below regulated limits — antibiotic residue in meat is both a direct consumer exposure concern and a contributor to the broader antimicrobial-resistance public health issue",
+      "method": "LC-MS/MS or ELISA screening for specific antibiotic compound residues",
+      "typical": "Should be below FSSAI MRLs if proper withdrawal periods were observed; antibiotic residue testing is an increasing area of regulatory and consumer-advocacy focus in Indian poultry"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Pre-Slaughter Handling & Inspection",
+      "icon": "🐔",
+      "specs": {
+        "Method": "Live bird transport and holding under conditions minimizing stress (stress affects subsequent meat pH/quality), followed by ante-mortem veterinary inspection for visible signs of illness",
+        "Purpose": "Remove visibly sick birds from the slaughter stream and minimize handling stress that would otherwise degrade meat quality"
+      },
+      "description": "Live bird welfare/handling and basic health screening before slaughter — critically, ante-mortem inspection can identify overtly sick birds but CANNOT reliably detect the asymptomatic Campylobacter/Salmonella gut colonization that is the actual dominant pathogen concern, since colonized birds typically appear completely healthy",
+      "defects": "Excessive pre-slaughter stress → poor meat quality (pale, soft, exudative meat or dark, firm, dry meat depending on stress type); this stage's inspection limitations are precisely why downstream process controls (proper cooking by the end consumer) remain essential regardless of pre-slaughter screening",
+      "fssaiImpact": "Ante-mortem inspection is a basic animal-welfare and overt-disease-exclusion measure, not a Campylobacter/Salmonella control point given these organisms' typically asymptomatic colonization pattern"
+    },
+    {
+      "step": "Slaughter & Bleeding",
+      "icon": "🔪",
+      "specs": {
+        "Method": "Stunning followed by exsanguination (bleeding), per halal/jhatka or other religiously/regionally specified methods depending on market requirements",
+        "Purpose": "Humane slaughter and thorough blood removal, which both affects meat quality and reduces a potential microbial growth substrate"
+      },
+      "description": "The slaughter method and thoroughness of bleeding affects both ethical/religious compliance requirements and final meat quality, with retained blood being both a quality defect and a potential microbial nutrient source if bleeding is incomplete",
+      "defects": "Incomplete bleeding → quality defects and potentially elevated spoilage-organism growth substrate in the meat",
+      "fssaiImpact": "Religious slaughter method compliance (halal, jhatka, etc.) is a significant market-access/labelling consideration in the Indian poultry sector"
+    },
+    {
+      "step": "Scalding & Defeathering",
+      "icon": "🌡️",
+      "specs": {
+        "Scalding Temp": "50–60°C, brief immersion to loosen feathers",
+        "Equipment": "Mechanical defeathering drums/equipment following scalding",
+        "Purpose": "Loosen and remove feathers efficiently"
+      },
+      "description": "Hot water scalding loosens feather follicles for efficient mechanical removal — this step also represents an early opportunity for cross-contamination if scald-water hygiene/turnover is inadequate, since multiple birds pass through the same water",
+      "defects": "Poor scald-water management (infrequent water change, inadequate temperature) → can become a cross-contamination point between birds rather than a purely mechanical processing step",
+      "fssaiImpact": "Scald-water hygiene management is a recognized process-control point in poultry slaughter hygiene standards"
+    },
+    {
+      "step": "Evisceration & Inspection",
+      "icon": "🔍",
+      "specs": {
+        "Method": "Removal of internal organs, followed by post-mortem inspection for visible disease/abnormalities",
+        "Critical Consideration": "This is a major potential cross-contamination point — if the gut is accidentally ruptured during evisceration, gut contents (which commonly harbor Campylobacter/Salmonella even in healthy-appearing birds) can directly contaminate the carcass surface"
+      },
+      "description": "Internal organ removal and inspection — evisceration technique and care directly determines whether intestinal contamination is contained or spread onto the carcass surface, making this one of the single most important process-hygiene control points in the entire chicken processing chain",
+      "defects": "Gut rupture during evisceration → direct, significant carcass contamination with gut-pathogen-laden material; this is a primary, well-documented mechanism by which 'clean-looking' processed chicken still commonly carries Campylobacter/Salmonella",
+      "fssaiImpact": "Evisceration hygiene/technique is arguably the single most critical food-safety control point in poultry processing, given its direct mechanistic link to the dominant pathogen contamination pathway"
+    },
+    {
+      "step": "Chilling",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Air chilling or water immersion chilling (chlorinated water, where used) to rapidly reduce carcass temperature",
+        "Target Temp": "Reduce to <4°C as rapidly as practical post-evisceration",
+        "Purpose": "Slow microbial growth on the carcass as quickly as possible after the contamination-risk evisceration stage"
+      },
+      "description": "Rapid post-evisceration cooling is essential since any pathogen contamination introduced during slaughter/evisceration will grow progressively faster the longer the carcass remains at warmer temperatures",
+      "defects": "Slow chilling → significant microbial proliferation window on a carcass that may already carry contamination from the evisceration stage",
+      "fssaiImpact": "Chilling speed/effectiveness is a major process-control point directly affecting the final microbial load reaching the consumer/retailer"
+    },
+    {
+      "step": "Cutting, Packaging & Distribution",
+      "icon": "📦",
+      "specs": {
+        "Method": "Portioning into retail cuts (whole bird, pieces) per market demand",
+        "Packaging": "Trays with overwrap film, or vacuum-sealed packaging for extended shelf life",
+        "Storage Temp": "0–4°C refrigerated throughout distribution",
+        "Shelf Life": "1–2 days (fresh, optimal quality/safety margin); 9–12 months (frozen)"
+      },
+      "description": "Final processing into market-ready cuts and packaging, with cold-chain integrity throughout distribution being essential given the established baseline contamination likelihood discussed above",
+      "defects": "Cold-chain breaks during distribution → accelerated pathogen growth on meat that, again, should be assumed to commonly carry Campylobacter/Salmonella regardless of visual appearance",
+      "fssaiImpact": "FSSAI labelling: 'keep refrigerated/frozen' storage instructions, FSSAI license, packing/use-by date; consumer-facing safe-handling guidance (proper cooking temperature, cross-contamination avoidance) is arguably as important as any single processing-stage control given the genuine difficulty of achieving zero pathogen presence at the point of slaughter"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Campylobacter jejuni (the single most significant chicken-associated foodborne pathogen globally by case numbers — naturally colonizes healthy chicken gut flora at very high rates, meaning normal-appearing birds commonly carry it without any visible signs)",
+      "Salmonella spp. (similarly common in poultry gut flora and a major foodborne illness contributor associated with chicken specifically)",
+      "Clostridium perfringens (relevant particularly for cooked chicken dishes held warm improperly, e.g. in catering/buffet contexts)"
+    ],
+    "spoilage": [
+      "Pseudomonas spp. (psychrotrophic — the dominant spoilage organism in refrigerated fresh chicken, producing characteristic off-odors and surface sliminess as populations build)",
+      "Various Enterobacteriaceae and lactic acid bacteria contributing to spoilage progression"
+    ],
+    "storage": "0–4°C refrigerated; 1–2 days for optimal quality/safety margin in fresh (uncooked) form, though properly refrigerated chicken can remain technically usable somewhat longer if handled and cooked promptly — freezing (-18°C) extends storage to 9–12 months. CRITICAL safe handling principles: always cook to a safe internal temperature (74°C/165°F at the thickest part, verified with a food thermometer rather than relying on visual cues alone) given the high baseline likelihood of Campylobacter/Salmonella presence even in apparently fresh, normal-looking meat; rigorously avoid cross-contamination between raw chicken and other foods/surfaces (separate cutting boards, thorough handwashing, avoiding washing raw chicken in a sink used for other food prep, since washing can actually spread pathogen-containing water droplets onto nearby surfaces)."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Water injection or excessive moisture retention to increase sold weight without disclosure",
+      "detection": "Moisture content testing against expected natural ranges; drip-loss/water-holding-capacity assessment",
+      "health": "Primarily economic fraud (consumer pays chicken-meat price for added water weight); generally not a direct toxicological concern unless injection water itself is contaminated"
+    },
+    {
+      "adulterant": "Sale of expired/old meat with masking treatments (e.g. excessive washing, coloring) to disguise spoilage signs",
+      "detection": "Sensory evaluation (off-odor, texture, color); microbial load testing if formally assessed; pH testing (abnormal patterns can indicate advanced spoilage despite masking attempts)",
+      "health": "This represents a genuine, serious food-safety risk when it occurs — masked spoilage does not eliminate the underlying microbial/quality deterioration, meaning the meat can still pose real foodborne illness risk despite an artificially improved appearance"
+    }
+  ],
+  "storage": "0–4°C chilled / -18°C frozen",
+  "shelfLife": "1–2 days (chilled); 9–12 months (frozen)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Animal-Origin Foods provisions. Antibiotic/veterinary drug MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. FSSAI's meat and poultry processing hygiene guidance addresses slaughter, evisceration, and chilling process controls. No specific Salmonella/Campylobacter absence standard for raw fresh chicken (unlike RTE foods) given the practical reality that a 'zero pathogen' raw poultry standard is not achievable with current conventional production methods — consumer-facing safe cooking/handling guidance is therefore the primary practical risk-mitigation layer for this product.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

@@ -1,0 +1,161 @@
+{
+  "id": "spinach",
+  "slug": "spinach",
+  "name": "Spinach (Palak)",
+  "scientificName": "Spinacia oleracea L.",
+  "nova": 1,
+  "icon": "🥬",
+  "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=600&auto=format&fit=crop",
+  "origin": "Persia (modern-day Iran); spread to India and China by the 7th century CE, later reaching Europe via Moorish Spain",
+  "category": "Vegetables",
+  "subcategory": "leafy",
+  "overview": "Spinach is a NOVA 1 leafy green vegetable, harvested fresh with no substances added. It is notably rich in iron, vitamin K, folate, and nitrates, but also contains oxalic acid, which binds calcium and iron and reduces their bioavailability — a widely cited but often oversimplified nutritional consideration. It is one of the most perishable common vegetables, with a very short post-harvest window before wilting and nutrient loss begin.",
+  "nutrition": {
+    "moisture": 91.6,
+    "protein": 2.9,
+    "fat": 0.4,
+    "ash": 1.7,
+    "fibre": 0.6,
+    "carbs": 2.9
+  },
+  "labValues": {
+    "moisture": 91.6,
+    "protein": 2.9,
+    "fat": 0.4,
+    "ash": 1.7,
+    "fibre": 0.6,
+    "carbs": 2.9
+  },
+  "qualityParameters": [
+    {
+      "name": "Nitrate Content",
+      "fssai": "Not specifically capped for fresh spinach in India (EU regulates nitrate in leafy greens; FSSAI references general food-safety principles)",
+      "unit": "mg/kg fresh weight",
+      "principle": "Spinach is a nitrate-accumulating crop; excessive nitrate (often from over-fertilization) can be reduced to nitrite in the body, which is a health concern particularly for infants (linked to methemoglobinemia, 'blue baby syndrome')",
+      "method": "Ion-selective electrode or HPLC nitrate quantification",
+      "typical": "Widely variable (500–4000+ mg/kg) depending on fertilization practice, season, and light exposure — a genuine reason to avoid feeding large quantities of spinach to infants under 6 months"
+    },
+    {
+      "name": "Oxalic Acid Content",
+      "fssai": "Not regulated; nutritional bioavailability consideration",
+      "unit": "mg/100g fresh weight",
+      "principle": "Oxalates bind calcium and iron in the gut, reducing their absorption; cooking (especially boiling, which leaches oxalates into the water) reduces oxalate content significantly compared to raw consumption",
+      "method": "HPLC or titrimetric oxalate quantification",
+      "typical": "600–900 mg/100g raw; reduced by 30–50% with boiling/blanching"
+    },
+    {
+      "name": "Chlorophyll Content",
+      "fssai": "Not regulated; quality/freshness indicator",
+      "unit": "mg/100g",
+      "principle": "Chlorophyll degrades progressively after harvest (and during cooking, turning from bright green to dull olive) — a useful visual proxy for freshness and processing severity",
+      "method": "Spectrophotometric extraction and quantification",
+      "typical": "Declining measurably within 3–5 days of harvest at ambient storage; loss accelerated by heat/light exposure"
+    },
+    {
+      "name": "Vitamin C (Ascorbic Acid) Retention",
+      "fssai": "Not regulated; nutritional quality indicator",
+      "unit": "mg/100g",
+      "principle": "Vitamin C is highly heat- and light-sensitive; spinach loses a substantial fraction of its vitamin C content within days of harvest even under refrigeration, and further during cooking",
+      "method": "Titration with 2,6-dichlorophenolindophenol (DCPIP) or HPLC",
+      "typical": "~28 mg/100g fresh-harvested, declining to roughly half within a week of refrigerated storage"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🥬",
+      "specs": {
+        "Method": "Hand-cutting at the base, typically 25–35 days after sowing for the first cutting (spinach regrows for multiple harvests)",
+        "Timing": "Early morning harvest preferred to minimize field heat and wilting before transport"
+      },
+      "description": "Leaves are cut while young and tender — spinach quality declines rapidly with plant maturity (becoming more fibrous and bitter), so harvest timing is tightly tied to market quality",
+      "defects": "Late harvest → tougher, more bitter leaves with higher oxalate concentration; harvest during hot midday → accelerated wilting before it even reaches market",
+      "fssaiImpact": "No formal regulatory standard, but harvest practice is the primary determinant of retail quality and shelf life"
+    },
+    {
+      "step": "Field Cooling & Transport",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Hydrocooling (cold water immersion) or forced-air cooling where infrastructure exists; otherwise ambient transport (common in much of India's informal supply chain)",
+        "Target Temp": "Reduce to 4–7°C as quickly as possible post-harvest",
+        "Time": "Cooling within 1–2 hours of harvest dramatically extends shelf life versus delayed cooling"
+      },
+      "description": "Rapid removal of field heat slows the respiration rate and senescence process that otherwise causes rapid wilting and nutrient loss",
+      "defects": "Delayed cooling (common without cold-chain infrastructure) → significant wilting and vitamin C loss before reaching the consumer",
+      "fssaiImpact": "Cold-chain gaps are a major contributor to both food waste and reduced nutritional value reaching the consumer in India's leafy vegetable supply chain"
+    },
+    {
+      "step": "Washing & Sanitization",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Multiple immersion washes, sometimes with mild sanitizer (50–100 ppm chlorine) at commercial/export-grade processing facilities; simple water washing at household/local-market level",
+        "Purpose": "Remove soil, debris, and surface microbial load"
+      },
+      "description": "Washing removes physical contaminants and reduces (without eliminating) surface microbial load, which matters more for spinach than many vegetables given its recognized pathogen-risk profile and frequent raw/lightly-cooked consumption",
+      "defects": "Inadequate washing → retained soil/grit and elevated microbial load; this is the single most important consumer-level food-safety practice for this product",
+      "fssaiImpact": "FSSAI consumer guidance specifically emphasizes thorough washing of leafy greens given their established pathogen-risk category"
+    },
+    {
+      "step": "Sorting & Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Leaf size, color uniformity, absence of yellowing/damage/pest marks",
+        "Equipment": "Manual sorting (predominant) or mechanical grading lines at larger processing facilities"
+      },
+      "description": "Removal of damaged, yellowed, or pest-affected leaves and sorting by bunch size/quality grade",
+      "defects": "Poor sorting → mixed-quality bunches reaching market, inconsistent consumer experience",
+      "fssaiImpact": "Primarily a market-quality rather than regulatory consideration for fresh leafy vegetables"
+    },
+    {
+      "step": "Packaging & Distribution",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Loose bunches (traditional Indian retail, predominant), perforated plastic bags, or modified-atmosphere packaging (MAP) for organized retail/export",
+        "MAP Composition": "Typically elevated CO₂/reduced O₂ to slow respiration and senescence",
+        "Shelf Life": "5–7 days (refrigerated); 1–2 days (ambient, traditional loose retail)"
+      },
+      "description": "Final packaging format strongly influences shelf life — MAP-packaged spinach in organized retail can maintain quality notably longer than loose, ambient-temperature traditional market distribution",
+      "defects": "Loose, ambient distribution (the dominant model in most of India) → rapid wilting and quality loss within 24–48 hours",
+      "fssaiImpact": "No specific packaging mandate for fresh leafy vegetables, though organized retail increasingly adopts MAP voluntarily for shelf-life and quality reasons"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "E. coli O157:H7 and Salmonella spp. (leafy greens are a recognized high-risk category globally for these pathogens due to potential contamination from irrigation water, soil, or improper handling)",
+      "Listeria monocytogenes (can survive and even grow on cut/bagged leafy greens under refrigeration if contamination occurs)"
+    ],
+    "spoilage": [
+      "Soft rot bacteria (Erwinia/Pectobacterium spp. — wilting, water-soaked lesions, slimy texture)",
+      "Botrytis cinerea (grey mold, especially in cold, humid storage)",
+      "Natural senescence (yellowing, wilting) — not microbial, but the dominant visible quality-loss mechanism within days regardless of microbial status"
+    ],
+    "storage": "0–4°C refrigerated, high humidity (90–95% RH) but with some air circulation to prevent condensation-driven rot. Shelf life 5–7 days under good refrigerated conditions; wilts within 1–2 days at ambient temperature. Thorough washing before consumption is essential given the recognized leafy-green pathogen risk category — washing reduces but does not eliminate internalized contamination if it has occurred."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive or improperly-timed pesticide application (pre-harvest interval non-compliance) given spinach's fast growth cycle and frequent harvesting",
+      "detection": "Multi-residue pesticide screening via GC-MS/LC-MS",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs; leafy vegetables are a recognized higher-risk category for pesticide residue exposure due to large leaf surface area and short harvest cycles"
+    },
+    {
+      "adulterant": "Synthetic green dye application to make wilted/aging spinach appear fresher",
+      "detection": "Visual inspection for unnaturally uniform/bright coloring inconsistent with normal post-harvest senescence patterns; chemical dye testing if suspected",
+      "health": "Unauthorized synthetic colorants carry allergy/toxicity risk; this practice is a food-safety violation when it occurs, though not universally documented as widespread"
+    }
+  ],
+  "storage": "0–2°C, 95–98% RH",
+  "shelfLife": "1–2 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs for leafy vegetables: FSS (Contaminants, Toxins & Residues) Regulations 2011 — leafy greens are treated as a relatively higher-scrutiny category given larger surface area and shorter harvest-to-consumption cycles. No specific nitrate limit currently codified for fresh spinach under FSSAI (unlike EU regulation), though general food-safety principles around fertilizer use apply.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

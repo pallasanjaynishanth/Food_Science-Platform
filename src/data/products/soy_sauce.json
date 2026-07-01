@@ -1,0 +1,161 @@
+{
+  "id": "soy_sauce",
+  "slug": "soy_sauce",
+  "name": "Soy Sauce",
+  "scientificName": "Fermented soybean and wheat condiment (Aspergillus oryzae/A. sojae-mediated fermentation)",
+  "nova": 3,
+  "icon": "🍶",
+  "image": "https://images.unsplash.com/photo-1599321955240-9c8c5ef4e4cf?w=600&auto=format&fit=crop",
+  "origin": "China (over 2,000 years of documented history), later refined and popularized in Japan; now widely consumed across East and Southeast Asia and increasingly globally, including growing use in Indian cooking particularly in Indo-Chinese cuisine",
+  "category": "Spices & Condiments",
+  "subcategory": null,
+  "overview": "Soy sauce is a NOVA 3 fermented condiment — soybean and wheat (Group 1 foods) combined with salt (Group 2) and fermented using koji mold and subsequent bacterial/yeast fermentation, using traditional processes with no industrial additives in genuine traditionally-brewed product. Many widely available commercial soy sauces, however, are produced via a much faster, non-fermented or minimally-fermented chemical hydrolysis process using acid-hydrolyzed soy protein with added colorants/flavor enhancers — a genuinely different product (NOVA 4) from traditionally brewed soy sauce despite similar appearance and labeling, making 'soy sauce' a category that spans a notably wide NOVA range depending on production method.",
+  "nutrition": {
+    "moisture": 69,
+    "protein": 8,
+    "fat": 0.1,
+    "ash": 15,
+    "fibre": 0,
+    "carbs": 7.9
+  },
+  "labValues": {
+    "moisture": 69,
+    "protein": 8,
+    "fat": 0.1,
+    "ash": 15,
+    "fibre": 0,
+    "carbs": 7.9
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Nitrogen Content (Protein-derived)",
+      "fssai": "Not specifically mandated under a single FSSAI number; a key quality benchmark distinguishing premium/well-fermented soy sauce from diluted product",
+      "unit": "g/100mL",
+      "principle": "Reflects the degree of protein breakdown into amino acids/peptides during fermentation — higher total nitrogen generally correlates with longer fermentation, more complete protein hydrolysis, and richer umami flavor (driven substantially by free glutamic acid)",
+      "method": "Kjeldahl method on the liquid product",
+      "typical": "Premium traditionally-fermented soy sauce typically shows higher total nitrogen than rapidly-produced chemical-hydrolysis alternatives, though specific numeric benchmarks vary by product category/grade standard"
+    },
+    {
+      "name": "Salt (Sodium Chloride) Content",
+      "fssai": "Not capped, but declared on nutritional labels; relevant to FOPNL sodium thresholds given soy sauce's typically high salt content",
+      "unit": "% w/v or g/100mL",
+      "principle": "High salt concentration serves a critical preservative function during fermentation (suppressing undesirable spoilage/pathogenic organisms while permitting the specific salt-tolerant fermentation organisms to thrive) and remains the dominant reason soy sauce is shelf-stable",
+      "method": "Titration (Mohr's method) or ion-selective electrode",
+      "typical": "14–18% salt — notably high, a major contributor to soy sauce's FOPNL-relevant sodium content if used in significant quantity"
+    },
+    {
+      "name": "pH",
+      "fssai": "Not specifically regulated; fermentation-progress and stability indicator",
+      "unit": "pH units",
+      "principle": "Soy sauce's final pH (typically 4.5–5.0) reflects organic acid production during the bacterial/yeast fermentation stage, contributing both to flavor and to the product's overall microbial stability alongside its high salt content",
+      "method": "pH meter",
+      "typical": "4.5–5.0"
+    },
+    {
+      "name": "3-MCPD and Other Process Contaminants (Relevant Specifically to Acid-Hydrolyzed Soy Sauce)",
+      "fssai": "Limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 for chemically-hydrolyzed soy sauce products specifically",
+      "unit": "mg/kg or µg/kg",
+      "principle": "3-MCPD (3-monochloropropane-1,2-diol) and related chloropropanols can form during the acid-hydrolysis process used for rapid, non-fermented 'soy sauce' production — this is a contaminant specifically associated with the chemical-hydrolysis production route rather than traditional fermentation, making it a genuinely important distinguishing food-safety consideration between the two fundamentally different products both sold under the same 'soy sauce' name",
+      "method": "GC-MS quantification",
+      "typical": "Should be below regulated limits; this is a recognized area of food-safety regulatory attention specifically for chemically-produced (rather than fermented) soy sauce"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Koji Preparation",
+      "icon": "🦠",
+      "specs": {
+        "Method": "Steamed soybean and roasted, cracked wheat inoculated with Aspergillus oryzae and/or A. sojae mold spores",
+        "Temp": "25–30°C",
+        "Time": "2–3 days",
+        "Purpose": "The koji mold produces enzymes (proteases, amylases) that will subsequently break down the soybean protein and wheat starch into simpler, fermentable/flavor-active compounds"
+      },
+      "description": "This initial solid-state fermentation stage cultivates the specific mold culture whose enzymes drive the subsequent breakdown of soy protein and wheat starch — directly analogous in fermentation-science principle to how Aspergillus oryzae is also used in sake and miso production, all leveraging the same mold's enzymatic capabilities",
+      "defects": "Contamination with unwanted/competing microorganisms during koji preparation → off-flavors and inconsistent enzymatic activity in subsequent fermentation stages",
+      "fssaiImpact": "Koji quality is the foundational determinant of the entire subsequent fermentation's success and final product quality"
+    },
+    {
+      "step": "Brine Fermentation (Moromi)",
+      "icon": "🧂",
+      "specs": {
+        "Method": "Koji mixed with a strong brine (salt water) solution to form a mash (moromi), which then undergoes extended fermentation",
+        "Salt Concentration": "~17-18% in the brine",
+        "Temp": "15–30°C (varies by traditional method and desired flavor profile)",
+        "Time": "Several months to over a year for traditional, high-quality soy sauce — this extended duration is precisely what distinguishes genuine traditional brewing from rapid commercial alternatives"
+      },
+      "description": "The high-salt brine environment suppresses unwanted spoilage organisms while permitting specific salt-tolerant lactic acid bacteria (e.g. Tetragenococcus halophilus) and yeasts (e.g. Zygosaccharomyces rouxii) to slowly ferment the koji-broken-down substrates, developing soy sauce's complex flavor, color, and aroma compounds over an extended timeframe",
+      "defects": "Insufficient fermentation time → underdeveloped flavor, lower total nitrogen/amino acid content; inadequate salt concentration → risk of unwanted microbial growth",
+      "fssaiImpact": "Fermentation duration is the single most defining quality/authenticity differentiator between premium traditionally-brewed soy sauce and rapid commercial alternatives, directly affecting flavor complexity and total nitrogen content"
+    },
+    {
+      "step": "Pressing",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "The fermented mash (moromi) is pressed through cloth filters to separate the raw liquid soy sauce from the solid residue (soy sauce cake/lees, a by-product sometimes used in animal feed)",
+        "Equipment": "Hydraulic press or traditional weighted-press methods"
+      },
+      "description": "Mechanical separation of the liquid soy sauce from the spent solid fermentation residue",
+      "defects": "Inadequate pressing → reduced liquid yield from a given fermentation batch",
+      "fssaiImpact": "Primarily a yield/efficiency consideration rather than a direct food-safety control point"
+    },
+    {
+      "step": "Pasteurization & Refining",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "Heat treatment (typically around 70-80°C) to stabilize the product, stop further fermentation at the desired flavor endpoint, and ensure microbiological safety; followed by filtration/clarification",
+        "Purpose": "Halt the fermentation process and ensure a microbiologically stable, clear final product"
+      },
+      "description": "This thermal step locks in the flavor profile achieved through fermentation and provides a final safety/stability assurance before bottling",
+      "defects": "Inadequate pasteurization → continued, uncontrolled fermentation activity in the bottled product; excessive heat → some flavor compound degradation",
+      "fssaiImpact": "This is the primary explicit thermal food-safety control point in the traditional fermentation process, distinct from (and in addition to) the inherent preservative effect of the product's salt/acid composition"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Glass bottles (premium/traditional) or PET bottles (mass market)",
+        "Storage Condition": "Cool, dry, sealed; refrigeration optional but commonly recommended after opening for quality retention",
+        "Shelf Life": "2–3 years (sealed); several months to a year (opened)"
+      },
+      "description": "Final packaging into shelf-stable retail containers, leveraging the product's substantial inherent shelf stability from its fermentation/salt chemistry",
+      "defects": "No major soy-sauce-specific packaging defect beyond standard contamination-prevention practices",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date, and — given the genuinely significant quality/safety distinction discussed above — ideally clear disclosure of production method (traditionally brewed/fermented versus chemically/acid-hydrolyzed), though current labelling practice does not always make this distinction as clear to consumers as the underlying difference would warrant"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk in properly fermented, high-salt, low-pH finished product — the combination of salt concentration and acidity is strongly inhibitory to most pathogens, similar in principle to other high-salt fermented condiments"
+    ],
+    "spoilage": [
+      "Generally low spoilage risk in sealed, properly fermented product given its preservative salt/acid combination; opened bottles can occasionally show surface mold (Zygosaccharomyces or similar osmotolerant organisms) if stored improperly for extended periods, though this is less commonly reported than for many other condiments"
+    ],
+    "storage": "Cool, dry, sealed; refrigeration not strictly required for safety given the product's inherent salt/acid preservation, though refrigeration after opening is commonly recommended to best preserve flavor quality over extended use. Shelf life 2–3 years (sealed); several months to a year (opened, properly stored) — genuinely one of the more shelf-stable common condiments given its preservation chemistry."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Marketing acid-hydrolyzed, chemically-produced soy sauce as traditionally brewed/fermented without clear disclosure of the production method",
+      "detection": "Total nitrogen and amino acid profile analysis can help distinguish production methods; specific 3-MCPD/chloropropanol testing is particularly relevant to flag the chemical-hydrolysis route",
+      "health": "Beyond the labelling-accuracy concern, the chemical-hydrolysis route carries the specific 3-MCPD/chloropropanol contaminant risk noted above, which genuine fermentation does not — this is a meaningful, not merely cosmetic, distinction between the two production methods"
+    },
+    {
+      "adulterant": "Excessive or undisclosed artificial caramel coloring and flavor enhancers (e.g. added MSG beyond naturally-fermented glutamate) in lower-quality commercial products",
+      "detection": "Chemical/chromatographic testing for added colorants and flavor compounds against label declarations",
+      "health": "FSSAI-permitted additives at declared, controlled levels are not inherently unsafe; the concern is non-disclosure or exceeding permitted levels, both labelling/safety-margin violations"
+    }
+  ],
+  "storage": "Cool, dark; refrigerate after opening",
+  "shelfLife": "2 years",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Fermented Sauces/Condiments Schedule. 3-MCPD and chloropropanol limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 apply specifically to acid-hydrolyzed soy sauce production. Sodium content relevant to FOPNL thresholds under FSS (Labelling & Display) Regulations 2020 given soy sauce's characteristically high salt content.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1599321955240-9c8c5ef4e4cf?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

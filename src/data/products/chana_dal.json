@@ -1,0 +1,159 @@
+{
+  "id": "chana_dal",
+  "slug": "chana_dal",
+  "name": "Chana Dal",
+  "scientificName": "Cicer arietinum L. (split, de-husked)",
+  "nova": 1,
+  "icon": "🫘",
+  "image": "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop",
+  "origin": "Middle East/Fertile Crescent region (chickpea domestication origin); split chana dal (de-husked, split Bengal gram) is among the most widely consumed dals across India",
+  "category": "Pulses & Legumes",
+  "subcategory": "dals",
+  "overview": "Chana dal is a NOVA 1 pulse — whole chickpea (Bengal gram/kala chana) that has been de-husked and split, processed by milling with no substances added, distinguishing it as a minimally-processed mechanical derivative of the whole legume rather than a culinary ingredient or fermented product. The splitting and de-husking process improves cooking speed and digestibility compared to the whole, husked chickpea, while also removing a meaningful portion of the fibre (concentrated disproportionately in the husk) relative to the whole legume.",
+  "nutrition": {
+    "moisture": 10,
+    "protein": 20.8,
+    "fat": 5.3,
+    "ash": 2.7,
+    "fibre": 3,
+    "carbs": 59
+  },
+  "labValues": {
+    "moisture": 10,
+    "protein": 20.8,
+    "fat": 5.3,
+    "ash": 2.7,
+    "fibre": 3,
+    "carbs": 59
+  },
+  "qualityParameters": [
+    {
+      "name": "Dehusking/Milling Yield",
+      "fssai": "Not regulated; processing-efficiency indicator",
+      "unit": "% recovery of split dal from whole chickpea input",
+      "principle": "Reflects the milling process's efficiency at removing husk while maximizing intact split-dal recovery — lower yields generally indicate either poor-quality input chickpea or suboptimal milling technique",
+      "method": "Mass balance calculation (dal output weight ÷ whole chickpea input weight)",
+      "typical": "Typically recovers roughly 75-80% of the input weight as split dal, with the remainder being husk and milling losses/breakage"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 12% (general pulse storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability, particularly relevant given chana dal's slightly higher fat content (~5%) compared to many other dals, which adds an oxidative-rancidity dimension to storage stability beyond the general mold-risk concern",
+      "method": "Air oven method",
+      "typical": "9–11%"
+    },
+    {
+      "name": "Splitting Uniformity / Broken Percentage",
+      "fssai": "Not regulated; quality grading parameter",
+      "unit": "% broken/powder versus intact split pieces",
+      "principle": "Higher proportion of intact, uniformly-split pieces (versus broken fragments/powder) commands better market grade and is associated with better milling quality",
+      "method": "Sieve-based size/fragment classification",
+      "typical": "Premium grades show high proportion of intact split pieces with minimal powder/fragment content"
+    },
+    {
+      "name": "Cooking Time",
+      "fssai": "Not regulated; quality/processing-success indicator",
+      "unit": "minutes to soft-cook",
+      "principle": "Proper de-husking and splitting measurably reduces cooking time compared to whole chickpea — this is one of the primary practical/nutritional benefits of dal processing, improving accessibility of the legume's protein/nutrient content through reduced cooking energy/time and somewhat improved digestibility",
+      "method": "Standardized cooking test",
+      "typical": "Notably faster than whole chickpea, though still longer than some other split dals (chana dal is comparatively one of the longer-cooking common dals)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cleaning of Whole Chickpea (Raw Material)",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Sieves, aspirators, destoners",
+        "Goal": "Remove foreign matter, stones, and damaged/discolored chickpeas before milling"
+      },
+      "description": "Pre-milling cleaning of the whole chickpea raw material to remove impurities that would otherwise carry through into the final dal product",
+      "defects": "Inadequate cleaning → foreign matter or stone contamination (a physical hazard) in the milled product",
+      "fssaiImpact": "This stage is the primary physical-hazard control point for the entire dal-milling process"
+    },
+    {
+      "step": "Conditioning (Pitting/Oil Treatment)",
+      "icon": "💧",
+      "specs": {
+        "Method": "Light application of edible oil (commonly a small percentage, e.g. red palm or other edible oil) and water/moisture conditioning to soften the husk and facilitate clean splitting",
+        "Time": "Conditioning period of several hours to allow the treatment to penetrate and soften the husk-cotyledon interface"
+      },
+      "description": "A traditional dal-milling conditioning step using a small amount of edible oil and moisture to loosen the husk's attachment to the cotyledon, improving splitting efficiency and yield — distinct from any oil addition for flavor purposes, this is a genuine processing aid",
+      "defects": "Inadequate conditioning → poor husk separation, lower split-dal yield, increased breakage during milling",
+      "fssaiImpact": "Edible oil used as a processing aid in this context must be food-grade and within any applicable usage guidance; this conditioning step is a long-standing traditional dal-milling practice"
+    },
+    {
+      "step": "Dehusking & Splitting",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Roller mills or traditional chakki-style milling equipment designed to abrade/remove the husk and split the cotyledon along its natural seam",
+        "Output": "Split, de-husked dal + husk/bran (by-product, used in animal feed)"
+      },
+      "description": "Mechanical milling that simultaneously removes the outer husk layer and splits the cotyledon into the two natural half-seeds that constitute the familiar 'dal' form",
+      "defects": "Excessive milling force → high breakage/powder yield rather than intact split pieces, reducing premium-grade recovery",
+      "fssaiImpact": "Milling efficiency directly determines the proportion of premium whole-split versus broken/powder grade product"
+    },
+    {
+      "step": "Polishing (Optional)",
+      "icon": "✨",
+      "specs": {
+        "Method": "Light mechanical polishing to remove residual husk fragments and improve visual appearance/uniformity",
+        "Equipment": "Polishing drums"
+      },
+      "description": "An optional finishing step improving the visual quality and removing any remaining husk fragments from the split dal",
+      "defects": "Excessive polishing → some additional nutrient loss from the cotyledon surface layer, paralleling the general principle of milling-related nutrient loss already discussed for rice on this platform",
+      "fssaiImpact": "Primarily a visual-quality consideration rather than a food-safety control point"
+    },
+    {
+      "step": "Grading & Packaging",
+      "icon": "📦",
+      "specs": {
+        "Criteria": "Size uniformity, color, broken-percentage classification",
+        "Packaging": "PP/jute bags (bulk), retail pouches",
+        "Shelf Life": "9–12 months under good storage conditions"
+      },
+      "description": "Sorting into market grades followed by packaging for distribution",
+      "defects": "Inadequate moisture-barrier packaging → mold risk and accelerated rancidity development over the storage period",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus risk under inadequate moisture control, consistent with the general legume storage risk category"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold) above safe moisture thresholds",
+      "Oxidative rancidity of the dal's fat content (lower risk than oil-rich seeds but still relevant given chana dal's somewhat higher fat content versus other common dals) if stored improperly for extended periods",
+      "Insect infestation (pulse beetles) in poorly sealed storage"
+    ],
+    "storage": "Cool, dry, airtight storage at <12% moisture. Shelf life 9–12 months under good conditions — somewhat shorter than some lower-fat dals given chana dal's modestly higher fat content and associated oxidative-rancidity consideration over very extended storage periods."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Use of unauthorized artificial coloring (e.g. metanil yellow or similar dyes) to enhance the dal's yellow color appearance, particularly to disguise older or lower-quality stock",
+      "detection": "Chemical/chromatographic dye testing; visual inspection for unnaturally uniform/intense yellow coloring",
+      "health": "Metanil Yellow specifically is a banned, non-permitted industrial dye associated with neurotoxicity — this is a serious, well-documented adulteration practice across various yellow-colored Indian food products including chana dal, not merely a cosmetic concern"
+    },
+    {
+      "adulterant": "Mineral oil or talc application to enhance shine/appearance",
+      "detection": "Visual inspection for unnatural glossiness; chemical extraction and identification if mineral oil/talc contamination is suspected",
+      "health": "Mineral oil is not metabolized as a normal dietary component and some fractions carry toxicological concern with chronic exposure; talc (if industrial/non-food-grade) raises similar safety concerns — both represent genuine adulteration practices rather than merely economic fraud"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Pulses and Legumes Schedule. Unauthorized synthetic colorants (e.g. Metanil Yellow) strictly prohibited under FSS Act 2006 — a recognized, documented adulteration concern specifically relevant to yellow-colored dal products. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

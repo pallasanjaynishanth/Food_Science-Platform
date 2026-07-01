@@ -1,0 +1,147 @@
+{
+  "id": "masoor_dal",
+  "slug": "masoor_dal",
+  "name": "Masoor Dal (Red Lentil, Split)",
+  "scientificName": "Lens culinaris Medik. (split, de-husked)",
+  "nova": 1,
+  "icon": "🫘",
+  "image": "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop",
+  "origin": "Fertile Crescent/Near East (lentil is among the oldest domesticated crops, with archaeological evidence dating back roughly 8,000-10,000 years); masoor dal (split red lentil, often with husk removed revealing the characteristic salmon-orange cotyledon) is among the fastest-cooking common dals, widely used across India",
+  "category": "Pulses & Legumes",
+  "subcategory": "dals",
+  "overview": "Masoor dal is a NOVA 1 pulse — whole lentil that has been de-husked and split via milling, with no substances added. It is distinctive among common dals for its notably short cooking time (requiring no pre-soaking for most preparations, unlike many other pulses) and its characteristic salmon-orange color once de-husked, which contrasts with the brownish/mottled appearance of the whole, husked lentil — the husk itself contains the darker seed-coat pigmentation that milling removes to reveal the lighter-colored cotyledon beneath.",
+  "nutrition": {
+    "moisture": 11.2,
+    "protein": 23.5,
+    "fat": 1.1,
+    "ash": 2.5,
+    "fibre": 1.9,
+    "carbs": 59.7
+  },
+  "labValues": {
+    "moisture": 11.2,
+    "protein": 23.5,
+    "fat": 1.1,
+    "ash": 2.5,
+    "fibre": 1.9,
+    "carbs": 59.7
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 12% (general pulse storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability",
+      "method": "Air oven method",
+      "typical": "10–12%"
+    },
+    {
+      "name": "Cooking Time",
+      "fssai": "Not regulated; key quality/convenience characteristic",
+      "unit": "minutes to soft-cook",
+      "principle": "Masoor dal's notably rapid cooking time (often the fastest-cooking among common Indian dals, typically not requiring pre-soaking) is one of its primary practical/culinary advantages, related to its smaller seed size and thinner cotyledon structure after splitting",
+      "method": "Standardized cooking test",
+      "typical": "Among the shortest cooking times of common dals — a recognized, genuine characteristic rather than a marketing claim"
+    },
+    {
+      "name": "Color Uniformity",
+      "fssai": "Not regulated; quality/visual grading parameter",
+      "unit": "visual color assessment",
+      "principle": "Uniform salmon-orange to reddish-orange color (depending on variety) indicates good milling quality and freshness; dullness or excessive color variation can indicate aging or quality issues",
+      "method": "Visual comparison against standard grade reference samples",
+      "typical": "Bright, uniform color preferred in premium grades"
+    },
+    {
+      "name": "Splitting/Milling Yield",
+      "fssai": "Not regulated; processing-efficiency indicator",
+      "unit": "% recovery as split dal from whole lentil input",
+      "principle": "Reflects milling efficiency, similar in principle to the yield considerations already discussed for chana and toor dal",
+      "method": "Mass balance calculation",
+      "typical": "Generally favorable recovery rates given lentil's relatively easier husk-cotyledon separation compared to some other pulses"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cleaning of Whole Lentil",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Sieves, aspirators, destoners",
+        "Goal": "Remove foreign matter and damaged/discolored lentils before milling"
+      },
+      "description": "Pre-milling cleaning of the whole lentil raw material",
+      "defects": "Inadequate cleaning → foreign matter contamination in the milled product",
+      "fssaiImpact": "Primary physical-hazard control point for the milling process"
+    },
+    {
+      "step": "Dehusking & Splitting",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Roller mills or traditional milling equipment, generally requiring somewhat less intensive processing than some other pulses given lentil's comparatively easier husk separation",
+        "Output": "Split, de-husked masoor dal (revealing the characteristic salmon-orange cotyledon) + husk/bran (by-product, animal feed use)"
+      },
+      "description": "Mechanical milling removing the darker outer husk and splitting the cotyledon to reveal the characteristic lighter-colored interior that defines visually recognizable masoor dal",
+      "defects": "Excessive milling force → increased breakage, though lentil is generally somewhat less prone to this than bulkier pulses",
+      "fssaiImpact": "Milling efficiency determines product yield and quality grade"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Color uniformity, size, broken-percentage classification",
+        "Equipment": "Manual and mechanical sorting, including optical color sorters at larger operations"
+      },
+      "description": "Sorting into market grades based primarily on color uniformity and physical quality characteristics",
+      "defects": "Inadequate grading → inconsistent quality/color reaching market",
+      "fssaiImpact": "Grading underlies market pricing classification"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PP/jute bags (bulk), retail pouches",
+        "Storage": "Cool, dry, airtight, <12% moisture",
+        "Shelf Life": "9–12 months under good conditions"
+      },
+      "description": "Final packaging and storage for market distribution",
+      "defects": "Poor storage → mold risk and quality decline",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus risk under inadequate moisture control, consistent with the general legume storage risk category"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold) above safe moisture thresholds",
+      "Insect infestation in poorly sealed storage"
+    ],
+    "storage": "Cool, dry, airtight storage at <12% moisture. Shelf life 9–12 months under good conditions — generally good storage stability given masoor dal's relatively low fat content compared to some other dals like chana dal."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Unauthorized synthetic coloring to enhance or standardize the characteristic orange-red color, particularly to disguise aging/discoloration",
+      "detection": "Chemical/chromatographic dye testing; visual inspection for unnaturally uniform/intense coloring",
+      "health": "Unauthorized synthetic colorants carry toxicity/allergy risk and represent a clear regulatory violation when detected"
+    },
+    {
+      "adulterant": "Mixing of lower-grade or aged stock into premium lots",
+      "detection": "Visual/color uniformity assessment; cooking-time testing can reveal quality inconsistencies",
+      "health": "Primarily an economic/quality fraud rather than acute toxicity concern"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Pulses and Legumes Schedule. Unauthorized synthetic colorants strictly prohibited under FSS Act 2006. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

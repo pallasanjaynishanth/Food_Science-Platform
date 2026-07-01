@@ -1,0 +1,145 @@
+{
+  "id": "okra",
+  "slug": "okra",
+  "name": "Okra (Bhindi)",
+  "scientificName": "Abelmoschus esculentus (L.) Moench",
+  "nova": 1,
+  "icon": "🌶️",
+  "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&auto=format&fit=crop",
+  "origin": "Likely Northeast Africa/Ethiopian highlands; introduced to and widely cultivated across India for centuries, now a staple vegetable in Indian cuisine, particularly popular in North Indian and South Indian cooking",
+  "category": "Vegetables",
+  "subcategory": "fruit_veg",
+  "overview": "Okra (bhindi) is a NOVA 1 fruit-vegetable, harvested at an immature, tender pod stage and graded with no substances added. It is distinctively mucilaginous — containing a notable amount of soluble fiber (mucilage/gum) that creates the characteristic 'slimy' texture when cut and cooked, particularly pronounced when sliced and exposed to moisture/heat. This mucilage, while sometimes considered a textural drawback by some consumers, is functionally similar to other soluble dietary fibers and is also the basis for okra's traditional use as a natural thickening agent in various cuisines.",
+  "nutrition": {
+    "moisture": 89.6,
+    "protein": 1.9,
+    "fat": 0.2,
+    "ash": 0.7,
+    "fibre": 3.2,
+    "carbs": 6.4
+  },
+  "labValues": {
+    "moisture": 89.6,
+    "protein": 1.9,
+    "fat": 0.2,
+    "ash": 0.7,
+    "fibre": 3.2,
+    "carbs": 6.4
+  },
+  "qualityParameters": [
+    {
+      "name": "Pod Tenderness / Fiber Development",
+      "fssai": "Not regulated; harvest-timing and quality indicator",
+      "unit": "qualitative tactile assessment (snap test) or instrumental texture analysis",
+      "principle": "Okra pods rapidly develop tough, fibrous structure as they mature past the optimal tender stage — a simple 'snap test' (a properly tender pod tip snaps off cleanly; an overmature pod bends without snapping, indicating excessive fiber development) is the standard practical harvest-readiness and quality assessment used throughout the supply chain",
+      "method": "Snap test (practical/universal method) or instrumental texture analyzer in research contexts",
+      "typical": "Tender pods snap cleanly when bent; this single simple test is widely used by both harvesters and consumers/vendors to assess quality"
+    },
+    {
+      "name": "Pod Size",
+      "fssai": "Not regulated; quality/market-grade indicator",
+      "unit": "length (cm)",
+      "principle": "Smaller-to-medium pods generally correlate with better tenderness (less fiber development), though this relationship varies somewhat by variety — very large pods are typically over-mature and tougher",
+      "method": "Direct measurement",
+      "typical": "Market preference generally favors small-to-medium pods (specific size range varies by regional preference and variety) for optimal tenderness"
+    },
+    {
+      "name": "Mucilage/Soluble Fiber Content",
+      "fssai": "Not regulated; characteristic compositional/textural indicator",
+      "unit": "% soluble fiber content",
+      "principle": "The mucilaginous polysaccharide content responsible for okra's characteristic texture; content and the resulting textural intensity can vary somewhat by variety, maturity, and cooking method (longer cooking/more cutting surface area generally increases perceived sliminess)",
+      "method": "Gravimetric soluble fiber extraction methods (research context); practical assessment is almost entirely sensory/textural in normal commercial/culinary contexts",
+      "typical": "A defining characteristic of the vegetable rather than a quality defect, though intensity preference varies by consumer/cuisine tradition"
+    },
+    {
+      "name": "Surface Fuzz/Trichome Condition",
+      "fssai": "Not regulated; freshness indicator",
+      "unit": "visual/tactile assessment",
+      "principle": "Fresh okra pods have fine surface fuzz/trichomes; pods that have lost this fuzziness or developed a duller, less vibrant green color generally indicate reduced freshness",
+      "method": "Visual/tactile inspection",
+      "typical": "Bright green color with intact surface fuzz in fresh, high-quality product"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌶️",
+      "specs": {
+        "Maturity Indicator": "Snap test (clean snap = tender, optimal harvest stage; bending without snapping = over-mature)",
+        "Pod Age": "Typically harvested just 4-6 days after flowering, reflecting how rapidly the optimal tender window passes",
+        "Equipment": "Hand-picking (essentially universal given the need for careful, frequent, selective picking)",
+        "Timing": "Very frequent harvesting (often daily or every-other-day during peak season) given the crop's rapid pod development and narrow tenderness window"
+      },
+      "description": "Okra requires unusually frequent, careful harvesting among common vegetables — the optimal tender-pod window is genuinely brief, and pods left even a few extra days past optimal readiness become noticeably more fibrous and less desirable",
+      "defects": "Delayed harvest → rapid fiber development and toughening, the single most common quality complaint for this vegetable; this crop rewards harvest-timing discipline more than many others given how quickly quality changes",
+      "fssaiImpact": "No formal regulatory standard; harvest timing/frequency is purely a quality-driven commercial practice, though an unusually time-critical one for this specific crop"
+    },
+    {
+      "step": "Sorting & Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size, tenderness (snap-test verification), color, absence of pest damage/disease lesions",
+        "Equipment": "Manual sorting (predominant) — given the snap-test's inherently tactile/manual nature, this crop's grading remains heavily manual even in larger commercial operations"
+      },
+      "description": "Sorting based primarily on tenderness assessment (via snap test) and size, with manual handling remaining dominant given the practical nature of tenderness assessment for this specific crop",
+      "defects": "Including over-mature, fibrous pods in market lots → consumer quality complaints, the most common practical issue for this vegetable",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level, though tenderness assessment remains largely an informal/practical rather than formally instrumented process"
+    },
+    {
+      "step": "Washing",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Water washing to remove field soil and surface debris, with some care needed given okra's fine surface fuzz/trichomes which can be partially removed by overly vigorous washing/handling",
+        "Purpose": "Basic cleaning before market dispatch"
+      },
+      "description": "Basic cleaning, balanced against the need to avoid excessively rough handling that would damage the delicate pod surface",
+      "defects": "Overly rough washing/handling → surface damage and bruising, accelerating subsequent quality decline and decay onset",
+      "fssaiImpact": "General fresh-produce hygiene principles apply"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Ventilated baskets, bags, or crates allowing airflow — minimal packaging is typical given okra's predominantly local/regional, fast-turnover supply chains in India",
+        "Storage Temp": "7–10°C (mild chilling sensitivity)",
+        "Shelf Life": "2–4 days — notably short even under good conditions"
+      },
+      "description": "Given okra's combination of rapid fiber development and genuine perishability, this crop is predominantly handled through fast-turnover, relatively local/regional supply chains rather than extended-distance, long-storage distribution models",
+      "defects": "Extended storage/distribution delays → both fiber-toughening quality decline AND increasing decay risk compound simultaneously, making this one of the more time-pressured common vegetables in terms of farm-to-consumer logistics",
+      "fssaiImpact": "No specific regulatory storage mandate; the crop's inherent perishability characteristics drive predominantly local/regional market-supply patterns in practice"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally lower documented direct pathogen-outbreak association compared to some leafy or higher-risk vegetable categories, though standard fresh-produce contamination pathways remain applicable"
+    ],
+    "spoilage": [
+      "Choanephora cucurbitarum (wet rot, particularly at the blossom end, common in humid conditions)",
+      "Cercospora spp. (leaf/pod spot diseases affecting quality)",
+      "Rapid post-harvest fiber development and toughening — not microbial spoilage, but the dominant practical quality-decline mechanism given okra's notably short optimal-tenderness window"
+    ],
+    "storage": "7–10°C, 90–95% RH — like several related crops discussed in this platform, okra is somewhat chilling-sensitive, and standard refrigerator temperatures can cause surface pitting/discoloration with extended storage. Shelf life is notably short — typically just 2–4 days even under reasonably good storage conditions, given the combination of high moisture content, chilling sensitivity limiting how cold it can be safely stored, and the rapid fiber-development/toughening process that continues even post-harvest."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive pesticide residue, given okra's susceptibility to various pests (notably fruit borer and aphids) in conventional cultivation",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "10–13°C, 90–95% RH",
+  "shelfLife": "1–2 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs: FSS (Contaminants, Toxins & Residues) Regulations 2011. Agmark grading standards (DACS) for fresh okra, though tenderness assessment in practice remains a largely informal, tactile (snap-test based) process throughout the supply chain rather than a formally instrumented one.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

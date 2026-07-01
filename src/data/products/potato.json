@@ -1,0 +1,132 @@
+{
+  "id": "potato",
+  "slug": "potato",
+  "name": "Potato (Solanum tuberosum)",
+  "scientificName": "Solanum tuberosum L.",
+  "nova": 1,
+  "icon": "🥔",
+  "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600&auto=format&fit=crop",
+  "origin": "Andean Region of South America",
+  "category": "Vegetables",
+  "subcategory": "root",
+  "overview": "Potato is a NOVA 1 starchy tuber vegetable, the world's 4th largest food crop. Rich in vitamin C, potassium, and resistant starch. As a NOVA 1 food, it is only harvested, cleaned, and stored — no substances added. Industrial potato processing creates NOVA 3 (chips in salt/oil) and NOVA 4 (flavored packaged chips) products from this NOVA 1 raw material.",
+  "nutrition": {
+    "moisture": 77.5,
+    "protein": 2.1,
+    "fat": 0.1,
+    "ash": 1,
+    "fibre": 2.5,
+    "carbs": 17.5
+  },
+  "labValues": {
+    "moisture": 77.5,
+    "protein": 2.1,
+    "fat": 0.1,
+    "ash": 1,
+    "fibre": 2.5,
+    "carbs": 17.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Specific Gravity (SG)",
+      "fssai": "N/A (commercial: >1.080 for chips processing)",
+      "unit": "g/cm³",
+      "principle": "Correlates with dry matter content; higher SG = lower moisture = higher starch = better chip yield and crispness",
+      "method": "Water displacement method",
+      "typical": "1.070–1.100 (processing varieties like Kufri Chipsona)"
+    },
+    {
+      "name": "Reducing Sugar Content",
+      "fssai": "<0.5% (preferred for chip processing)",
+      "unit": "% fresh weight",
+      "principle": "High reducing sugars → Maillard browning → dark chips; also → acrylamide precursor with asparagine",
+      "method": "Lane-Eynon titration; DNS method",
+      "typical": "0.1–0.5% (low-RS processing varieties)"
+    },
+    {
+      "name": "Starch Content",
+      "fssai": "Not specified (commercial: 14–18%)",
+      "unit": "%",
+      "principle": "Primary component; determines nutritional value and processing utility (chips, starch, flour)",
+      "method": "Ewers polarimetric method; enzymatic method",
+      "typical": "13–18% fresh weight"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🥔",
+      "specs": {
+        "Timing": "Vine kill 10–14 days before harvest (for skin set)",
+        "Equipment": "Potato harvester (potato digger)",
+        "Skin Set Test": "Rub skin — must not peel"
+      },
+      "description": "Mechanical harvesting of mature potato tubers after skin set to minimize bruising and reduce peeler losses",
+      "defects": "Premature harvest → green skin, solanine; mechanical damage → bruising, bacterial soft rot",
+      "fssaiImpact": "Solanine-forming green potatoes prohibited from sale under FSSAI"
+    },
+    {
+      "step": "Curing",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "12–18°C",
+        "RH": "90–95%",
+        "Time": "10–14 days",
+        "Purpose": "Wound healing (suberization), periderm formation over cut surfaces"
+      },
+      "description": "Controlled temperature-humidity treatment to allow wounds from harvest to seal, reducing disease entry and water loss",
+      "defects": "Inadequate curing → bacterial/fungal entry at wounds",
+      "fssaiImpact": "Curing reduces post-harvest losses and mycotoxin risk"
+    },
+    {
+      "step": "Storage",
+      "icon": "❄️",
+      "specs": {
+        "Processing (Chips)": "7–10°C (avoid reconditioning)",
+        "Table Potatoes": "4–7°C",
+        "Seed Potatoes": "3°C",
+        "RH": "90–95%",
+        "CIPC": "20–40 mg/kg (sprout inhibitor, withdrawal before sale if applicable)"
+      },
+      "description": "Controlled atmosphere storage to manage sprouting, moisture loss, and disease. Key balance: prevent sprouting without excess sweetening (sugar accumulation below 4°C)",
+      "defects": "Too cold → sweetening (high reducing sugars); too warm → sprouting; poor ventilation → CO₂ accumulation",
+      "fssaiImpact": "CIPC residue limits apply; must not sell sprouted or greened potatoes"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Clostridium botulinum (in baked-in-foil anaerobic conditions)",
+      "Bacillus cereus (cooked potato products)",
+      "E. coli (contaminated water during washing)"
+    ],
+    "spoilage": [
+      "Phytophthora infestans (Late Blight — water-soaked lesions)",
+      "Erwinia carotovora (Soft Rot — wet, slimy breakdown)",
+      "Fusarium solani (Dry Rot — brown cavity inside)",
+      "Rhizoctonia solani (Black Scurf — surface fungal crust)"
+    ],
+    "storage": "Mature potatoes: 7–10°C, 90–95% RH, dark (light induces solanine). Do not store with apples (ethylene exposure causes sprouting). Long-term: 4°C warehouse storage with CIPC (sprout inhibitor) treatment."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Sprouted/green potato (solanine)",
+      "detection": "Visual — green skin, sprouts. Chemical: HPLC detection of solanine; UV absorption at 230 nm",
+      "health": "Solanine (α-solanine, α-chaconine) causes nausea, vomiting, neurological symptoms. FSSAI prohibits sale of green/sprouted potatoes. Remove green portions before eating."
+    }
+  ],
+  "storage": "7–10°C, 90–95% RH",
+  "shelfLife": "4–6 months (cold storage)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Solanine: > 200 mg/kg prohibited (draft regulation). Pesticide MRL: FSS (Contaminants, Toxins & Residues) Regs 2011.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

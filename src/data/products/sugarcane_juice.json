@@ -1,0 +1,158 @@
+{
+  "id": "sugarcane_juice",
+  "slug": "sugarcane_juice",
+  "name": "Sugarcane Juice (Fresh)",
+  "scientificName": "Saccharum officinarum L. (extracted stalk juice)",
+  "nova": 1,
+  "icon": "🥤",
+  "image": "https://images.unsplash.com/photo-1622597458469-9d9a7f6f5fc4?w=600&auto=format&fit=crop",
+  "origin": "New Guinea/Southeast Asia (original domestication); sugarcane cultivation and juice consumption have deep roots across South and Southeast Asia, with fresh sugarcane juice ('ganne ka ras') a widely popular street beverage across India, especially in summer",
+  "category": "Beverages",
+  "subcategory": null,
+  "overview": "Fresh sugarcane juice is a NOVA 1 beverage — mechanically pressed from sugarcane stalks with no substances added (lime/ginger/mint are commonly added at point-of-sale by vendors, which would shift the specific preparation toward NOVA 3, but the plain pressed juice itself is NOVA 1). It is exceptionally perishable and microbiologically vulnerable due to its high sugar content, near-neutral pH, and typically informal, street-vendor production/sale context with limited hygiene infrastructure — making it one of the higher food-safety-risk beverages commonly consumed in India despite its 'natural' positioning.",
+  "nutrition": {
+    "moisture": 74,
+    "protein": 0.4,
+    "fat": 0.1,
+    "ash": 0.6,
+    "fibre": 0,
+    "carbs": 25
+  },
+  "labValues": {
+    "moisture": 74,
+    "protein": 0.4,
+    "fat": 0.1,
+    "ash": 0.6,
+    "fibre": 0,
+    "carbs": 25
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated for street-vended fresh juice; relevant for cane quality assessment",
+      "unit": "°Brix",
+      "principle": "Reflects sugar concentration in the cane, varying by variety, maturity, and growing conditions — directly determines juice sweetness and is the key economic quality parameter for cane growers/millers",
+      "method": "Refractometer on extracted juice",
+      "typical": "18–22°Brix (good quality mature cane)"
+    },
+    {
+      "name": "pH",
+      "fssai": "Not regulated for fresh juice; relevant safety/spoilage indicator",
+      "unit": "pH units",
+      "principle": "Sugarcane juice's near-neutral pH (typically 5.0–5.5) is actually relatively hospitable to microbial growth compared to more acidic fruit juices — this is a genuine, underappreciated factor in why fresh sugarcane juice spoils and ferments so rapidly compared to, say, citrus juice",
+      "method": "pH meter",
+      "typical": "5.0–5.5 (fresh juice, rising/falling as fermentation/spoilage progresses)"
+    },
+    {
+      "name": "Polarity / Sucrose Purity",
+      "fssai": "Not regulated for fresh juice; relevant for processing/milling quality assessment",
+      "unit": "% pol (polarization reading)",
+      "principle": "Indicates sucrose purity of the extracted juice, primarily relevant to the sugar/jaggery milling industry's quality assessment rather than fresh juice vending",
+      "method": "Polarimeter reading",
+      "typical": "Used predominantly in industrial cane-quality assessment rather than street-vended juice contexts"
+    },
+    {
+      "name": "Microbial Load (Total Plate Count) — Proxy for Hygiene",
+      "fssai": "No specific regulated limit for fresh-squeezed unpasteurized juice (a recognized regulatory gap given the product's informal/street-vended nature), though general food-safety principles apply",
+      "unit": "CFU/mL",
+      "principle": "Given the typically informal production context (open-air crushing, ice addition, limited refrigeration), microbial load can rise extremely rapidly within hours of extraction — this parameter, while not formally regulated for this specific product category in practice, is the most direct indicator of the genuine, well-documented food-safety risk associated with street-vended sugarcane juice",
+      "method": "Standard plate count method (where tested, typically in research/surveillance contexts rather than routine vendor-level testing)",
+      "typical": "Can be very high within a few hours of extraction at ambient temperature, particularly with non-potable ice addition — a documented contributor to gastrointestinal illness risk"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cane Selection & Cleaning",
+      "icon": "🎋",
+      "specs": {
+        "Method": "Fresh-cut sugarcane stalks, outer fibrous/dirty layer sometimes peeled or scraped before crushing",
+        "Purpose": "Remove surface dirt/debris before juice extraction"
+      },
+      "description": "Basic cleaning of harvested cane stalks before crushing — the thoroughness of this step varies considerably between formal processing and informal street-vending contexts",
+      "defects": "Inadequate cleaning → surface contaminants entering the extracted juice directly",
+      "fssaiImpact": "This step's consistency is highly variable in the predominantly informal sugarcane juice vending sector in India, representing a genuine, documented food-safety gap"
+    },
+    {
+      "step": "Crushing/Pressing",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Multi-roller crushing machines (manual hand-crank or motorized, common street-vendor equipment) extract juice by repeatedly passing cane stalks through rollers",
+        "Extraction Efficiency": "Multiple passes typically used to maximize juice yield from the fibrous stalk"
+      },
+      "description": "Mechanical extraction of juice from the cane stalk through repeated roller-pressing, with the fibrous spent cane (bagasse) remaining as a by-product",
+      "defects": "Equipment hygiene (roller cleanliness, surrounding equipment surfaces) is a significant, commonly under-addressed contamination control point in informal vending contexts",
+      "fssaiImpact": "Equipment hygiene at point of extraction is one of the most actionable, yet frequently inadequately addressed, food-safety control points for this specific product"
+    },
+    {
+      "step": "Filtration (Optional)",
+      "icon": "🧹",
+      "specs": {
+        "Method": "Simple cloth/mesh straining to remove fibrous cane particles",
+        "Purpose": "Improve mouthfeel/appearance by removing visible fiber fragments"
+      },
+      "description": "A basic filtration step some vendors employ to remove visible plant fiber before serving",
+      "defects": "Reused, unwashed straining cloth → can itself become a contamination vector over a vending session",
+      "fssaiImpact": "Cloth/filter hygiene is a minor but real contributing factor to overall product safety"
+    },
+    {
+      "step": "Additions (Optional, Common Practice)",
+      "icon": "🍋",
+      "specs": {
+        "Common Additions": "Lime/lemon juice, ginger juice, mint leaves, ice — added directly to the pressed juice at point of sale per regional/vendor preference",
+        "Note": "These additions move the specific beverage preparation from NOVA 1 (plain pressed juice) toward NOVA 3, since they introduce Group 1/2 ingredients in combination via a simple, traditional preparation method"
+      },
+      "description": "Vendors commonly customize the base juice with acidic/aromatic additions, which also provide some functional benefit (the acidity from lime/lemon may offer modest additional inhibition of certain spoilage organisms, though this effect should not be relied upon as a meaningful safety control)",
+      "defects": "Ice addition using non-potable water source is the single most significant, well-documented risk factor introduced at this stage",
+      "fssaiImpact": "Ice/water source quality at this addition stage is arguably the most important practical food-safety variable for the entire product, more so than the cane juice extraction itself"
+    },
+    {
+      "step": "Immediate Serving",
+      "icon": "🥤",
+      "specs": {
+        "Timing": "Served immediately after pressing — there is no meaningful intermediate storage stage in the typical fresh-vended product format",
+        "Container": "Disposable cups (modern common practice) or reusable glasses (traditional, hygiene-dependent on washing practices)"
+      },
+      "description": "The product is consumed essentially immediately after preparation, which is both a practical necessity (given the juice's extreme perishability) and the primary reason this remains a fresh-vended rather than packaged product in most of its market presence",
+      "defects": "Any delay between pressing and consumption, especially without refrigeration, allows rapid microbial proliferation given the favorable pH/sugar combination discussed above",
+      "fssaiImpact": "FSSAI street-food vending guidelines address general hygiene practices applicable to this and similar fresh-prepared beverage categories, though sugarcane juice's specific extraction equipment and ice-handling practices remain a documented, ongoing public health consideration in India"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "E. coli, Salmonella spp., and Hepatitis A virus (all documented risks specifically associated with sugarcane juice prepared/served in informal, lower-hygiene vending conditions, frequently linked to contaminated ice or water rather than the cane/juice itself)",
+      "Leuconostoc mesenteroides and other lactic acid bacteria can rapidly proliferate, causing souring within hours"
+    ],
+    "spoilage": [
+      "Rapid fermentation by wild yeasts and lactic acid bacteria — sugarcane juice's combination of high sugar content and near-neutral pH (unlike more acidic fruit juices) makes it genuinely one of the most microbiologically vulnerable common beverages, often visibly souring/fermenting within just a few hours at ambient temperature",
+      "Browning (enzymatic oxidation) — a quality rather than safety issue, but a rapid, visible quality-decline indicator"
+    ],
+    "storage": "Fresh sugarcane juice has essentially NO meaningful shelf life at ambient temperature — it should be consumed within minutes to at most 1-2 hours of pressing, even under reasonably hygienic conditions, and ideally chilled immediately if any delay before consumption is unavoidable. This is fundamentally a 'consume immediately' product, not a storable one, which is precisely why it is almost exclusively sold fresh-pressed at point of sale rather than as a packaged retail product (packaged versions require pasteurization and are a meaningfully different product from the fresh-pressed beverage)."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Use of non-potable/contaminated ice or water added during preparation (a hygiene/contamination issue rather than classical 'adulteration', but a dominant real-world risk factor for this specific product)",
+      "detection": "No simple field test exists for the consumer; this is fundamentally a vendor-hygiene-practice issue rather than a laboratory-detectable adulteration in the traditional sense",
+      "health": "This is arguably the single most significant practical food-safety issue associated with street-vended sugarcane juice in India — contaminated ice/water is a well-documented vehicle for waterborne pathogens (E. coli, Salmonella, Hepatitis A virus, and others) in informal food-vending contexts"
+    },
+    {
+      "adulterant": "Use of unauthorized/excessive synthetic sweeteners or preservatives in pre-packaged/bottled sugarcane juice products to extend the otherwise very short natural shelf life",
+      "detection": "Chemical residue testing for preservative/sweetener identity and concentration against FSSAI permitted limits",
+      "health": "Relevant primarily to packaged/commercial sugarcane juice products rather than fresh street-vended juice; unauthorized preservative use is a labelling/safety-margin violation"
+    }
+  ],
+  "storage": "4°C refrigerated; consume promptly",
+  "shelfLife": "Same-day (highly perishable, rapid fermentation)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — general food-safety and hygiene provisions apply to street-vended fresh beverages including sugarcane juice; no product-specific compositional standard exists for fresh-pressed juice given its predominantly informal vending context. FSSAI's street food vendor hygiene guidelines and 'Eat Right India' / 'Clean Street Food' initiatives specifically address ice/water quality and equipment hygiene relevant to this product category. Packaged/pasteurized sugarcane juice products fall under FSS (Food Products Standards) Regulations 2011 fruit/vegetable juice provisions, a distinct regulatory pathway from fresh-vended juice.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1622597458469-9d9a7f6f5fc4?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

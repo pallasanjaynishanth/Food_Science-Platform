@@ -1,0 +1,185 @@
+{
+  "id": "wheat_whole",
+  "slug": "wheat_whole",
+  "name": "Whole Wheat (Triticum aestivum)",
+  "scientificName": "Triticum aestivum L.",
+  "nova": 1,
+  "icon": "🌾",
+  "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600&auto=format&fit=crop",
+  "origin": "Fertile Crescent (Middle East)",
+  "category": "Cereals & Millets",
+  "subcategory": "wheat",
+  "overview": "Whole wheat is the complete kernel comprising bran, germ, and endosperm. As a NOVA 1 food, it undergoes only harvesting, cleaning, and threshing — no substances added. Rich in dietary fibre (12–14%), B-vitamins, minerals, and phytochemicals.",
+  "nutrition": {
+    "moisture": 12,
+    "protein": 11.8,
+    "fat": 1.5,
+    "ash": 1.6,
+    "fibre": 12.2,
+    "carbs": 71.2
+  },
+  "labValues": {
+    "moisture": 12,
+    "protein": 11.8,
+    "fat": 1.5,
+    "ash": 1.6,
+    "fibre": 12.2,
+    "carbs": 71.2
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 14%",
+      "unit": "%",
+      "principle": "Controls microbial stability; above 14% promotes mold (Aspergillus, Penicillium)",
+      "method": "Air Oven Method (105°C/5h) or IR Moisture Analyzer",
+      "typical": "10–13.5%"
+    },
+    {
+      "name": "Gluten Index",
+      "fssai": "Min 60 (strong wheat)",
+      "unit": "% (0–100)",
+      "principle": "Measures gluten quality; critical for bread-making performance",
+      "method": "Gluten Washing Machine + Centrifuge (ICC Method 158)",
+      "typical": "60–90%"
+    },
+    {
+      "name": "Falling Number",
+      "fssai": "Min 300 sec (good quality)",
+      "unit": "seconds",
+      "principle": "Measures alpha-amylase activity; pre-harvest sprouting reduces FN below 250 indicating poor baking quality",
+      "method": "Hagberg-Perten FN Apparatus (ICC Method 107)",
+      "typical": "300–400 sec"
+    },
+    {
+      "name": "Test Weight (TW)",
+      "fssai": "Min 76 kg/hL",
+      "unit": "kg/hL",
+      "principle": "Indicates grain plumpness; higher TW = higher flour yield",
+      "method": "Chondrometer or Electronic TW meter",
+      "typical": "78–84 kg/hL"
+    },
+    {
+      "name": "Ash Content",
+      "fssai": "Max 2.5% (whole wheat)",
+      "unit": "% on DM",
+      "principle": "Indicates mineral content; rising with bran content; inversely related to flour whiteness",
+      "method": "Muffle furnace 550°C/2h (AOAC 923.03)",
+      "typical": "1.5–2.0% (whole wheat)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌾",
+      "temp": "Ambient",
+      "specs": {
+        "Timing": "Harvest at 13–14% grain MC",
+        "Equipment": "Combine harvester"
+      },
+      "description": "Mechanical cutting and threshing of mature wheat at physiological maturity",
+      "defects": "Delayed harvest → pre-harvest sprouting (reduced FN), shrivelled grains",
+      "fssaiImpact": "FN must be > 300 sec for approved flour quality"
+    },
+    {
+      "step": "Cleaning & Pre-cleaning",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Drum screen, air classifier, vibrating sieve",
+        "Goal": "Remove dust, straw, weed seeds, stones"
+      },
+      "description": "Sequential removal of foreign matter by air separation and sieving",
+      "defects": "Inadequate cleaning → elevated ash, reduced test weight",
+      "fssaiImpact": "Reduces aflatoxin-contaminated grains"
+    },
+    {
+      "step": "Conditioning / Tempering",
+      "icon": "💧",
+      "specs": {
+        "Water Added": "1–3%",
+        "Time": "24–48 hours (hard wheat)",
+        "Target MC": "15.5–16.5%",
+        "Equipment": "Tempering bins, water applicators"
+      },
+      "description": "Addition of precise water to toughen bran and soften endosperm for efficient milling",
+      "defects": "Under-tempering → starchy flour; over-tempering → tight bran",
+      "fssaiImpact": "Critical for bran separation and reducing micronutrient loss"
+    },
+    {
+      "step": "Milling",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Roller mill system (break, sizing, reduction rolls)",
+        "Temp": "<40°C (prevents protein damage)",
+        "Output": "Atta (90% extraction), Maida (70–72% extraction)"
+      },
+      "description": "Sequential grinding and sieving to separate endosperm flour from bran and germ",
+      "defects": "Overheating → starch damage, vitamin loss; insufficient extraction → low yield",
+      "fssaiImpact": "Extraction rate determines fibre, mineral, and vitamin content"
+    },
+    {
+      "step": "Quality Testing",
+      "icon": "🔬",
+      "specs": {
+        "Tests": "Moisture, Protein (Kjeldahl), Ash, FN, Gluten, Farinograph",
+        "Standards": "FSSAI Schedule I; BIS IS 1009 (atta), IS 1011 (maida)"
+      },
+      "description": "Physical, chemical, and rheological analysis of flour quality",
+      "defects": "Out-of-spec moisture → mold risk; low protein → poor baking performance",
+      "fssaiImpact": "Mandatory compliance before market release"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "HDPE woven sacks (50 kg), multi-wall paper bags (10 kg), laminated BOPP (1–5 kg retail)",
+        "Storage Temp": "< 25°C",
+        "Storage RH": "< 65%",
+        "Shelf Life": "6–12 months (atta), 12–18 months (maida)"
+      },
+      "description": "Filling, sealing, labelling, and storage under controlled conditions",
+      "defects": "High humidity storage → cake formation, mold, insect infestation",
+      "fssaiImpact": "Label must declare: ingredient list, nutritional info, FSSAI number, MRP, MFG/EXP date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Fusarium graminearum (DON mycotoxin)",
+      "Aspergillus flavus (Aflatoxin)",
+      "E. coli O157:H7 (contamination)"
+    ],
+    "spoilage": [
+      "Penicillium spp. (mold at aw > 0.80)",
+      "Aspergillus niger",
+      "Bacillus subtilis (rope in bread)"
+    ],
+    "storage": "Cool, dry, ventilated godown at <14% MC. Hermetic storage bags or silos with CO₂ flushing for long-term. Target temp < 20°C, RH < 65%."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Ergot (Claviceps purpurea)",
+      "detection": "Visual — dark purple sclerotia; UV fluorescence; TLC of ergot alkaloids",
+      "health": "Ergotism — vasoconstriction, hallucinations, gangrene (St. Anthony's Fire)"
+    },
+    {
+      "adulterant": "Sand / Soil / Stones",
+      "detection": "Sedimentation test; ash >2.5% on dry basis suggests earthy matter",
+      "health": "Dental damage; gut obstruction; hidden pesticide contamination"
+    }
+  ],
+  "storage": "Cool, dry, <14% MC",
+  "shelfLife": "6–12 months",
+  "fssai": {
+    "reference": "IS 1009:2018 (Atta), IS 1011:2012 (Maida). FSS (Food Products Standards) Regulations 2011, Schedule I. Moisture max 14%, Ash max 1.5% (maida). Fortification: FSS (Fortification of Foods) Regulations 2018 — mandatory iron, folic acid, vitamin B12 in fortified atta.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

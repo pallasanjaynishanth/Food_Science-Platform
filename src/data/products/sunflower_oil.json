@@ -1,0 +1,164 @@
+{
+  "id": "sunflower_oil",
+  "slug": "sunflower_oil",
+  "name": "Sunflower Oil",
+  "scientificName": "Helianthus annuus L. (oil extracted from seed)",
+  "nova": 2,
+  "icon": "🌻",
+  "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop",
+  "origin": "North America (sunflower domestication origin); sunflower oil production and consumption expanded significantly in India from the latter 20th century onward, now among the most widely used edible oils in Indian households alongside groundnut and mustard oil",
+  "category": "Edible Oils",
+  "subcategory": "edible_oils",
+  "overview": "Sunflower oil is a NOVA 2 processed culinary ingredient extracted from sunflower seeds by pressing and/or solvent extraction, with no additives. It is notable among common cooking oils for its high polyunsaturated fat content (predominantly linoleic acid) and correspondingly neutral flavor and light color — properties that make it popular for frying and general cooking, though this same high-PUFA composition also makes it more oxidation-prone (shorter practical shelf life, more careful storage needed) than more saturated oils like coconut or palm oil.",
+  "nutrition": {
+    "moisture": 0.1,
+    "protein": 0,
+    "fat": 99.6,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "labValues": {
+    "moisture": 0.1,
+    "protein": 0,
+    "fat": 99.6,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "qualityParameters": [
+    {
+      "name": "Iodine Value (IV)",
+      "fssai": "118–141 g I₂/100g (FSSAI standard for sunflower oil)",
+      "unit": "g I₂/100g fat",
+      "principle": "Sunflower oil's notably high IV reflects its predominantly polyunsaturated (linoleic acid-rich) fatty acid composition — among the highest IV ranges of commonly used edible oils, directly indicating greater oxidative susceptibility than more saturated oils",
+      "method": "Wijs method (AOAC 920.159)",
+      "typical": "125–136 g I₂/100g"
+    },
+    {
+      "name": "Linoleic Acid Content",
+      "fssai": "Not specifically mandated as a standalone limit, but characteristic of authentic composition",
+      "unit": "% of total fatty acids",
+      "principle": "Linoleic acid (an omega-6 polyunsaturated fatty acid) is the dominant fatty acid in standard sunflower oil, distinguishing its nutritional/oxidative profile from oils dominated by oleic acid (e.g. olive, high-oleic sunflower variants) or saturated fatty acids",
+      "method": "GC-FID fatty acid profile analysis",
+      "typical": "48–74% of total fatty acids in standard (linoleic-type) sunflower oil; significantly different in specifically bred 'high-oleic' sunflower oil variants, which trade some oxidative stability improvement for a different fatty acid profile"
+    },
+    {
+      "name": "Peroxide Value (PV)",
+      "fssai": "Max 10 mEq/kg (general edible oil guidance)",
+      "unit": "mEq O₂/kg fat",
+      "principle": "Given sunflower oil's high PUFA content, PV is a particularly relevant and rapidly-changing freshness/rancidity indicator compared to more saturated oils — practical shelf-life monitoring is genuinely more time-sensitive for this oil type",
+      "method": "Iodometric titration (AOAC 965.33)",
+      "typical": "<2-3 (very fresh); rises more rapidly than in saturated oils under equivalent storage conditions, reflecting genuine differential oxidative stability"
+    },
+    {
+      "name": "Acid Value (AV)",
+      "fssai": "Max 0.6 mg KOH/g (refined, FSSAI standard)",
+      "unit": "mg KOH/g fat",
+      "principle": "Free fatty acid content indicating hydrolytic rancidity, relevant alongside PV as a combined freshness assessment",
+      "method": "Titration with 0.1N KOH (AOAC 940.28)",
+      "typical": "<0.2 (fresh refined oil)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Seed Cleaning & Conditioning",
+      "icon": "🌻",
+      "specs": {
+        "Equipment": "Vibrating screens, aspiration channels for cleaning; conditioning kettles for mild heat pre-treatment",
+        "Goal": "Remove foreign matter and condition seeds (60–70°C, brief) to improve oil release efficiency during pressing"
+      },
+      "description": "Cleaning of harvested sunflower seeds followed by mild conditioning to optimize them for mechanical oil extraction",
+      "defects": "Inadequate cleaning → foreign matter/quality issues in subsequent processing; improper conditioning temperature → reduced extraction efficiency",
+      "fssaiImpact": "Standard oilseed pre-processing food-safety/quality controls apply"
+    },
+    {
+      "step": "Expeller Pressing",
+      "icon": "🔩",
+      "specs": {
+        "Pressure": "50–150 bar",
+        "Temp": "<60°C (cold-pressed) or higher for standard expelling",
+        "Equipment": "Continuous screw expeller",
+        "Cake Residual Oil": "~6-10%",
+        "Output": "Crude sunflower oil + sunflower seed cake (by-product, animal feed)"
+      },
+      "description": "Mechanical pressing extracts the majority of oil from conditioned seeds, with the residual oil in the press cake subsequently recovered via solvent extraction for maximum yield",
+      "defects": "Excess heat during pressing → some quality degradation, though less pronounced an effect than in some other oilseeds given sunflower's processing characteristics",
+      "fssaiImpact": "Cold-pressed labelling claims require compliance with FSSAI's specific low-temperature extraction definition"
+    },
+    {
+      "step": "Solvent Extraction (of Press Cake)",
+      "icon": "⚗️",
+      "specs": {
+        "Solvent": "Hexane",
+        "Equipment": "Counter-current extractor, desolventizer-toaster",
+        "Residual Hexane Limit": "Max 1 ppm in finished oil (FSSAI)"
+      },
+      "description": "Recovery of remaining oil from the mechanically-pressed seed cake via solvent extraction, with the solvent fully recovered/removed afterward",
+      "defects": "Inadequate desolventization → hexane residue exceeding the FSSAI permitted limit",
+      "fssaiImpact": "Hexane residue limit compliance is a mandatory check, identical in principle to other solvent-extracted edible oils covered elsewhere on this platform"
+    },
+    {
+      "step": "Refining (Degumming, Neutralization, Bleaching, Deodorization)",
+      "icon": "🏭",
+      "specs": {
+        "Degumming": "Water/acid degumming removes phospholipids",
+        "Neutralization": "Alkali treatment removes free fatty acids",
+        "Bleaching": "Activated earth/carbon removes color pigments",
+        "Deodorization": "Steam distillation under vacuum removes volatile compounds — particularly important for sunflower oil given its PUFA-driven tendency to develop off-flavors that deodorization must adequately address"
+      },
+      "description": "Sequential refining to produce neutral, light-colored, mild-flavored refined sunflower oil suitable for general household and food-service cooking use",
+      "defects": "Inadequate deodorization → residual off-flavors more noticeable given the oil's inherently mild base flavor profile (less able to mask processing imperfections than more strongly-flavored oils)",
+      "fssaiImpact": "Refined sunflower oil must meet FSSAI's IV/AV specification ranges for this oil category"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PET bottles (often tinted/UV-protective for quality reasons given sunflower oil's oxidative sensitivity), tin containers, HDPE pouches",
+        "Headspace Treatment": "Nitrogen flushing particularly valuable for this oil type given its faster oxidation tendency",
+        "Shelf Life": "6–9 months (refined, sealed) — shorter than several other common cooking oils"
+      },
+      "description": "Packaging choices for sunflower oil should account for its genuinely faster oxidative deterioration tendency compared to more saturated oils, making UV-protective packaging and nitrogen-flushing meaningfully more valuable quality-preservation measures for this specific oil",
+      "defects": "Clear, non-UV-protective packaging → accelerated photo-oxidation, a more practically significant concern for this high-PUFA oil than for more saturated alternatives",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, batch number, MFG/EXP date, nutritional information per FSS Labelling Regulations 2020"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low direct microbial risk in the processed oil itself, given extraction/refining conditions; aflatoxin carry-over risk exists if source sunflower seed was contaminated during storage, though this is a less prominently documented risk pathway for sunflower compared to groundnut"
+    ],
+    "spoilage": [
+      "Oxidative rancidity — the DOMINANT and notably faster-developing deterioration mechanism for sunflower oil compared to more saturated oils, given its high polyunsaturated fatty acid content's inherent oxidative susceptibility",
+      "Hydrolytic rancidity if moisture contamination occurs"
+    ],
+    "storage": "Sealed, opaque/dark containers away from heat and light — light and heat exposure accelerate oxidative rancidity notably faster in high-PUFA oils like sunflower compared to more saturated alternatives. Shelf life 6–9 months (refined, sealed) — genuinely shorter than coconut or even groundnut oil's typical shelf life, reflecting real underlying chemical differences in oxidative stability rather than just a generic 'oils go bad eventually' statement."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Cheaper oils (palm olein, soybean, or other vegetable oils) blended in without declaration",
+      "detection": "GC fatty acid profile analysis (each oil's characteristic fingerprint reveals blending); IV deviation from sunflower oil's characteristically high range can flag dilution with lower-IV oils",
+      "health": "Primarily economic fraud; health impact depends on the specific diluting oil and remains primarily a labelling-accuracy concern rather than acute toxicity"
+    },
+    {
+      "adulterant": "Argemone mexicana oil contamination (same cross-cutting risk category applicable to multiple edible oils)",
+      "detection": "Nitric acid (sanguinarine) test — the same standardized method used across edible oil categories",
+      "health": "Causes Epidemic Dropsy if present — treated as a critical, non-negotiable food-safety test across all edible oils regardless of base oil type"
+    }
+  ],
+  "storage": "Cool, dark, sealed",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Edible Oils Schedule for Sunflower Oil: IV 118–141, AV max 0.6 (refined). Hexane residue max 1 mg/kg. Argemone contamination: absolute prohibition under FSS Act 2006, applicable across all edible oils including sunflower oil.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

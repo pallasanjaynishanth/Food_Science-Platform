@@ -1,0 +1,165 @@
+{
+  "id": "apple",
+  "slug": "apple",
+  "name": "Apple",
+  "scientificName": "Malus domestica Borkh.",
+  "nova": 1,
+  "icon": "🍎",
+  "image": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop",
+  "origin": "Central Asia (Tian Shan mountains, modern Kazakhstan); cultivated in the Indian Himalayan belt (Himachal Pradesh, Jammu & Kashmir, Uttarakhand) since introduction during the British colonial period in the 19th century",
+  "category": "Fruits",
+  "subcategory": "temperate",
+  "overview": "Apple is a NOVA 1 temperate fruit, harvested and graded with no substances added. It is a climacteric fruit (continues ripening after harvest via self-produced ethylene) and is notable for its very long potential cold-storage life compared to most fruits — controlled atmosphere (CA) storage can keep apples market-fresh for up to a year. India's apple production is geographically concentrated in the Himalayan states, making cold-chain logistics from these hill regions to the rest of the country a major commercial consideration.",
+  "nutrition": {
+    "moisture": 85.6,
+    "protein": 0.3,
+    "fat": 0.2,
+    "ash": 0.3,
+    "fibre": 2.4,
+    "carbs": 11.4
+  },
+  "labValues": {
+    "moisture": 85.6,
+    "protein": 0.3,
+    "fat": 0.2,
+    "ash": 0.3,
+    "fibre": 2.4,
+    "carbs": 11.4
+  },
+  "qualityParameters": [
+    {
+      "name": "Starch Index",
+      "fssai": "Not regulated; harvest-maturity indicator",
+      "unit": "1–10 scale (iodine starch test)",
+      "principle": "Starch converts to sugar as the apple ripens; iodine staining of a cut cross-section reveals remaining starch as a blue-black pattern, with the staining pattern's extent indicating ripeness stage — a standard tool for determining optimal harvest timing for storage",
+      "method": "Iodine-potassium iodide solution applied to a freshly cut cross-section, compared against a standardized starch-pattern chart",
+      "typical": "Harvested at a specific starch index (variety-dependent) chosen to balance immediate eating quality against long-term storage potential — apples harvested for extended CA storage are typically picked slightly less mature than those for immediate sale"
+    },
+    {
+      "name": "Total Soluble Solids (TSS)",
+      "fssai": "Not regulated; quality/sweetness indicator",
+      "unit": "°Brix",
+      "principle": "Reflects sugar accumulation; rises during ripening though apple TSS changes less dramatically post-harvest than climacteric tropical fruits like mango, since much of the sugar content is already established by harvest",
+      "method": "Refractometer on expressed juice",
+      "typical": "11–15°Brix depending on variety"
+    },
+    {
+      "name": "Flesh Firmness",
+      "fssai": "Not regulated; quality/storage-life indicator",
+      "unit": "kgf (penetrometer, e.g. Magness-Taylor type probe)",
+      "principle": "Firmness decline over storage time is one of the primary, most-monitored quality-loss indicators for stored apples — softening indicates progressing senescence and reduced remaining shelf life",
+      "method": "Penetrometer firmness testing",
+      "typical": ">6-7 kgf (firm, good storage quality) declining over storage duration; consumer-acceptable firmness threshold varies by variety"
+    },
+    {
+      "name": "Internal Ethylene Concentration",
+      "fssai": "Not regulated; physiological/storage-management indicator",
+      "unit": "ppm (internal atmosphere)",
+      "principle": "As a climacteric fruit, apples produce their own ethylene which autocatalytically accelerates their own ripening — internal ethylene buildup during storage is actively managed (e.g. via ethylene scrubbers in CA storage) specifically to slow this self-accelerating ripening process and extend storage life",
+      "method": "Gas chromatography analysis of internal fruit atmosphere",
+      "typical": "Actively suppressed/scrubbed in commercial CA storage to extend shelf life beyond what passive storage would achieve"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🍎",
+      "specs": {
+        "Maturity Indicator": "Starch index testing combined with background color change and days-from-bloom tracking",
+        "Equipment": "Hand-picking (predominant — apples bruise easily and are virtually always hand-harvested for fresh market, unlike some processing-destined fruit)",
+        "Timing": "Harvest window timed specifically to the intended storage duration — fruit destined for long-term CA storage is picked at an earlier maturity stage than fruit for immediate sale"
+      },
+      "description": "Careful hand-harvesting timed to a specific maturity stage that balances current eating quality against the fruit's intended storage duration — this maturity-at-harvest decision is the single most important determinant of how well the fruit will store",
+      "defects": "Harvesting too mature → shorter storage life, faster softening and disorder development; harvesting too immature → poor eating quality, may never develop full flavor/sugar even after extended storage",
+      "fssaiImpact": "No formal regulatory standard; harvest maturity assessment (via starch index and related methods) is standard commercial practice central to apple's distinctive long-storage-life value proposition"
+    },
+    {
+      "step": "Field Cooling & Sorting",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Rapid cooling (forced-air or hydrocooling) to remove field heat promptly after harvest",
+        "Sorting Criteria": "Size, color, absence of bruising/disease/insect damage, removal of fruit unsuitable for extended storage"
+      },
+      "description": "Prompt cooling slows respiration and the ripening process immediately after harvest, while sorting removes damaged fruit that would otherwise spoil during storage and potentially spread spoilage organisms to adjacent sound fruit",
+      "defects": "Delayed cooling → accelerated softening and reduced eventual storage potential; including damaged fruit in bulk storage → spoilage organism spread risk to the broader stored lot",
+      "fssaiImpact": "Agmark grading standards (DACS) apply to fresh apple market classification"
+    },
+    {
+      "step": "Controlled Atmosphere (CA) Storage",
+      "icon": "🏭",
+      "specs": {
+        "Temp": "Near 0–1°C",
+        "O₂ Level": "Reduced to ~1–3% (versus ~21% in normal air)",
+        "CO₂ Level": "Elevated to ~1–5%",
+        "Duration": "Up to 8–12 months for suitable varieties under optimal CA conditions",
+        "Purpose": "Suppress the fruit's own respiration rate and ethylene-driven ripening process to dramatically extend storage life beyond what simple refrigeration achieves"
+      },
+      "description": "This specialized storage technology — deliberately modifying the storage atmosphere's gas composition, not just temperature — is what gives apples their characteristic year-round market availability despite having a defined, relatively short harvest season concentrated in autumn",
+      "defects": "Improper CA management (incorrect O₂/CO₂ balance) → can cause internal disorders (e.g. low-oxygen injury) rather than the intended quality preservation; inadequate temperature control → accelerated quality loss despite CA atmosphere",
+      "fssaiImpact": "CA storage technology adoption varies significantly across India's apple supply chain, with infrastructure gaps in some growing regions contributing to post-harvest losses and quality inconsistency reaching market compared to apples from regions/operations with robust CA infrastructure"
+    },
+    {
+      "step": "Grading & Waxing",
+      "icon": "✨",
+      "specs": {
+        "Equipment": "Optical/mechanical size and color sorting lines (larger commercial operations) or manual grading (smaller operations)",
+        "Waxing": "FSSAI-permitted food-grade wax (e.g. carnauba, at controlled application levels) applied to restore/enhance natural shine lost during washing and reduce moisture loss during subsequent distribution",
+        "Grades": "Size, color, and visual-quality based per Agmark standards"
+      },
+      "description": "Sorting into market grades, with optional food-grade waxing primarily serving to reduce moisture loss (extending shelf life during the distribution/retail phase) and restore visual appeal lost during the washing process that typically precedes waxing",
+      "defects": "Excessive or non-food-grade wax application → the adulteration concern noted above; poor grading → inconsistent batch quality reaching market",
+      "fssaiImpact": "FSSAI permits specific food-grade waxes at controlled levels; this is a legitimate, regulated practice distinct from the adulteration concern of non-food-grade substitution"
+    },
+    {
+      "step": "Packaging & Distribution",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Corrugated fiberboard cartons with tray/cell inserts (premium fresh market, reduces bruising during transport), or simpler bulk crates/bags for local market distribution",
+        "Transport": "Refrigerated transport strongly preferred given apple's origin concentration in Himalayan states requiring long-distance distribution to most Indian markets",
+        "Shelf Life": "Several weeks to months (refrigerated retail/home storage) depending on prior CA storage history and handling"
+      },
+      "description": "Packaging and cold-chain transport quality significantly affects final consumer-received quality, particularly given the long distances typically involved in moving apples from India's concentrated Himalayan growing regions to nationwide markets",
+      "defects": "Inadequate transport refrigeration over long distances → accelerated quality loss before reaching distant markets, a documented logistical challenge specific to India's geographically concentrated apple production",
+      "fssaiImpact": "No specific FSSAI packaging mandate beyond general food-safety/labelling provisions for fresh produce"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "E. coli O157:H7 (notably associated with unpasteurized apple juice/cider historically — whole fresh apples carry lower direct risk than juice products, but surface contamination from soil/animal contact remains a consideration)",
+      "Patulin-producing Penicillium expansum is the dominant safety concern specifically for apples — see spoilage below"
+    ],
+    "spoilage": [
+      "Penicillium expansum (blue mold rot — the most significant apple-specific spoilage concern, since this organism produces patulin, a mycotoxin regulated specifically because of its strong association with apple products)",
+      "Botrytis cinerea (grey mold)",
+      "Internal disorders: bitter pit (calcium-deficiency related), watercore, and superficial scald — all physiological storage disorders rather than microbial issues, but significant storage-quality concerns"
+    ],
+    "storage": "0–4°C, 90–95% RH for short-to-medium-term storage; Controlled Atmosphere (CA) storage (reduced O₂ ~1-3%, elevated CO₂ ~1-5%, near 0°C) can extend high-quality storage life to 8-12 months for suitable varieties — a notably longer storage potential than almost any other common fresh fruit. CRITICAL: any apple with visible rot/mold should be discarded entirely rather than just cutting away the affected portion, since Penicillium expansum's patulin toxin can diffuse into apparently sound tissue beyond the visible rot boundary — directly analogous to the bread-mold principle covered in the spoilage identification section of this platform."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Wax coating beyond permitted food-grade limits, or use of non-food-grade wax, to enhance shine/appearance and reduce moisture loss during storage/transport",
+      "detection": "Visual inspection (excessive/unnatural shine); chemical extraction and identification of the wax type if non-food-grade wax is suspected",
+      "health": "FSSAI permits specific food-grade waxes (e.g. carnauba wax, shellac) at controlled levels for fruit coating; the concern is non-food-grade industrial wax substitution or excessive application, both food-safety violations when they occur"
+    },
+    {
+      "adulterant": "Excessive post-harvest fungicide/preservative residue beyond permitted MRLs, given apples' susceptibility to storage rots over their characteristically long storage period",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide and fungicide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs; apples' long storage duration creates more opportunity for fungicide application/residue accumulation compared to rapidly-consumed perishable produce"
+    }
+  ],
+  "storage": "0–4°C, 90–95% RH",
+  "shelfLife": "2–6 months (cold storage)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Fruits Schedule. Patulin contamination relevant primarily to processed apple products (juice especially) — FSSAI Contaminants Regulations specify patulin limits in apple juice (max 50 µg/kg), reflecting the documented Penicillium expansum/patulin association specific to this fruit. Food-grade wax coating permitted under FSS Food Additive Regulations at controlled application levels. Agmark grading standards (DACS) for fresh apple.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

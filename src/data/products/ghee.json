@@ -1,0 +1,167 @@
+{
+  "id": "ghee",
+  "slug": "ghee",
+  "name": "Ghee (Clarified Butter Fat)",
+  "scientificName": "Anhydrous Milk Fat (Butyrum indicum)",
+  "nova": 2,
+  "icon": "🫙",
+  "image": "https://images.unsplash.com/photo-1631209121750-a9f656d28f03?w=600&auto=format&fit=crop",
+  "origin": "Indian Subcontinent (>3000 years)",
+  "category": "Edible Oils",
+  "subcategory": "milk_fats",
+  "overview": "Ghee is clarified butter fat produced by melting butter and removing water and milk solids. A NOVA 2 food — derived from milk by heat clarification. Contains anhydrous milk fat (99.5%), conjugated linoleic acid (CLA), vitamins A, D, E, K2, and butyric acid (4%). Premium status in Ayurveda and Indian culinary tradition.",
+  "nutrition": {
+    "moisture": 0.2,
+    "protein": 0,
+    "fat": 99.5,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "labValues": {
+    "moisture": 0.2,
+    "protein": 0,
+    "fat": 99.5,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 0.3%",
+      "unit": "%",
+      "principle": "Critical — excess moisture promotes hydrolytic rancidity and mold growth in anhydrous fat",
+      "method": "Dean-Stark apparatus or Karl Fischer titration",
+      "typical": "0.1–0.2%"
+    },
+    {
+      "name": "Butyro Refractometer Reading (BR)",
+      "fssai": "40–45 at 40°C",
+      "unit": "BR units at 40°C",
+      "principle": "Refractive index reflects fatty acid composition; used to detect adulteration with vegetable oils",
+      "method": "Zeiss butter refractometer at 40°C",
+      "typical": "40–44 (pure cow ghee)"
+    },
+    {
+      "name": "Baudouin Test",
+      "fssai": "Negative (no sesame oil)",
+      "unit": "qualitative",
+      "principle": "Sesame oil contains sesamol which reacts with furfural + HCl to give pink-red colour — adulterant detection",
+      "method": "1 mL ghee + furfural in HCl → pink/red = sesame oil positive",
+      "typical": "Negative (authentic ghee)"
+    },
+    {
+      "name": "Phytosterol Content",
+      "fssai": "Max 0.1% (vegetable sterol indicator)",
+      "unit": "%",
+      "principle": "Plant sterols indicate vegetable fat adulteration (high β-sitosterol, campesterol)",
+      "method": "GC-FID sterol profile after saponification",
+      "typical": "<0.1% (pure cow ghee)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cream Separation",
+      "icon": "🥛",
+      "specs": {
+        "Method": "Centrifugal cream separator",
+        "Fat Target": "35–40% cream",
+        "Equipment": "Cream separator at 40°C"
+      },
+      "description": "Separation of cream from milk by centrifugation for butter/ghee production",
+      "defects": "Low fat yield; psychrotrophic contamination if milk held too long before separation",
+      "fssaiImpact": "Milk quality directly determines ghee quality"
+    },
+    {
+      "step": "Churning (Butter Making)",
+      "icon": "🔄",
+      "specs": {
+        "Temp": "10–14°C",
+        "Time": "30–40 min to butter granule formation",
+        "Method": "Continuous butter churn or barrel churn",
+        "Butter Composition": "80% fat, 16% water, 4% milk solids"
+      },
+      "description": "Mechanical agitation of cream to break fat globule membranes and coalesce fat into butter, leaving buttermilk",
+      "defects": "Over-churning → grain butter with poor texture; under-churning → low fat recovery",
+      "fssaiImpact": "Must use pasteurized cream; raw cream churning has higher contamination risk"
+    },
+    {
+      "step": "Butter Washing",
+      "icon": "🚿",
+      "specs": {
+        "Water Temp": "Same as butter (prevent oil loss)",
+        "Water Addition": "~10% of butter weight",
+        "Purpose": "Remove residual buttermilk (reduces off-flavors and microbial nutrients)"
+      },
+      "description": "Rinsing butter with chilled water to remove residual buttermilk",
+      "defects": "Hot water → fat melting and loss; inadequate washing → off-flavors",
+      "fssaiImpact": "Buttermilk removal reduces microbial substrate"
+    },
+    {
+      "step": "Clarification / Gheeing (Heat Treatment)",
+      "icon": "🔥",
+      "specs": {
+        "Stage 1 Evaporation": "100°C — water evaporates",
+        "Stage 2 Browning": "110–120°C — Maillard reaction of residual milk proteins → nutty aroma",
+        "Stage 3 Clarification": "120–130°C — milk solids settle (brown residue)",
+        "End Point": "No frothing; clear oil; brown milk solids settle",
+        "Equipment": "Open jacketed vat or ghee kettle"
+      },
+      "description": "Controlled heating of butter to evaporate water, caramelize milk proteins (Maillard browning creates characteristic aroma), and clarify anhydrous milk fat",
+      "defects": "Under-clarification → high moisture (>0.3%) → rancidity; overheating → burnt flavor, dark color",
+      "fssaiImpact": "Critical process: moisture must be <0.3% (FSSAI standard)"
+    },
+    {
+      "step": "Filtration & Packaging",
+      "icon": "📦",
+      "specs": {
+        "Filtration": "Cloth filter or stainless steel mesh to remove milk solid particles",
+        "Cooling": "45°C before filling",
+        "Packaging": "Tin containers, HDPE containers, glass jars",
+        "Shelf Life": "12 months (ambient), 24 months (refrigerated)"
+      },
+      "description": "Filtering clarified ghee to remove suspended milk solids, cooling, and filling into sealed containers",
+      "defects": "Insufficient cooling → packaging distortion (HDPE); high temp fills → oxidation",
+      "fssaiImpact": "BR value 40–45 must be met; Baudouin negative for vanaspati (FSSAI standard A.02.07)"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Extremely low risk — anhydrous fat (aw ~0.1), no protein, no carbohydrate",
+      "Contamination only if moisture enters (Clostridium via water)"
+    ],
+    "spoilage": [
+      "Oxidative rancidity (primary — PV, AV increase)",
+      "Hydrolytic rancidity if moisture >0.3% allows lipase activity"
+    ],
+    "storage": "Sealed, airtight container. Copper/brass or stainless steel traditional; modern: HDPE/tin containers. Room temp 1 year; refrigerated 2 years. Keep away from direct light and moisture."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Vanaspati / Partially Hydrogenated Vegetable Oil (PHVO)",
+      "detection": "Baudouin test (sesame positive); phytosterol test; GC fatty acid profile — high linoleic acid, trans fatty acids; Differential Scanning Calorimetry (DSC)",
+      "health": "Trans fatty acids in PHVO strongly linked to cardiovascular disease. Economic fraud. FSSAI requires mandatory Baudouin positive in vanaspati."
+    },
+    {
+      "adulterant": "Animal body fat (lard, tallow)",
+      "detection": "GC sterol profile (absence of vegetable sterols, animal sterols pattern); fatty acid profile",
+      "health": "Religious/dietary harm to vegetarians and religious communities. Economic fraud. Detectability improving with DNA-based methods."
+    }
+  ],
+  "storage": "Sealed, dark, dry",
+  "shelfLife": "12 months (ambient)",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — A.02.07 Ghee: Min fat 99.5%, Max moisture 0.3%, BR value at 40°C: 40–44 (cow), 41–45 (buffalo). Baudouin test: negative (no sesame/vanaspati). AGMARK grade specification for ghee quality grades.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1631209121750-a9f656d28f03?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

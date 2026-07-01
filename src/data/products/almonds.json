@@ -1,0 +1,169 @@
+{
+  "id": "almonds",
+  "slug": "almonds",
+  "name": "Almonds",
+  "scientificName": "Prunus dulcis (Mill.) D.A.Webb (syn. Prunus amygdalus)",
+  "nova": 1,
+  "icon": "🌰",
+  "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&auto=format&fit=crop",
+  "origin": "Middle East/Central and Southwest Asia (the Levant and surrounding regions); almonds are botanically a drupe (stone fruit) closely related to peach and apricot, with the edible 'nut' actually being the seed inside the fruit's hard endocarp shell — a genuinely interesting botanical distinction from true nuts like cashew or hazelnut, even though almonds are universally treated as nuts culinarily and nutritionally",
+  "category": "Nuts & Seeds",
+  "subcategory": null,
+  "overview": "Almond is a NOVA 1 tree seed/'nut', harvested, hulled, shelled, and dried with no substances added. Two broad varietal categories exist: sweet almonds (the common edible type, virtually all commercial production) and bitter almonds (containing meaningfully higher amygdalin, a cyanogenic glycoside that releases toxic hydrogen cyanide upon hydrolysis — bitter almonds are not sold as a general consumer snack food specifically because of this genuine, well-documented toxicity risk at the quantities involved, and are restricted/regulated rather than freely marketed in most jurisdictions including India).",
+  "nutrition": {
+    "moisture": 5,
+    "protein": 21.2,
+    "fat": 49.9,
+    "ash": 3,
+    "fibre": 12.5,
+    "carbs": 21.7
+  },
+  "labValues": {
+    "moisture": 5,
+    "protein": 21.2,
+    "fat": 49.9,
+    "ash": 3,
+    "fibre": 12.5,
+    "carbs": 21.7
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 5% (FSSAI standard for almond kernels)",
+      "unit": "%",
+      "principle": "Controls storage stability and rancidity onset given almond's substantial fat content",
+      "method": "Air oven method (105°C to constant weight)",
+      "typical": "3–5% (well-dried kernels)"
+    },
+    {
+      "name": "Free Fatty Acid / Acid Value (Rancidity Indicator)",
+      "fssai": "Not specifically capped under a single number for whole almonds, though general edible-fat-containing food guidance applies",
+      "unit": "mg KOH/g fat",
+      "principle": "Reflects hydrolytic rancidity progression in the kernel's substantial fat content, relevant to overall freshness/quality assessment particularly for almond-derived products (almond oil, almond flour/meal) where fat is more exposed than in the intact kernel",
+      "method": "Titration on extracted fat",
+      "typical": "Low in fresh kernels; rising with storage age and improper conditions"
+    },
+    {
+      "name": "Amygdalin Content (Critical Sweet vs. Bitter Distinction)",
+      "fssai": "Sweet almonds sold as food must be the low-amygdalin sweet variety; bitter almonds (high amygdalin) are not permitted as a general consumer food product given the genuine cyanide-release toxicity risk",
+      "unit": "mg/100g or % by weight",
+      "principle": "Amygdalin is a cyanogenic glycoside that releases toxic hydrogen cyanide upon enzymatic hydrolysis (by the enzyme emulsin, also naturally present in the almond) — sweet almonds contain only trace amounts, while bitter almonds contain substantially more, at levels capable of causing real, documented poisoning (including fatalities, particularly in children) if consumed in more than very small quantities",
+      "method": "HPLC or specific colorimetric cyanide-release assays",
+      "typical": "Trace/negligible in sweet (commercial) almonds; substantially elevated in bitter almond varieties, which is precisely why they are not sold as a general snack food"
+    },
+    {
+      "name": "Kernel Size/Grade Classification",
+      "fssai": "Not FSSAI-regulated directly; trade grading parameter",
+      "unit": "count per pound or sieve-size grade categories",
+      "principle": "Larger, more uniform kernels generally command premium prices in trade, similar in principle to the size-grading systems already discussed for cashew on this platform",
+      "method": "Sieve-based size grading",
+      "typical": "Various standardized size grade categories used in international/domestic almond trade"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌰",
+      "specs": {
+        "Method": "Mechanical shaking of trees once hulls split open at maturity, followed by ground collection",
+        "Timing": "Hull-split stage, when the outer fleshy hull naturally cracks open to reveal the hard shell beneath, indicating the kernel inside has reached maturity"
+      },
+      "description": "Harvesting timed to the natural hull-split maturity indicator, after which the fruit (drupe) no longer needs to remain on the tree for further kernel development",
+      "defects": "Premature harvest before hull split → underdeveloped kernel; harvest delayed too long after hull split → increased ground-contact exposure time, raising contamination risk from soil/animal contact",
+      "fssaiImpact": "Extended ground-contact time before collection is a recognized contributing factor to the contamination risk profile relevant to the Salmonella concern noted above"
+    },
+    {
+      "step": "Hulling & Shelling",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "Mechanical hulling removes the outer fleshy hull, followed by mechanical shelling (cracking) of the hard inner shell to release the edible kernel",
+        "Equipment": "Huller and sheller processing lines"
+      },
+      "description": "Sequential mechanical removal of first the outer hull, then the hard shell, to access the edible almond kernel",
+      "defects": "Excessive mechanical force → kernel breakage/damage, reducing whole-kernel yield and market grade",
+      "fssaiImpact": "Equipment hygiene at this stage is relevant given the documented contamination-risk profile for this specific product"
+    },
+    {
+      "step": "Drying",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Further drying (often combined with the harvesting/hulling process timeline) to reach a storage-stable moisture level",
+        "Target Moisture": "3–5%"
+      },
+      "description": "Reducing kernel moisture to a level supporting extended storage stability",
+      "defects": "Inadequate drying → elevated mold/aflatoxin risk during subsequent storage",
+      "fssaiImpact": "Proper drying is a basic storage-stability control point, similar to other tree nuts already covered on this platform"
+    },
+    {
+      "step": "Pasteurization (Increasingly Standard, Given Documented Salmonella Risk)",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "Steam treatment, hot water treatment, propylene oxide fumigation (where regulatorily permitted in the specific market), or other validated pathogen-reduction treatments",
+        "Purpose": "Specifically address the documented Salmonella contamination risk associated with raw almonds, a food-safety measure that has become notably more standardized in some major almond-producing/exporting regions following past outbreak investigations"
+      },
+      "description": "This represents a genuinely important, relatively modern addition to standard almond processing specifically in response to documented pathogen-risk history — distinguishing contemporary commercial almond processing practice from a simple 'dry and package' approach that the nut's low moisture content might otherwise suggest is sufficient",
+      "defects": "Inadequate pasteurization treatment → continued meaningful Salmonella risk in the finished raw almond product",
+      "fssaiImpact": "This step represents an important, food-safety-driven evolution in almond processing standards, directly informed by documented contamination-outbreak history rather than being a traditionally universal step in almond processing"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Equipment": "Optical color/size sorters, manual visual sorting",
+        "Criteria": "Size, color uniformity, absence of damage/insect-infestation, removal of any double kernels or shell fragments"
+      },
+      "description": "Sorting into standardized commercial size/quality grades",
+      "defects": "Inadequate sorting → mixed-quality lots, shell fragment contamination (a physical hazard) in the final product",
+      "fssaiImpact": "Grading underlies trade pricing classification; shell fragment removal is also a basic physical-hazard food-safety consideration"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Vacuum-sealed or nitrogen-flushed pouches (commercial, extends shelf life by limiting oxygen exposure to the fat-rich kernel), tins (premium retail)",
+        "Storage": "Cool, dry; refrigeration recommended for extended shelf life",
+        "Shelf Life": "9–12 months (ambient, sealed); 18–24 months (frozen)"
+      },
+      "description": "Packaging under reduced-oxygen conditions to limit oxidative rancidity development in this fat-rich product, paralleling the same consideration already discussed for cashew nut",
+      "defects": "Inadequate oxygen-barrier packaging → accelerated rancidity development",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date, allergen declaration (tree nut allergen labelling mandatory given almond's recognized status as a common food allergen)"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (a documented, notable contamination risk specifically associated with raw almonds internationally, leading to significant industry-wide adoption of pasteurization treatments for almonds in some major producing regions — almonds are not inherently 'safe by nature' simply because they are a dry, low-moisture food, since surface contamination during hulling/handling can introduce pathogens that then persist given the product's low water activity)"
+    ],
+    "spoilage": [
+      "Oxidative rancidity of the substantial fat content (primary, non-microbial shelf-life-limiting mechanism)",
+      "Aspergillus and Penicillium spp., including aflatoxin-producing species (a recognized risk in tree nuts broadly, including almonds, particularly under inadequate drying/storage moisture control)"
+    ],
+    "storage": "Cool, dry, airtight; refrigeration or freezing recommended for extended storage given almond's substantial fat content and consequent rancidity susceptibility, paralleling the storage guidance already discussed for cashew nut on this platform. Shelf life: 9–12 months (ambient, sealed); 12+ months (refrigerated); 18–24 months (frozen). The documented Salmonella contamination risk specifically associated with raw almonds (distinct from many other tree nuts in terms of documented outbreak history) means that, despite low moisture, this product should not be assumed risk-free without considering its specific contamination history."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Substitution of cheaper apricot kernels (which closely resemble almonds in appearance) for genuine almonds, particularly in ground/processed almond products where visual identification is impossible",
+      "detection": "Microscopic/morphological examination of whole kernels (more difficult once ground); DNA-based species identification or specific chemical profiling can confirm authenticity in processed products",
+      "health": "Apricot kernels carry their own, often higher, amygdalin/cyanogenic glycoside content than sweet almonds — this substitution is both an economic fraud AND a potential, genuine safety concern depending on the apricot kernel variety/quantity involved, distinct from purely economic adulteration concerns"
+    },
+    {
+      "adulterant": "Bitter almond varieties mixed into sweet almond lots, whether intentionally for cost reasons or through inadequate varietal sorting",
+      "detection": "Sensory evaluation (bitter almonds have a distinctly bitter taste even in small quantities, providing a practical, if imperfect, screening method); chemical amygdalin/cyanide testing for definitive confirmation",
+      "health": "This represents a genuine acute toxicity risk if bitter almonds are present in meaningful quantity in product sold/consumed as ordinary sweet almonds, particularly significant given children's lower body-weight-adjusted tolerance for cyanide exposure"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Nuts and Nut Products Schedule. Moisture max 5%. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 apply to tree nuts broadly. Allergen labelling (tree nut) mandatory under FSS (Labelling & Display) Regulations 2020. Bitter almond varieties (high amygdalin content) are restricted from general consumer food sale given documented cyanide-release toxicity risk.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

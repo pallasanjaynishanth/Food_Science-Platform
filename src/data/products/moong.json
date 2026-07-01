@@ -1,0 +1,155 @@
+{
+  "id": "moong",
+  "slug": "moong",
+  "name": "Whole Green Gram (Moong, Whole)",
+  "scientificName": "Vigna radiata (L.) R.Wilczek",
+  "nova": 1,
+  "icon": "🫘",
+  "image": "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop",
+  "origin": "South Asia/Indian subcontinent (centered around India), one of the oldest cultivated legumes in the region, grown widely across India as a key kharif/summer pulse crop",
+  "category": "Pulses & Legumes",
+  "subcategory": null,
+  "overview": "Whole green gram (moong) is a NOVA 1 pulse — harvested and dried with no substances added, distinct in this profile from the already-covered split form (Moong Dal). Unlike many legumes, moong is relatively quick-cooking and easily digestible even in whole form, and is also widely used as a sprouting legume — moong sprouts represent a distinct nutritional/culinary product where the germination process itself measurably increases vitamin C content and improves protein digestibility compared to the unsprouted dry seed.",
+  "nutrition": {
+    "moisture": 9,
+    "protein": 24,
+    "fat": 1.2,
+    "ash": 3.5,
+    "fibre": 11.2,
+    "carbs": 51
+  },
+  "labValues": {
+    "moisture": 9,
+    "protein": 24,
+    "fat": 1.2,
+    "ash": 3.5,
+    "fibre": 11.2,
+    "carbs": 51
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 12% (general pulse storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability and prevents mold/insect infestation",
+      "method": "Air oven method",
+      "typical": "9–11% (well-dried, properly stored)"
+    },
+    {
+      "name": "Germination Capacity (Relevant to Sprouting Use)",
+      "fssai": "Not regulated; quality indicator specifically relevant for sprouting-intended seed",
+      "unit": "% viable germination",
+      "principle": "For moong intended for sprout production, seed viability/germination rate directly determines sprouting yield and quality — older or improperly stored seed shows reduced germination capacity",
+      "method": "Standard germination test (seeds placed under controlled moist conditions, germination percentage counted after a defined period)",
+      "typical": "Fresh, well-stored seed typically shows high germination rates; declining with storage age"
+    },
+    {
+      "name": "Cooking Time / Hydration Rate",
+      "fssai": "Not regulated; quality/variety characteristic",
+      "unit": "minutes to soft-cook",
+      "principle": "Moong's relatively short cooking time compared to many other whole pulses is a recognized culinary/nutritional advantage, related to its seed coat and starch structure characteristics",
+      "method": "Standardized cooking test (boiling water, timed to target softness)",
+      "typical": "Notably faster-cooking than most other whole pulses, even without pre-soaking"
+    },
+    {
+      "name": "Protein Content",
+      "fssai": "Not regulated; key compositional indicator",
+      "unit": "%",
+      "principle": "Reflects the legume's substantial protein contribution to typical Indian dietary patterns, particularly significant in vegetarian diets",
+      "method": "Kjeldahl method",
+      "typical": "23–25%"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🫘",
+      "specs": {
+        "Maturity Indicator": "Pod color change to brown/black and dryness, with some staggered maturity common given the crop's branching growth habit",
+        "Equipment": "Hand-picking (smallholder) or mechanical harvesting at larger scale"
+      },
+      "description": "Harvesting once pods have matured and dried sufficiently on the plant, sometimes requiring multiple picking passes given uneven pod maturation",
+      "defects": "Harvesting too early → high moisture, poor storage life; delayed harvest → pod shattering and seed loss in the field",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is a yield/quality-driven agronomic consideration"
+    },
+    {
+      "step": "Drying & Threshing",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Sun-drying of harvested pods followed by threshing (mechanical or traditional beating) to release seeds",
+        "Target Moisture": "9–11%"
+      },
+      "description": "Drying and mechanical separation of seeds from pod material",
+      "defects": "Inadequate drying before storage → elevated mold/aflatoxin risk",
+      "fssaiImpact": "Proper drying is the primary storage-stability and basic safety control point"
+    },
+    {
+      "step": "Cleaning & Grading",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Sieves, aspirators, optical/color sorters at larger operations",
+        "Criteria": "Removal of foreign matter, damaged/discolored seeds, size/quality grading"
+      },
+      "description": "Removal of impurities and sorting into quality grades for market",
+      "defects": "Inadequate cleaning → foreign matter or damaged-seed contamination affecting quality grade",
+      "fssaiImpact": "Standard pulse-cleaning food-safety/quality controls apply"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PP/jute bags (bulk), retail pouches",
+        "Storage": "Cool, dry, airtight, <12% moisture",
+        "Shelf Life": "12 months under good storage conditions"
+      },
+      "description": "Final packaging and storage for the dry whole pulse market",
+      "defects": "Poor storage conditions → mold/aflatoxin risk and insect infestation",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date"
+    },
+    {
+      "step": "Sprouting (Where Applicable, Distinct Use Pathway)",
+      "icon": "🌱",
+      "specs": {
+        "Method": "Soaking (8-12 hours) followed by draining and incubation in warm, moist, dark conditions for 1-3 days until sprouts reach desired length",
+        "Temp": "~25-30°C ideal for sprouting",
+        "Critical Consideration": "This warm, moist environment that promotes germination also favorably supports bacterial growth if any surface contamination is present on the seed, making seed-source hygiene and post-sprouting refrigeration/cooking genuinely important food-safety considerations distinct from the dry seed's handling"
+      },
+      "description": "A distinct downstream use pathway converting dry seed into sprouts, valued for measurably increased vitamin C content and improved digestibility compared to the unsprouted seed, but requiring more careful food-safety handling given the warm/moist growing conditions",
+      "defects": "Inadequate seed-source hygiene → contamination risk amplified by the favorable bacterial growth conditions of sprouting; inadequate post-sprout refrigeration → further risk amplification",
+      "fssaiImpact": "Sprout-specific food-safety guidance (seed sourcing, hygiene, refrigeration, thorough cooking before consumption) is increasingly recognized as a distinct consideration from general dry-pulse handling"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus risk under inadequate moisture control during storage, similar to the general legume/oilseed risk category already documented elsewhere on this platform",
+      "Salmonella spp. (a documented contamination risk specifically relevant to moong SPROUTS rather than the dry seed — sprouting's warm, moist conditions can support pathogen growth if contamination is present on the seed surface, a well-documented international food-safety concern for raw sprouted legumes/seeds generally)"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold growth above safe moisture thresholds in dry storage)",
+      "Insect infestation (pulse beetles, weevils) in poorly sealed storage, a common practical issue for stored whole pulses generally"
+    ],
+    "storage": "Cool, dry, airtight storage at <12% moisture for the dry whole seed, 12 months stable under good conditions. For sprouts specifically: refrigerate at 4°C and consume within 2-3 days given the documented pathogen-growth risk in the warm, moist sprouting environment — thorough cooking of sprouts (rather than raw consumption) meaningfully reduces this risk, a relevant food-safety consideration distinct from the dry seed's much lower inherent risk profile."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Mixing of damaged, weevil-infested, or discolored grains into bulk lots without proper sorting",
+      "detection": "Visual inspection and sorting; aflatoxin screening for suspect lots showing mold damage",
+      "health": "Reduced nutritional/cooking quality from damaged grains; aflatoxin risk parallels the general concern documented for other legumes under poor storage conditions"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Pulses and Legumes Schedule. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011. Sprouted legume/seed food-safety guidance (seed hygiene, refrigeration, cooking recommendation) is an increasingly recognized distinct consideration internationally, relevant to moong sprouts specifically given documented pathogen-growth risk in warm/moist sprouting conditions.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

@@ -1,0 +1,144 @@
+{
+  "id": "radish",
+  "slug": "radish",
+  "name": "Radish",
+  "scientificName": "Raphanus sativus L.",
+  "nova": 1,
+  "icon": "🌶️",
+  "image": "https://images.unsplash.com/photo-1633380110126-ed8e0fe43c12?w=600&auto=format&fit=crop",
+  "origin": "Southeast/East Asia (the exact wild ancestor and precise domestication region remain somewhat debated among botanists); widely cultivated across India in both common white/pink salad-radish forms and the larger, milder white mooli/daikon-type varieties popular in North Indian cuisine",
+  "category": "Root & Tuber Vegetables",
+  "subcategory": "root",
+  "overview": "Radish is a NOVA 1 root vegetable, harvested and graded with no substances added. Like mustard and cabbage already covered on this platform, radish belongs to the Brassica family (specifically the related genus Raphanus) and shares the glucosinolate-myrosinase pungency mechanism already discussed for those crops — radish's characteristic sharp, peppery bite comes from this same general chemical principle, with the specific glucosinolate profile and concentration differing somewhat from mustard or cabbage, contributing radish's particular flavor character.",
+  "nutrition": {
+    "moisture": 95.3,
+    "protein": 0.7,
+    "fat": 0.1,
+    "ash": 0.6,
+    "fibre": 1.6,
+    "carbs": 1.9
+  },
+  "labValues": {
+    "moisture": 95.3,
+    "protein": 0.7,
+    "fat": 0.1,
+    "ash": 0.6,
+    "fibre": 1.6,
+    "carbs": 1.9
+  },
+  "qualityParameters": [
+    {
+      "name": "Pungency (Glucosinolate-Derived Isothiocyanate Content)",
+      "fssai": "Not regulated; characteristic flavor/quality indicator",
+      "unit": "qualitative taste assessment or HPLC glucosinolate quantification in research contexts",
+      "principle": "Similar to mustard seed's pungency mechanism already covered in depth on this platform, radish pungency arises from glucosinolates hydrolyzed by myrosinase upon tissue damage — radish-specific isothiocyanates differ somewhat from mustard's profile, contributing the vegetable's distinct flavor character, with pungency intensity varying notably by variety (milder daikon/mooli types versus sharper small red/white salad radish types) and growing conditions (heat/water stress tends to increase pungency)",
+      "method": "Sensory evaluation (predominant practical method) or HPLC glucosinolate profiling in research contexts",
+      "typical": "Highly variety-dependent, ranging from quite mild (large daikon-type) to notably sharp (small radish varieties), with stress-induced pungency increases being a recognized agronomic phenomenon"
+    },
+    {
+      "name": "Root Firmness/Texture",
+      "fssai": "Not regulated; freshness/quality indicator",
+      "unit": "hand-feel assessment or penetrometer",
+      "principle": "Firm, crisp texture indicates freshness; sponginess or excessive fibrousness (particularly in over-mature roots) indicates quality decline or harvest timing past optimal tenderness",
+      "method": "Hand-feel assessment (predominant)",
+      "typical": "Firm, crisp in fresh, properly harvested roots"
+    },
+    {
+      "name": "Pithiness (Internal Quality Defect)",
+      "fssai": "Not regulated; quality defect indicator",
+      "unit": "qualitative assessment upon cutting",
+      "principle": "Over-mature or heat-stressed radish can develop a spongy, hollow, or pithy internal texture — a quality defect not always visible externally, similar in concept (though distinct mechanism) to some internal quality defects already discussed for other vegetables on this platform",
+      "method": "Visual/textural assessment upon cutting",
+      "typical": "Absent in fresh, well-grown, properly harvested roots; more common in over-mature or heat-stressed crops"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Not regulated for fresh radish; relevant primarily for dried radish products",
+      "unit": "%",
+      "principle": "Fresh radish is very high in moisture (among the highest of common root vegetables); this characteristic is relevant primarily when considering processing into dried products (e.g. dried radish used in some preserved/pickled preparations)",
+      "method": "Air oven method (for dried products)",
+      "typical": "~95% (fresh radish, notably high even among water-rich root vegetables)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌶️",
+      "specs": {
+        "Maturity Indicator": "Root diameter and length reaching target market specification, with timing varying considerably by variety (small radish types mature notably faster than large daikon/mooli types)",
+        "Equipment": "Hand-pulling (predominant for most production scales)"
+      },
+      "description": "Harvesting once roots reach target size — timing is genuinely more time-sensitive for this crop than many other root vegetables, since delayed harvest both increases pungency (sometimes undesirably) and risks developing the internal pithiness defect noted above",
+      "defects": "Delayed harvest → increased pungency (variety-dependent desirability), pithiness development, and increased fibrousness; this crop rewards harvest-timing attentiveness somewhat more than slower-maturing root vegetables like carrot or beetroot",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is a quality-driven agronomic consideration, somewhat more time-sensitive for this specific crop"
+    },
+    {
+      "step": "Washing & Topping",
+      "icon": "🚿",
+      "specs": {
+        "Washing": "Water washing to remove adhering soil",
+        "Topping": "Removal of leafy top, though some market formats retain a portion of attached greens for visual freshness indication",
+        "Equipment": "Washing lines, manual or mechanical topping"
+      },
+      "description": "Cleaning and format preparation for market, with leaf-attachment format choice varying by regional/market preference",
+      "defects": "Inadequate washing → retained soil and microbial load",
+      "fssaiImpact": "Wash water quality is a meaningful food-safety consideration given direct soil contact"
+    },
+    {
+      "step": "Grading & Packing",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size, shape uniformity, absence of cracks/pithiness/disease",
+        "Equipment": "Manual sorting (predominant)"
+      },
+      "description": "Sorting into market grades based on visual quality characteristics, though internal defects like pithiness are not always externally detectable at this stage",
+      "defects": "Pithiness not detected during grading (a genuine practical challenge given its often non-visible-externally nature) → quality complaints reaching the consumer despite passing visual grading",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level, with the practical limitation that some quality defects for this crop are not reliably externally assessable"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Ventilated bags or bunches, sometimes with leafy tops attached for freshness signaling",
+        "Storage Temp": "0–2°C, 95–98% RH",
+        "Shelf Life": "1–2 weeks (refrigerated); a few days (ambient, given high moisture content's wilting susceptibility)"
+      },
+      "description": "Storage and packaging addressing radish's relatively high moisture content and consequent wilting vulnerability under inadequate refrigeration",
+      "defects": "Ambient storage for extended periods → rapid wilting and quality loss given the vegetable's notably high moisture content",
+      "fssaiImpact": "No specific regulatory storage mandate beyond general fresh-produce provisions"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "E. coli and Salmonella spp. (root vegetable soil-contact contamination risk, similar in principle to carrot and beetroot already covered)"
+    ],
+    "spoilage": [
+      "Soft rot bacteria (similar to other root vegetables already discussed)",
+      "Alternaria and Fusarium spp. (various rot-causing fungi)",
+      "Internal pithiness development — not microbial, but a common practical quality-decline pattern, particularly in over-mature or stressed crops"
+    ],
+    "storage": "0–2°C, 95–98% RH for extended storage; radish's notably high moisture content makes it somewhat more prone to wilting/moisture loss under poor storage conditions compared to lower-moisture root vegetables. Shelf life 1–2 weeks under proper refrigerated storage, considerably shorter (a few days) at ambient temperature given the high moisture content's susceptibility to rapid wilting."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive pesticide residue, given radish's relatively fast growth cycle and frequent harvesting potentially involving intensive pest-management programs",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "0–2°C, 95–98% RH for extended storage; radish's notably high moisture content makes it somewhat more prone to wilting/moisture loss under poor storage conditions compared to lower-moisture root vegetables. Shelf life 1–2 weeks under proper refrigerated storage, considerably shorter (a few days) at ambient temperature given the high moisture content's susceptibility to rapid wilting.",
+  "shelfLife": null,
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. Agmark grading standards (DACS) for fresh radish, with the practical caveat that internal pithiness (a recognized quality defect for this crop) is not always reliably assessable through standard external visual grading.",
+    "note": null
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1633380110126-ed8e0fe43c12?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

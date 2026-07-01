@@ -1,0 +1,177 @@
+{
+  "id": "tea",
+  "slug": "tea",
+  "name": "Tea (Black, Loose)",
+  "scientificName": "Camellia sinensis (L.) Kuntze",
+  "nova": 2,
+  "icon": "🍵",
+  "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=600&auto=format&fit=crop",
+  "origin": "Yunnan region, China/Southeast Asia border zone; commercial cultivation introduced to Assam, India by the British in the 1830s",
+  "category": "Beverages",
+  "subcategory": null,
+  "overview": "Black tea is a NOVA 2 processed culinary ingredient — the leaf undergoes withering, rolling, full oxidation, and drying, but no substances are added. India is the world's second-largest tea producer (after China) and Assam/Darjeeling are globally recognized GI-tagged origins. The defining processing step is enzymatic oxidation (commonly miscalled 'fermentation'), where polyphenol oxidase converts catechins into theaflavins and thearubigins — the compounds responsible for black tea's characteristic color, body, and flavor.",
+  "nutrition": {
+    "moisture": 6,
+    "protein": 20,
+    "fat": 1,
+    "ash": 5.5,
+    "fibre": 0,
+    "carbs": 4
+  },
+  "labValues": {
+    "moisture": 6,
+    "protein": 20,
+    "fat": 1,
+    "ash": 5.5,
+    "fibre": 0,
+    "carbs": 4
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 8.5% (BIS IS 3303 for black tea)",
+      "unit": "%",
+      "principle": "Critical for shelf stability; above this level promotes mold growth and accelerated quality loss during storage",
+      "method": "Oven drying method (103°C to constant weight) per ISO 1573",
+      "typical": "3–6% (well-processed, fresh tea)"
+    },
+    {
+      "name": "Total Ash",
+      "fssai": "Max 8% (BIS standard), Min 4%",
+      "unit": "% on dry basis",
+      "principle": "Indicates mineral content and is also used to flag adulteration with non-tea matter (excessive ash suggests extraneous mineral material)",
+      "method": "Muffle furnace combustion, 525°C (ISO 1575)",
+      "typical": "5–6.5%"
+    },
+    {
+      "name": "Water Extract",
+      "fssai": "Min 32% (BIS standard)",
+      "unit": "% on dry basis",
+      "principle": "Measures the proportion of soluble solids extracted into water — directly relates to the 'strength'/liquoring quality of the brewed tea",
+      "method": "Hot water extraction (ISO 9768), gravimetric determination of dried extract",
+      "typical": "32–40%"
+    },
+    {
+      "name": "Crude Fibre Content",
+      "fssai": "Max 16.5% (BIS standard)",
+      "unit": "% on dry basis",
+      "principle": "High fibre indicates coarse, mature leaf or stem inclusion rather than fine young leaf — a quality/grading indicator",
+      "method": "Acid-alkali digestion, gravimetric (ISO 15598-equivalent)",
+      "typical": "10–14% (good quality leaf grades)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Plucking",
+      "icon": "🍃",
+      "specs": {
+        "Standard": "Fine plucking: two leaves and a bud (the industry quality benchmark)",
+        "Frequency": "Every 7–10 days during flush season",
+        "Equipment": "Hand-plucking (premium) or mechanical shears (bulk/CTC grade)"
+      },
+      "description": "Harvesting of young, tender shoots — leaf tenderness and pluck standard directly determine final tea grade and quality",
+      "defects": "Coarse plucking (more mature leaves/stems) → higher fibre, lower grade, harsher liquor",
+      "fssaiImpact": "Pluck quality is the foundational determinant of all downstream grade classifications"
+    },
+    {
+      "step": "Withering",
+      "icon": "🌬️",
+      "specs": {
+        "Temp": "24–29°C ambient airflow (withering troughs)",
+        "Time": "14–18 hours",
+        "Moisture Reduction": "From ~80% down to 65–70%",
+        "Purpose": "Reduce moisture and make leaf membranes pliable for rolling; also initiates early enzymatic changes"
+      },
+      "description": "Leaves are spread in withering troughs with controlled airflow to physically soften them and reduce moisture before mechanical processing",
+      "defects": "Under-withering → leaf damage/breakage during rolling; over-withering → excessive moisture loss, weak liquor",
+      "fssaiImpact": "Withering uniformity directly affects oxidation consistency in later stages"
+    },
+    {
+      "step": "Rolling / CTC Processing",
+      "icon": "⚙️",
+      "specs": {
+        "Orthodox": "Rolling table, gentle twisting to rupture cell walls without full disintegration",
+        "CTC (Crush-Tear-Curl)": "High-speed rotorvane + CTC machine, fully ruptures cell structure for fast, strong-liquoring tea (dominant method for Indian mass-market tea)",
+        "Purpose": "Rupture leaf cell walls to release polyphenol oxidase enzyme and catechins for oxidation"
+      },
+      "description": "Mechanical disruption of leaf cell structure to bring enzymes into contact with substrate compounds, initiating the oxidation process",
+      "defects": "Insufficient cell rupture → weak, pale liquor; excessive mechanical heat → premature/uneven oxidation",
+      "fssaiImpact": "CTC vs Orthodox processing choice defines the entire downstream flavor profile and market segment"
+    },
+    {
+      "step": "Oxidation ('Fermentation')",
+      "icon": "🍂",
+      "specs": {
+        "Temp": "24–28°C",
+        "RH": "90–95%",
+        "Time": "45–90 minutes (CTC) to 2–3 hours (Orthodox)",
+        "Color Change": "Leaf turns from green to coppery-brown as theaflavins/thearubigins form"
+      },
+      "description": "Enzymatic oxidation (commonly called 'fermentation' though no microorganisms are involved) of catechins by polyphenol oxidase, producing the theaflavins and thearubigins responsible for black tea's color, body, and characteristic flavor",
+      "defects": "Under-oxidation → greenish, astringent, raw character; over-oxidation → flat, dull liquor with loss of briskness",
+      "fssaiImpact": "This is the single most quality-determining step in black tea manufacture — closely time/temperature monitored as an in-process control point"
+    },
+    {
+      "step": "Drying (Firing)",
+      "icon": "🔥",
+      "specs": {
+        "Temp": "Inlet 90–95°C, decreasing through the dryer",
+        "Time": "18–22 minutes (continuous dryer)",
+        "Final Moisture": "2.5–3.5% (further drops to ~5-8% by the time of sale after moisture equilibration)"
+      },
+      "description": "Hot air drying arrests enzymatic oxidation at the desired endpoint and reduces moisture to a stable, storable level",
+      "defects": "Under-drying → residual moisture promotes mold in storage; over-drying/scorching → burnt, harsh flavor notes",
+      "fssaiImpact": "Final moisture content (FSSAI/BIS max 8.5%) is set and verified at this stage"
+    },
+    {
+      "step": "Sorting, Grading & Packaging",
+      "icon": "📦",
+      "specs": {
+        "Equipment": "Vibrating sieves, electronic color/size sorters, fibre extractors",
+        "Grades": "e.g. Whole Leaf, Broken, Fannings, Dust (orthodox); various CTC grades by particle size",
+        "Packaging": "Multi-layer paper/foil laminate sacks (bulk), retail pouches/tins with moisture barrier"
+      },
+      "description": "Final mechanical sorting by particle size and removal of fibre/stem fragments, followed by grading and moisture-barrier packaging",
+      "defects": "Poor sorting → mixed-grade inconsistency; inadequate moisture barrier → quality decline in storage",
+      "fssaiImpact": "FSSAI/BIS labelling: tea grade, net weight, FSSAI license, MFG/packing date, best-before date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk — low moisture (aw <0.65) inhibits bacterial pathogen growth",
+      "Risk is primarily relevant if tea is stored at high humidity allowing moisture regain"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold growth if moisture regain occurs above ~8.5%, especially in humid storage/transport)",
+      "Musty/stale off-flavor development from lipid oxidation if stored with light/oxygen exposure over time"
+    ],
+    "storage": "Cool, dry, airtight, away from light and strong odors (tea readily absorbs ambient odors). RH <60%. Properly dried and packaged black tea can remain stable for 18–24 months; quality (not safety) gradually declines due to flavor volatile loss and slow oxidation of remaining catechins."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Used/spent tea leaves re-dried and re-colored (e.g. with iron filings, graphite, or artificial dyes) to mimic fresh tea",
+      "detection": "Visual/microscopic examination of leaf structure (spent leaves appear duller, more fragmented); chemical test for added color/iron — magnet test can sometimes attract iron filing adulterant",
+      "health": "Re-used tea has lower nutritional/antioxidant value; added coloring agents (especially unauthorized ones) pose direct toxicity/allergy risk"
+    },
+    {
+      "adulterant": "Exhausted tea dust or non-tea plant material (e.g. dyed sawdust, foreign leaves) mixed into lower-grade loose tea",
+      "detection": "Microscopic leaf cell structure examination; ash content and water-extract testing (adulterated tea shows abnormal ash/extract values outside BIS ranges)",
+      "health": "Primarily economic fraud, but foreign plant material introduces unknown contamination/allergen risk"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "18–24 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Tea Schedule. BIS IS 3303:1983 (black tea specification): moisture max 8.5%, total ash 4–8%, water extract min 32%, crude fibre max 16.5%. Tea Board of India quality control orders also apply to export-grade tea.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

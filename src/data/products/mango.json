@@ -1,0 +1,178 @@
+{
+  "id": "mango",
+  "slug": "mango",
+  "name": "Mango (Mangifera indica)",
+  "scientificName": "Mangifera indica L.",
+  "nova": 1,
+  "icon": "🥭",
+  "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop",
+  "origin": "Indian Subcontinent (Northeast India / Bangladesh)",
+  "category": "Fruits",
+  "subcategory": "tropical",
+  "overview": "Mango, the 'King of Fruits', is a NOVA 1 food that undergoes only harvesting, sorting, and grading. Rich in β-carotene (pro-vitamin A), vitamin C, polyphenols (mangiferin), and dietary fibre. Over 1000 cultivars exist globally; India produces ~50% of world supply.",
+  "nutrition": {
+    "moisture": 81.7,
+    "protein": 0.6,
+    "fat": 0.4,
+    "ash": 0.5,
+    "fibre": 1.6,
+    "carbs": 14.3
+  },
+  "labValues": {
+    "moisture": 81.7,
+    "protein": 0.6,
+    "fat": 0.4,
+    "ash": 0.5,
+    "fibre": 1.6,
+    "carbs": 14.3
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS)",
+      "fssai": "Min 15–18°Brix (variety dependent)",
+      "unit": "°Brix",
+      "principle": "Measures sugar content and ripeness index; correlates with sweetness and consumer acceptance",
+      "method": "Hand Refractometer or Digital Brix meter at 20°C",
+      "typical": "15–22°Brix (ripe Alphonso)"
+    },
+    {
+      "name": "Titratable Acidity (TA)",
+      "fssai": "Max 1.0% as citric acid (ripe)",
+      "unit": "% as citric acid",
+      "principle": "Organic acid content (citric, malic); high acidity = unripe or sour variety",
+      "method": "Titration with 0.1N NaOH to phenolphthalein endpoint",
+      "typical": "0.3–0.7% (ripe Alphonso)"
+    },
+    {
+      "name": "β-Carotene Content",
+      "fssai": "Declared in nutritional label",
+      "unit": "μg/100g",
+      "principle": "Pro-vitamin A; higher in deep yellow/orange varieties; antioxidant activity",
+      "method": "HPLC with C18 column; UV detection at 450 nm",
+      "typical": "445–1200 μg/100g (Alphonso)"
+    },
+    {
+      "name": "Firmness (Maturity)",
+      "fssai": "GI Tag standards for Alphonso",
+      "unit": "kgf (kilo gram force)",
+      "principle": "Pulp firmness predicts maturity and post-harvest shelf life",
+      "method": "Penetrometer with 8mm probe",
+      "typical": "<2 kgf (fully ripe), 4–6 kgf (mature green)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting (Maturity Assessment)",
+      "icon": "🥭",
+      "specs": {
+        "Maturity Index": "TSS/TA ratio > 20; FN test; Days After Flowering 90–110 (Alphonso)",
+        "Equipment": "Hand picking with padded containers",
+        "Timing": "Early morning to avoid heat damage"
+      },
+      "description": "Manual harvesting at proper horticultural maturity to ensure post-harvest quality and ripening",
+      "defects": "Premature harvest → poor flavour, excessive shrinkage; late harvest → soft rot",
+      "fssaiImpact": "GI Tag (Alphonso) mandates harvest standards"
+    },
+    {
+      "step": "Pre-cooling",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Forced air cooling or room cooling",
+        "Target Temp": "12–15°C (within 2 hrs of harvest)",
+        "Equipment": "Cold room, hydrocooler"
+      },
+      "description": "Rapid removal of field heat to reduce respiration rate and delay ripening",
+      "defects": "Inadequate pre-cooling → accelerated ripening, disease spread",
+      "fssaiImpact": "Cold chain mandatory for export compliance (APEDA standards)"
+    },
+    {
+      "step": "Washing & Sanitization",
+      "icon": "🚿",
+      "specs": {
+        "Sanitizer": "Sodium hypochlorite 200 ppm or Chlorine dioxide 50 ppm",
+        "Water Temp": "<10°C below fruit temp to prevent stem-end uptake",
+        "pH": "6.5–7.5"
+      },
+      "description": "Removal of dirt, latex, pesticide residues, and surface microorganisms",
+      "defects": "Inadequate washing → latex burn (dark staining), pesticide non-compliance",
+      "fssaiImpact": "Pesticide residue limits: MRL defined under FSS (Contaminants) Regs 2011"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Weight, size, colour, blemish-free",
+        "Equipment": "Electronic weight graders, optical colour sorters",
+        "Grades": "Export: A, B; Domestic: 1, 2, Cull"
+      },
+      "description": "Separation into uniform grades for targeted markets and pricing",
+      "defects": "Mixed grades → consumer complaints, mislabelling liability",
+      "fssaiImpact": "Grading must comply with Agmark Grade Standards for Mango"
+    },
+    {
+      "step": "Ripening (Ethylene / Ethephon)",
+      "icon": "🌡️",
+      "specs": {
+        "Ethylene": "100 ppm ethylene gas, 20–25°C, 48–72 hours, RH 90–95%",
+        "Ethephon": "Approved spraying of ethephon (39% SC) at 500–1000 ppm (licensed)",
+        "Banned": "CaC₂ (Calcium Carbide) — completely prohibited by FSSAI"
+      },
+      "description": "Controlled initiation of climacteric ripening using food-grade ethylene gas in ripening chambers",
+      "defects": "Uneven ripening → poor TSS distribution; excess ethylene → overripening",
+      "fssaiImpact": "CaC₂ use = criminal offense under FSS Act 2006. Ethylene gas approved."
+    },
+    {
+      "step": "Packaging & Cold Chain",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "CFB boxes (3-ply/5-ply), fruit wrapped in newsprint or foam nets",
+        "Cold Storage": "12–15°C (85–90% RH)",
+        "Shelf Life": "14–21 days (pre-climacteric)",
+        "Export": "Refer APEDA MRL clearance + phytosanitary certificate"
+      },
+      "description": "Final packaging and dispatch under temperature-controlled logistics",
+      "defects": "Bruising from loose packing; chilling injury below 10°C; heat damage in non-refrigerated transport",
+      "fssaiImpact": "Export compliance: MRL, phytosanitary, APEDA certificate"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (surface contamination from dirty water)",
+      "E. coli O157:H7 (fresh-cut mangoes)"
+    ],
+    "spoilage": [
+      "Colletotrichum gloeosporioides (Anthracnose — black lesions)",
+      "Aspergillus niger (stem-end rot)",
+      "Botryodiplodia theobromae (soft brown rot)",
+      "Fusarium spp."
+    ],
+    "storage": "Fresh whole: 10–13°C, 85–95% RH, 2–4 weeks. Below 10°C causes chilling injury (grey scald, pitting). Cut mango: 4°C, MAP (5% O₂, 10% CO₂), 5–7 days."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Calcium Carbide (CaC₂) ripening",
+      "detection": "Acetylene gas detection; Silver nitrate test (turns black); Phosphine detection kit; pH > 9 of fruit surface water",
+      "health": "CaC₂ may contain arsenic and phosphorus impurities — carcinogenic, neurotoxic. FSSAI banned CaC₂ ripening."
+    },
+    {
+      "adulterant": "Artificial color injection (tartrazine, sunset yellow)",
+      "detection": "Paper chromatography; HPLC; visual — unnatural uniform coloring with green patches",
+      "health": "Tartrazine allergic reactions, ADHD association in children; banned in direct fruit use."
+    }
+  ],
+  "storage": "10–13°C, 85–95% RH",
+  "shelfLife": "2–4 weeks (cold chain)",
+  "fssai": {
+    "reference": "FSS (Food Products Standards) Regulations 2011 — Fresh Fruits Section. MRL: FSS (Contaminants, Toxins, Residues) Regulations 2011. CaC₂ ban: FSSAI Food Safety (Prohibition of Calcium Carbide Ripening) Circular 2016. GI Tag: Alphonso mango (GI No. 202).",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1553279768-865429fa0078?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

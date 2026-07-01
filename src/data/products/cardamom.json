@@ -1,0 +1,159 @@
+{
+  "id": "cardamom",
+  "slug": "cardamom",
+  "name": "Cardamom (Green)",
+  "scientificName": "Elettaria cardamomum (L.) Maton",
+  "nova": 1,
+  "icon": "🌿",
+  "image": "https://images.unsplash.com/photo-1599909533730-f4d3a3a9e5b3?w=600&auto=format&fit=crop",
+  "origin": "Western Ghats of South India (Kerala, Karnataka, Tamil Nadu) — India is among the original native habitats and historic centers of cardamom cultivation, often called the 'Queen of Spices' alongside black pepper's 'King' title",
+  "category": "Spices & Condiments",
+  "subcategory": null,
+  "overview": "Green cardamom is a NOVA 1 spice — the dried fruit pod of a perennial herbaceous plant in the ginger family, harvested and dried with no substances added. Its characteristic aroma comes primarily from 1,8-cineole and other terpene compounds concentrated in the small black seeds within the pod, which is why whole pods (rather than ground powder) are strongly preferred for retaining flavor, and why the pods themselves (not just seeds) are traditionally used and stored intact until just before use.",
+  "nutrition": {
+    "moisture": 8.3,
+    "protein": 10.8,
+    "fat": 6.7,
+    "ash": 5.8,
+    "fibre": 28,
+    "carbs": 40.4
+  },
+  "labValues": {
+    "moisture": 8.3,
+    "protein": 10.8,
+    "fat": 6.7,
+    "ash": 5.8,
+    "fibre": 28,
+    "carbs": 40.4
+  },
+  "qualityParameters": [
+    {
+      "name": "Volatile Oil Content",
+      "fssai": "Min 4% v/w (BIS standard for green cardamom)",
+      "unit": "% v/w",
+      "principle": "The primary determinant of cardamom's characteristic aroma and the key quality/value benchmark in trade — content varies with growing region, variety, and critically, post-harvest drying method",
+      "method": "Clevenger apparatus steam distillation (ISO 6571 equivalent for spices)",
+      "typical": "4–8% depending on grade and growing region (Malabar/Alleppey green cardamom from Kerala carries particular trade recognition for quality)"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 10% (BIS standard)",
+      "unit": "%",
+      "principle": "Controls storage stability; cardamom drying is notably more technically delicate than many spices since excessive heat during drying destroys the volatile aromatic compounds that constitute its primary value",
+      "method": "Air oven method or moisture meter",
+      "typical": "8–10% (properly dried, while preserving aroma)"
+    },
+    {
+      "name": "Capsule Size/Bold Grade Classification",
+      "fssai": "Not FSSAI-regulated directly; Spices Board India trade grading parameter",
+      "unit": "qualitative size/density grade categories (e.g. 8mm Bold, Superbold)",
+      "principle": "Larger, denser, well-filled capsules generally command premium prices and are associated with (though not perfectly correlated with) higher essential oil content",
+      "method": "Sieve-based size grading and visual density assessment",
+      "typical": "Premium 'Bold' and 'Superbold' grades represent the larger-capsule end of the trade classification spectrum"
+    },
+    {
+      "name": "Color (Green Retention)",
+      "fssai": "Not FSSAI-regulated directly; quality/processing-success indicator",
+      "unit": "visual color grading",
+      "principle": "Natural green color retention (versus dull brown/yellow discoloration) indicates proper, careful drying — color degradation suggests either poor drying control or excessive storage age, and is a key visual quality marker in trade",
+      "method": "Visual color comparison against standard grade reference samples",
+      "typical": "Bright, uniform green preferred in premium grades; some legitimate natural color variation exists by variety"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌿",
+      "specs": {
+        "Maturity Indicator": "Selective hand-picking of individual capsules as they reach optimal maturity — since capsules on the same plant mature at different times, repeated selective harvesting passes (often weekly) over the harvest season are standard practice rather than a single bulk harvest",
+        "Equipment": "Hand-picking (essentially universal for this crop given the need for selective, repeated harvesting)"
+      },
+      "description": "Cardamom's harvesting is unusually labor-intensive among spices because of the need for repeated, selective picking as individual capsules mature asynchronously on the same plant — a single harvest pass would capture pods at very inconsistent maturity stages",
+      "defects": "Harvesting immature capsules → lower essential oil content and inferior quality; harvesting overripe capsules → capsules may split/dehisce, losing the valuable seeds",
+      "fssaiImpact": "This harvesting practice's labor intensity is a significant factor in cardamom's premium pricing relative to many other spices"
+    },
+    {
+      "step": "Curing/Drying",
+      "icon": "🔥",
+      "specs": {
+        "Method": "Carefully controlled drying — traditionally in specially designed curing chambers/kilns using controlled heat (avoiding direct high heat exposure that would destroy volatile oils), modern operations often use mechanical dryers with precise temperature control (typically not exceeding ~50-60°C)",
+        "Time": "Multiple days of carefully staged temperature control",
+        "Purpose": "Reduce moisture while specifically preserving the volatile aromatic compounds that constitute the crop's primary value"
+      },
+      "description": "This is the single most technically delicate processing step for cardamom — unlike many spices where straightforward sun-drying suffices, cardamom requires notably more careful, controlled-temperature drying specifically to avoid destroying its valuable volatile oil content, which is more heat-sensitive than many other spice aromatics",
+      "defects": "Drying too fast/hot → significant volatile oil loss and inferior aroma, directly reducing both quality grade and market value; drying too slow → mold risk during the extended drying period; this is the processing stage where careful technique most directly determines final product value",
+      "fssaiImpact": "Drying technique quality is the primary determinant of whether a batch achieves premium versus lower trade-grade classification"
+    },
+    {
+      "step": "Cleaning & Sorting",
+      "icon": "🧹",
+      "specs": {
+        "Method": "Removal of foreign matter, stalks, and visibly damaged/discolored capsules",
+        "Equipment": "Sieves and manual/mechanical sorting"
+      },
+      "description": "Basic cleaning to remove extraneous plant matter and visibly defective capsules before grading",
+      "defects": "Inadequate cleaning → foreign matter affecting both quality grade and consumer product appearance",
+      "fssaiImpact": "Primarily a trade-quality consideration at this stage"
+    },
+    {
+      "step": "Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Equipment": "Sieve-based size grading, visual density/color assessment",
+        "Criteria": "Capsule size (Bold, Superbold grades for larger capsules), color uniformity, density (well-filled vs. hollow/underdeveloped capsules)",
+        "Grades": "Per Spices Board of India standardized trade grade definitions"
+      },
+      "description": "Sorting into standardized commercial size/quality grades that directly determine market pricing tiers — among the more granular, value-differentiated grading systems of common Indian spices",
+      "defects": "Inconsistent grading → trade pricing disputes",
+      "fssaiImpact": "Spices Board of India grading standards function as a quasi-regulatory quality framework specific to this high-value spice crop"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Airtight containers (tins, foil-laminate pouches) — given cardamom's particular aroma-loss sensitivity, packaging quality matters more for this spice than for many others",
+        "Storage Condition": "Cool, dry, dark, airtight",
+        "Shelf Life": "2–3 years (whole pods, well-sealed); significantly shorter for ground cardamom (rarely sold this way specifically because of rapid quality loss)"
+      },
+      "description": "Final packaging specifically prioritizing aroma retention given cardamom's volatile-compound-dependent value, with whole-pod (rather than ground) sale being the dominant trade/retail practice specifically for this reason",
+      "defects": "Inadequate sealing → progressive, often rapid aroma loss representing the primary quality-degradation mechanism for this specific spice",
+      "fssaiImpact": "FSSAI/BIS labelling: grade declaration, FSSAI license, MFG/packing date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (the same general dried-spice contamination risk category applicable across many spices, relevant primarily if drying/handling occurs under unhygienic conditions)"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold growth if moisture exceeds safe storage thresholds, with cardamom's relatively higher permitted moisture ceiling versus some other spices making careful storage humidity control particularly important)"
+    ],
+    "storage": "Cool, dry, airtight, away from light — cardamom is notably more sensitive to aroma/quality loss from improper storage than many spices given its volatile-oil-dependent value proposition. Whole pods retain quality for 2–3 years if well-sealed; pre-ground cardamom (far less common in trade than whole pods specifically because of this) loses aromatic quality within weeks to a few months given the dramatically increased surface area for volatile compound loss."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Bleaching to artificially achieve/enhance the preferred bright green color, particularly for naturally less-vivid or aging stock",
+      "detection": "Visual inspection for unnaturally uniform/intense coloring inconsistent with natural variation; chemical residue testing for bleaching agents if suspected",
+      "health": "Bleaching agent residues (where unauthorized substances are used) carry potential irritant/toxicity concerns and represent a clear regulatory violation when detected, distinct from any legitimate, FSSAI-permitted processing aid use"
+    },
+    {
+      "adulterant": "Lower-grade or spent (essential-oil-depleted) cardamom mixed with premium-grade pods, or foreign plant material substitution",
+      "detection": "Volatile oil content testing (depleted/spent pods show markedly lower oil content than the BIS minimum); visual/microscopic examination for foreign matter",
+      "health": "Primarily economic fraud and value misrepresentation rather than acute toxicity"
+    }
+  ],
+  "storage": "Cool, dry, dark, airtight",
+  "shelfLife": "2–3 years",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Spices Schedule. BIS standard for green cardamom: moisture max 10%, volatile oil min 4% v/w. Spices Board of India grading standards (Bold, Superbold, and other size/quality grade classifications) govern trade-level classification. Unauthorized bleaching/coloring agents prohibited under FSS Act 2006.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1599909533730-f4d3a3a9e5b3?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

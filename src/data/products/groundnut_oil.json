@@ -1,0 +1,180 @@
+{
+  "id": "groundnut_oil",
+  "slug": "groundnut_oil",
+  "name": "Groundnut Oil (Peanut Oil)",
+  "scientificName": "Arachis hypogaea L. (oil extracted from seed)",
+  "nova": 2,
+  "icon": "🥜",
+  "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop",
+  "origin": "South America (Arachis hypogaea domestication origin); groundnut oil became a dominant cooking oil in Western and Southern India, particularly Gujarat, where it remains the traditional cooking medium",
+  "category": "Edible Oils",
+  "subcategory": "edible_oils",
+  "overview": "Groundnut (peanut) oil is a NOVA 2 processed culinary ingredient extracted from groundnut kernels by pressing and/or solvent extraction, with no additives in its unrefined or refined forms. It has a relatively high smoke point and mild flavor (especially when refined), making it widely used for both everyday cooking and deep frying in Indian households, particularly in Gujarat and parts of Maharashtra and Tamil Nadu.",
+  "nutrition": {
+    "moisture": 0.1,
+    "protein": 0,
+    "fat": 99.7,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "labValues": {
+    "moisture": 0.1,
+    "protein": 0,
+    "fat": 99.7,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "qualityParameters": [
+    {
+      "name": "Iodine Value (IV)",
+      "fssai": "84–100 g I₂/100g (FSSAI standard for groundnut oil)",
+      "unit": "g I₂/100g fat",
+      "principle": "Measures degree of unsaturation; groundnut oil has a moderate IV reflecting its mixed oleic/linoleic acid profile, distinguishing it from highly unsaturated oils like sunflower or highly saturated oils like coconut",
+      "method": "Wijs method (AOAC 920.159)",
+      "typical": "86–96 g I₂/100g"
+    },
+    {
+      "name": "Saponification Value (SV)",
+      "fssai": "188–196 mg KOH/g (FSSAI standard)",
+      "unit": "mg KOH/g fat",
+      "principle": "Reflects average fatty acid chain length; used alongside IV to confirm oil identity and detect adulteration with oils of different fatty acid profiles",
+      "method": "Reflux with alcoholic KOH, back-titration (AOAC 920.160)",
+      "typical": "188–195 mg KOH/g"
+    },
+    {
+      "name": "Acid Value (AV)",
+      "fssai": "Max 0.6 mg KOH/g (refined); higher tolerance for unrefined/cold-pressed",
+      "unit": "mg KOH/g fat",
+      "principle": "Free fatty acid content indicating hydrolytic rancidity from lipase activity or improper storage/processing",
+      "method": "Titration with 0.1N KOH (AOAC 940.28)",
+      "typical": "<0.3 (fresh refined oil); 1–3 (unrefined/filtered oil, FSSAI allows higher AV for unrefined grades)"
+    },
+    {
+      "name": "Aflatoxin Carry-over Risk",
+      "fssai": "Total aflatoxins max 15 µg/kg in groundnut oil (distinct, higher limit than whole groundnut due to partial removal during refining)",
+      "unit": "µg/kg",
+      "principle": "Aflatoxin is fat-soluble and partially carries over from contaminated groundnut kernels into the extracted oil; refining (especially alkali treatment) reduces but does not eliminate it entirely",
+      "method": "HPLC with immunoaffinity column cleanup (ISO 16050) or ELISA screening",
+      "typical": "<10 µg/kg (good quality, well-sourced oil)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Groundnut Kernel Cleaning & Quality Screening",
+      "icon": "🥜",
+      "specs": {
+        "Equipment": "Vibrating screens, aspiration channels, optical/manual sorting",
+        "Aflatoxin Screening": "ELISA rapid testing of incoming lots before processing",
+        "Goal": "Remove damaged, discolored, or visibly moldy kernels — these carry disproportionately high aflatoxin risk"
+      },
+      "description": "Incoming groundnut kernels are screened for foreign matter and, critically, sorted to remove damaged/discolored kernels strongly associated with aflatoxin contamination before they enter the extraction process",
+      "defects": "Inadequate sorting → significant aflatoxin carry-over into the final oil, a genuine food-safety failure",
+      "fssaiImpact": "This sorting step is the primary control point for managing aflatoxin risk in the finished oil, since refining only partially reduces already-present toxin"
+    },
+    {
+      "step": "Conditioning",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "60–70°C",
+        "Time": "15–20 minutes",
+        "Equipment": "Steam-jacketed conditioning kettle",
+        "Purpose": "Soften kernel cell structure and denature enzymes to improve oil release efficiency during pressing"
+      },
+      "description": "Mild heat treatment of cleaned kernels to optimize them for mechanical oil extraction",
+      "defects": "Overheating → quality degradation, darker oil color; insufficient conditioning → poor extraction efficiency, lower yield",
+      "fssaiImpact": "Temperature control at this stage affects both yield (commercial viability) and final oil quality grade"
+    },
+    {
+      "step": "Expeller Pressing",
+      "icon": "🔩",
+      "specs": {
+        "Pressure": "50–150 bar",
+        "Temp": "<60°C (cold-pressed) or higher for standard expelling",
+        "Cake Residual Oil": "6–8%",
+        "Equipment": "Continuous screw expeller",
+        "Output": "Crude groundnut oil (~40–45% yield from kernel) + groundnut oil cake (by-product, high-protein animal feed)"
+      },
+      "description": "Mechanical pressing extracts oil from conditioned kernels; cold-pressing at lower temperatures better preserves natural flavor/nutrients but yields slightly less oil than standard hot-pressing",
+      "defects": "Insufficient pressure → low yield, high residual oil left in cake; excess heat during pressing → flavor/quality degradation",
+      "fssaiImpact": "Cold-pressed labelling claims require extraction temperature compliance (<27°C per FSSAI cold-pressed oil definitions, similar to mustard oil regulation)"
+    },
+    {
+      "step": "Solvent Extraction (of Press Cake)",
+      "icon": "⚗️",
+      "specs": {
+        "Solvent": "Hexane",
+        "Equipment": "Counter-current extractor, desolventizer-toaster",
+        "Residual Hexane Limit": "Max 1 ppm in finished oil (FSSAI)",
+        "Purpose": "Recover remaining oil from the press cake, combined with expelled oil for full yield"
+      },
+      "description": "Solvent extraction of residual oil from the mechanically pressed cake, with solvent fully recovered/removed by distillation",
+      "defects": "Inadequate desolventization → hexane residue exceeding the FSSAI permitted limit, a labelled food-safety violation",
+      "fssaiImpact": "Hexane residue limit (max 1 mg/kg) is a mandatory FSSAI compliance check for solvent-extracted edible oils"
+    },
+    {
+      "step": "Refining (Degumming, Neutralization, Bleaching, Deodorization)",
+      "icon": "🏭",
+      "specs": {
+        "Degumming": "Water/acid degumming removes phospholipids",
+        "Neutralization": "Alkali (NaOH) treatment removes free fatty acids — also reduces (but does not eliminate) aflatoxin via alkaline hydrolysis",
+        "Bleaching": "Activated earth/carbon at ~100°C removes color pigments and residual impurities",
+        "Deodorization": "Steam distillation at 220–250°C under vacuum removes volatile off-flavor compounds"
+      },
+      "description": "Sequential refining steps remove impurities, free fatty acids, color, and off-flavors to produce neutral, stable refined groundnut oil — this process also provides meaningful (though incomplete) aflatoxin reduction via the alkaline neutralization step",
+      "defects": "Over-refining → loss of natural flavor/some nutrients; inadequate refining → residual impurities, shorter shelf life, incomplete aflatoxin reduction",
+      "fssaiImpact": "Refined oils must meet FSSAI's IV/SV/AV ranges and the 15 µg/kg total aflatoxin limit specific to groundnut oil"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PET bottles, tin containers, HDPE pouches (various retail sizes)",
+        "Headspace Treatment": "Nitrogen flushing in premium products to limit oxidation",
+        "Storage": "<25°C, dark",
+        "Shelf Life": "9–12 months (refined, sealed)"
+      },
+      "description": "Filling under conditions that minimize oxidative exposure during the product's shelf life",
+      "defects": "Clear PET without UV protection → accelerated photo-oxidation and rancidity development",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, batch number, MFG/EXP date, nutritional information per FSS Labelling Regulations 2020"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin (Aspergillus flavus/parasiticus toxin) carry-over from contaminated raw groundnut is the dominant safety concern — not a live-organism risk in the oil itself, since refining/extraction conditions are not conducive to microbial survival"
+    ],
+    "spoilage": [
+      "Oxidative rancidity (primary deterioration mechanism — non-microbial, driven by light, heat, and oxygen exposure over storage)",
+      "Hydrolytic rancidity if moisture contamination occurs (enables residual lipase activity)"
+    ],
+    "storage": "Sealed containers away from light and heat, <25°C. Shelf life 9–12 months (refined, sealed); shorter for unrefined/cold-pressed/filtered oil due to retained natural antioxidant-depleting compounds being processed differently. Oxidative rancidity (rising Peroxide Value, off-odor) rather than microbial spoilage is the practical shelf-life-limiting factor."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Cheaper oils (palm olein, soybean, rice bran oil) blended into groundnut oil without declaration",
+      "detection": "GC fatty acid profile analysis (each oil has a characteristic fatty acid fingerprint); Iodine Value and Saponification Value deviation from the groundnut oil standard range flags likely adulteration",
+      "health": "Primarily economic fraud; health impact depends on the specific diluting oil, though undeclared blending is a labelling violation regardless"
+    },
+    {
+      "adulterant": "Argemone mexicana oil contamination (same risk category as mustard oil, though less commonly reported in groundnut oil specifically)",
+      "detection": "Nitric acid test (sanguinarine detection) — same method used for mustard oil",
+      "health": "Causes Epidemic Dropsy if present — a serious, potentially fatal condition; treated as a critical food-safety test across all edible oils, not oil-specific"
+    }
+  ],
+  "storage": "Cool, dark, sealed",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Edible Oils Schedule for Groundnut Oil: IV 84–100, SV 188–196, AV max 0.6 (refined). Total aflatoxin limit specific to groundnut oil: 15 µg/kg. Hexane residue: max 1 mg/kg. Argemone contamination: absolute prohibition under FSS Act 2006.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

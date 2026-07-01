@@ -1,0 +1,143 @@
+{
+  "id": "guava",
+  "slug": "guava",
+  "name": "Guava",
+  "scientificName": "Psidium guajava L.",
+  "nova": 1,
+  "icon": "🍐",
+  "image": "https://images.unsplash.com/photo-1536511132770-e5058c7e8c46?w=600&auto=format&fit=crop",
+  "origin": "Central/South America (Mexico to Peru region); widely cultivated across India and notable for being one of the most vitamin-C-dense common fruits available, often substantially exceeding citrus on a per-100g basis depending on variety and ripeness",
+  "category": "Fruits",
+  "subcategory": null,
+  "overview": "Guava is a NOVA 1 fruit, harvested and graded with no substances added. It is climacteric (continues ripening after harvest, similar to mango and banana already covered on this platform), and is notably rich in vitamin C — often cited as containing several times the vitamin C content of orange on a per-weight basis, though this content (like vitamin C generally) declines progressively with ripening and post-harvest storage time, making freshness genuinely more nutritionally consequential for this fruit than for many others.",
+  "nutrition": {
+    "moisture": 84,
+    "protein": 2.6,
+    "fat": 0.5,
+    "ash": 0.6,
+    "fibre": 5.2,
+    "carbs": 11.2
+  },
+  "labValues": {
+    "moisture": 84,
+    "protein": 2.6,
+    "fat": 0.5,
+    "ash": 0.6,
+    "fibre": 5.2,
+    "carbs": 11.2
+  },
+  "qualityParameters": [
+    {
+      "name": "Vitamin C (Ascorbic Acid) Content",
+      "fssai": "Not regulated; key nutritional quality indicator distinctive to this fruit's reputation",
+      "unit": "mg/100g",
+      "principle": "Guava is among the most vitamin-C-dense common fruits, though content varies significantly by variety, ripeness stage, and notably declines with storage time post-harvest — making this a genuinely time-sensitive nutritional quality parameter for this specific fruit more so than for many others",
+      "method": "Titration with DCPIP or HPLC",
+      "typical": "Often substantially exceeding 100 mg/100g in fresh, optimally-ripe fruit of vitamin-C-rich varieties, though with considerable variety-dependent and storage-time-dependent variation"
+    },
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated; ripeness/sweetness indicator",
+      "unit": "°Brix",
+      "principle": "Rises during the climacteric ripening process, similar in principle to mango/banana already covered on this platform",
+      "method": "Refractometer on expressed pulp juice",
+      "typical": "8–12°Brix at good ripeness, variety-dependent"
+    },
+    {
+      "name": "Flesh Firmness",
+      "fssai": "Not regulated; ripeness-stage indicator",
+      "unit": "kgf (penetrometer) or hand-feel assessment",
+      "principle": "Firmness decreases progressively through the climacteric ripening process, providing a practical, non-destructive ripeness assessment method",
+      "method": "Penetrometer or hand-feel assessment",
+      "typical": "Firm in unripe fruit, softening progressively as ripening advances"
+    },
+    {
+      "name": "Seed Content/Hardness",
+      "fssai": "Not regulated; variety characteristic and quality consideration",
+      "unit": "qualitative assessment",
+      "principle": "Guava varieties differ considerably in seed number/hardness — some cultivars are specifically bred for reduced, softer seed content, a recognized consumer-preference and breeding-focus characteristic for this fruit",
+      "method": "Visual/textural assessment",
+      "typical": "Significant variety-dependent variation; this is a recognized, ongoing breeding focus area for the crop"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🍐",
+      "specs": {
+        "Maturity Indicator": "Color change (typically from deep green toward a lighter green or yellowish tinge depending on variety) and slight firmness softening, harvested at a 'mature-green-to-breaking' stage similar in principle to the mango harvest-staging approach already covered on this platform, given the fruit's similarly climacteric ripening pattern",
+        "Equipment": "Hand-picking with care to avoid bruising the relatively delicate flesh"
+      },
+      "description": "Harvest timing balances transport/handling durability (favoring slightly less ripe fruit for longer-distance distribution) against immediate eating quality (favoring fruit closer to full ripeness for direct local sale) — a similar underlying logic to the climacteric-fruit harvest-staging principle already discussed for mango and banana",
+      "defects": "Harvesting too unripe → fruit may never develop full vitamin C content or optimal flavor despite continued climacteric ripening; harvesting overripe → very short remaining handling/shelf-life window and bruising susceptibility during transport",
+      "fssaiImpact": "No formal regulatory standard; harvest-stage selection is a quality/logistics trade-off similar in principle to other climacteric fruits already covered on this platform"
+    },
+    {
+      "step": "Sorting & Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size, color/ripeness stage, absence of fruit-fly damage or disease lesions, firmness",
+        "Equipment": "Manual sorting (predominant) or mechanical grading at larger operations"
+      },
+      "description": "Sorting into market grades, with particular attention to fruit-fly damage given this crop's notable susceptibility to this specific pest",
+      "defects": "Including fruit-fly-damaged produce in market lots → reduced consumer acceptance and accelerated secondary rot development at damage sites",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level"
+    },
+    {
+      "step": "Ripening Management",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "Natural ripening at ambient temperature (most common practice for this fruit, given its relatively short transport distances in much of India's domestic market) or, less commonly, ethylene-assisted ripening similar in principle to mango/banana practice already covered on this platform",
+        "Temp": "Ambient or mildly warm conditions support continued climacteric ripening"
+      },
+      "description": "Given guava's typically more localized/regional market distribution compared to some other fruits, natural ambient ripening is more commonly relied upon than the more elaborate controlled ripening-chamber approaches used for fruits with longer, more centralized supply chains",
+      "defects": "Uneven ripening → inconsistent batch quality reaching the consumer",
+      "fssaiImpact": "Where ethylene-assisted ripening is used, the same FSSAI permitted-treatment framework already discussed for mango/banana/tomato applies"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Ventilated crates or perforated bags, given the fruit's relatively delicate flesh requiring some protection from compression damage during handling",
+        "Storage Temp": "8–10°C, 85–90% RH (for fruit intended for some storage duration)",
+        "Shelf Life": "1–2 weeks depending on ripeness stage and storage conditions"
+      },
+      "description": "Packaging and storage considerations balance the fruit's moderate perishability against its typically shorter, more regional distribution patterns in much of the Indian market",
+      "defects": "Inadequate protection during handling → bruising and accelerated quality decline given the relatively delicate flesh",
+      "fssaiImpact": "No specific regulatory storage mandate beyond general fresh-produce provisions"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally lower documented direct pathogen-outbreak association compared to some other fresh produce categories, though standard fresh-produce contamination pathways remain applicable in principle"
+    ],
+    "spoilage": [
+      "Colletotrichum gloeosporioides (anthracnose — similar disease-causing organism to the one already covered in depth for mango on this platform, causing comparable dark, sunken lesions)",
+      "Pestalotiopsis psidii (guava-specific fruit rot)",
+      "Botrytis cinerea and various other secondary rot organisms, particularly on fruit with any mechanical damage or insect entry points (notably fruit-fly-related, given this crop's particular susceptibility)"
+    ],
+    "storage": "8–10°C, 85–90% RH for mature-green/early-ripening-stage fruit intended for some storage duration; guava shows some chilling sensitivity similar in principle to several other fruits already discussed on this platform. Shelf life 1–2 weeks depending on ripeness stage at harvest and storage conditions — a moderately perishable fruit given its climacteric ripening and relatively high respiration rate."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive pesticide residue, given guava's susceptibility to fruit fly infestation often prompting intensive pest-management spray programs",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs; fruit fly management is a genuinely significant practical agronomic challenge for this crop, relevant to the pesticide-residue consideration"
+    }
+  ],
+  "storage": "8–10°C, 85–90% RH",
+  "shelfLife": "1–2 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Fruits Schedule. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011, particularly relevant given guava's notable fruit-fly susceptibility and associated pest-management practices. Ethylene-assisted ripening (where used) falls under the same FSSAI permitted-treatment framework applicable to other climacteric fruits already covered on this platform. Agmark grading standards (DACS) for fresh guava.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1536511132770-e5058c7e8c46?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

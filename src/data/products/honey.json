@@ -1,0 +1,157 @@
+{
+  "id": "honey",
+  "slug": "honey",
+  "name": "Honey (Natural)",
+  "scientificName": "Apis mellifera, Apis cerana, Apis dorsata (multiple bee species; honey itself has no botanical binomial as it is an animal-produced food)",
+  "nova": 2,
+  "icon": "🍯",
+  "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&auto=format&fit=crop",
+  "origin": "Used by humans since prehistoric times across virtually all regions with native bee populations; India has a long beekeeping tradition (madhumakshi palan) alongside extensive wild-honey harvesting, particularly from Apis dorsata in forested regions",
+  "category": "Confectionery",
+  "subcategory": "traditional",
+  "overview": "Honey is a NOVA 2 processed culinary ingredient — bees collect nectar, partially digest and concentrate it through enzymatic action (notably invertase, converting sucrose to glucose/fructose) and evaporation within the hive, and humans extract/filter it with no substances added. Its very low water activity (despite ~17-20% moisture) combined with high sugar concentration, acidity, and trace hydrogen peroxide production makes honey naturally inhospitable to most microorganisms — one of very few foods that is genuinely, indefinitely shelf-stable at room temperature without any added preservation.",
+  "nutrition": {
+    "moisture": 17,
+    "protein": 0.3,
+    "fat": 0,
+    "ash": 0.2,
+    "fibre": 0,
+    "carbs": 82.4
+  },
+  "labValues": {
+    "moisture": 17,
+    "protein": 0.3,
+    "fat": 0,
+    "ash": 0.2,
+    "fibre": 0,
+    "carbs": 82.4
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 20% (FSSAI standard for honey)",
+      "unit": "%",
+      "principle": "Critical safety/stability parameter — above ~20%, honey becomes susceptible to fermentation by osmotolerant yeasts (Zygosaccharomyces spp.) since the sugar concentration is no longer high enough to fully suppress microbial activity via osmotic stress",
+      "method": "Refractometric method (most common, rapid) calibrated against honey-specific refractive index tables",
+      "typical": "15–18% (good quality honey)"
+    },
+    {
+      "name": "Fructose-to-Glucose (F/G) Ratio",
+      "fssai": "Not specifically mandated but a recognized quality/authenticity and crystallization-tendency indicator",
+      "unit": "ratio",
+      "principle": "Affects crystallization behavior (honey with lower F/G ratio crystallizes faster) and is also used alongside other tests to help verify floral source authenticity claims",
+      "method": "HPLC sugar profile analysis",
+      "typical": "~1.0–1.5 depending on floral source"
+    },
+    {
+      "name": "HMC (Hydroxymethylfurfural) Content",
+      "fssai": "Max 80 mg/kg (FSSAI standard, indicating freshness and absence of excessive heating)",
+      "unit": "mg/kg",
+      "principle": "HMF forms from fructose degradation under heat/storage time — low levels indicate fresh, minimally heat-processed honey, while elevated HMF indicates either excessive heat treatment during processing or extended/improper storage, particularly common in honey diluted with invert sugar syrup, which often shows abnormally high HMF",
+      "method": "HPLC or spectrophotometric White's method (AOAC)",
+      "typical": "<10–15 mg/kg (fresh, properly handled honey); rises significantly with heat abuse or syrup adulteration"
+    },
+    {
+      "name": "Diastase Activity (Enzyme Activity)",
+      "fssai": "Min 8 Gothe units (FSSAI standard, indicating the honey hasn't been over-heated or excessively aged, which destroys natural enzymes)",
+      "unit": "Gothe units (Diastase Number, DN)",
+      "principle": "Diastase is a naturally occurring bee-derived enzyme that progressively degrades with heat and storage time — its presence at adequate levels indicates the honey retains its natural enzymatic profile rather than having been heavily processed/heated or being old/degraded",
+      "method": "Schade method (starch-iodine colorimetric assay, AOAC)",
+      "typical": ">8 Gothe units in properly handled, fresh honey"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Hive Management & Nectar Collection",
+      "icon": "🐝",
+      "specs": {
+        "Method": "Bees forage and collect floral nectar, processing it within the hive through enzymatic action (invertase converts sucrose into glucose/fructose) and evaporation to reduce moisture from nectar's initial ~70-80% down to honey's final ~17-20%",
+        "Timing": "Harvested once bees have 'capped' honeycomb cells with wax, indicating the moisture-reduction process is complete"
+      },
+      "description": "This stage occurs almost entirely within the bee colony itself — the beekeeper's primary role is hive management and timing the harvest appropriately, since premature harvest (before capping) yields honey with excessive moisture prone to fermentation",
+      "defects": "Harvesting uncapped/immature honey → excessive moisture content, fermentation risk during subsequent storage",
+      "fssaiImpact": "Harvest timing (allowing bees to fully complete natural moisture reduction) is the foundational determinant of whether the final product will meet the FSSAI 20% moisture maximum"
+    },
+    {
+      "step": "Extraction",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "Centrifugal honey extractor spins capped honeycomb frames to fling out honey via centrifugal force, leaving the wax comb largely intact for reuse",
+        "Equipment": "Manual or motorized centrifugal extractors"
+      },
+      "description": "Mechanical separation of liquid honey from the wax comb structure without crushing/destroying the comb (allowing reuse) and without applying heat",
+      "defects": "Excessive extraction speed/force → wax fragment contamination in the honey; this stage should not involve heating, since heat at this point would be premature and unnecessarily damage natural enzyme content",
+      "fssaiImpact": "Cold/ambient-temperature extraction (no heat) is the standard practice that best preserves diastase activity and keeps HMF low"
+    },
+    {
+      "step": "Filtration",
+      "icon": "🧹",
+      "specs": {
+        "Method": "Straining through mesh filters to remove wax fragments, bee parts, and other physical debris",
+        "Filter Mesh Size": "Coarse filtration (retains pollen, a natural component) vs. fine/ultra-filtration (removes pollen, sometimes done to obscure floral-source origin in adulterated products — a controversial practice)"
+      },
+      "description": "Removal of physical debris while ideally preserving the honey's natural composition, including pollen grains which can serve as a floral-source authentication marker",
+      "defects": "Excessive ultra-filtration removing all pollen → can be used to obscure adulteration or false origin claims, since pollen analysis (melissopalynology) is one tool used to verify floral source claims",
+      "fssaiImpact": "FSSAI has specifically scrutinized ultra-filtration practices in the context of broader honey adulteration enforcement efforts"
+    },
+    {
+      "step": "Settling & Quality Testing",
+      "icon": "🔬",
+      "specs": {
+        "Method": "Settling tanks to allow remaining fine particulates/air bubbles to rise/settle before bottling",
+        "Testing": "Moisture (refractometer), HMF, diastase activity, and (where available to the processor) NMR or carbon isotope testing for adulteration screening before release"
+      },
+      "description": "Quality verification testing should occur before final packaging — though the reality of widespread reported adulteration in Indian honey markets indicates this step is inconsistently and inadequately performed across the industry, particularly by smaller/informal processors",
+      "defects": "Skipping proper quality testing → adulterated or out-of-specification honey reaching market, a documented widespread issue per multiple Indian market surveys",
+      "fssaiImpact": "FSSAI mandates compliance with moisture/HMF/diastase standards, though enforcement and testing-infrastructure gaps remain a documented real-world challenge"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Glass jars or food-grade PET/HDPE containers (plastic must be food-grade given honey's mild acidity and long storage duration)",
+        "Storage Condition": "Cool, dry, away from direct sunlight; no refrigeration required",
+        "Shelf Life": "2+ years (properly processed honey is essentially indefinitely stable, though commercial labelling typically states 2 years per standard practice)"
+      },
+      "description": "Final packaging into shelf-stable retail containers — honey's natural preservation properties mean packaging's primary role is physical protection and contamination prevention rather than extending an otherwise-limited shelf life",
+      "defects": "Using non-food-grade containers → potential chemical migration over honey's long storage duration",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, batch number, MFG/packing date, and (per current scrutiny) increasingly important authenticity/purity assurances given the documented adulteration landscape"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Clostridium botulinum spores (the single most important honey-specific safety concern — honey can contain C. botulinum spores from environmental/soil contact during collection, and while these spores are harmless to healthy older children/adults due to mature gut flora and stomach acidity, an infant's immature gut microbiome cannot suppress spore germination, creating genuine infant botulism risk — this is why honey must never be given to infants under 1 year of age)"
+    ],
+    "spoilage": [
+      "Osmotolerant/osmophilic yeasts (e.g. Zygosaccharomyces spp.) — the primary spoilage risk, but ONLY if moisture content exceeds the safe threshold (~20%), since properly concentrated honey's low water activity (despite its moisture %) is specifically what prevents this fermentation under normal conditions"
+    ],
+    "storage": "Cool, dry, sealed container, away from direct sunlight. Properly processed honey (moisture <20%) is essentially indefinitely shelf-stable at room temperature — it does not require refrigeration and refrigeration actually accelerates crystallization (a natural, harmless physical change, not spoilage). Crystallized honey can be safely restored to liquid form by gentle warming (not boiling, which would damage heat-sensitive enzymes and raise HMF)."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Sugar syrup (cane/corn/rice syrup) dilution — historically one of the most significant and persistent food fraud issues globally and specifically flagged in Indian market surveys, including a widely reported 2020 CSE (Centre for Science and Environment) investigation finding many branded Indian honey products failed advanced adulteration tests",
+      "detection": "NMR (Nuclear Magnetic Resonance) spectroscopy is the current gold-standard test capable of detecting sophisticated syrup adulteration that evades older tests (C3/C4 sugar tests can be circumvented using rice syrup specifically formulated to mimic honey's isotopic profile); traditional tests include the C3/C4 sugar ratio test (carbon isotope ratio mass spectrometry) and physical tests like the water-droplet/flame test (unreliable, not scientifically validated for definitive adulteration detection)",
+      "health": "Primarily economic fraud and nutritional misrepresentation — diluted honey provides far less of the trace enzymes, antioxidants, and floral-source-specific compounds genuine honey contains, while being marketed and priced as the genuine product"
+    },
+    {
+      "adulterant": "Excessive heating during processing to mask adulteration signs or improve appearance/filterability, which destroys natural enzymes and raises HMF beyond acceptable limits",
+      "detection": "Diastase activity testing (destroyed/reduced by excess heat) combined with HMF testing (elevated by excess heat) — used together as a heat-abuse indicator pair",
+      "health": "Not directly toxic but represents both quality degradation and is frequently associated with attempts to disguise lower-quality or adulterated source material"
+    }
+  ],
+  "storage": "Cool, dry, sealed; avoid direct sun",
+  "shelfLife": "2+ years",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Honey Schedule: moisture max 20%, HMF max 80 mg/kg, diastase activity min 8 Gothe units. FSSAI has progressively tightened honey testing standards (including NMR-based testing protocols) following widely publicized adulteration findings in Indian market surveys (e.g. CSE 2020 investigation). Honey must never be fed to infants under 1 year of age due to documented C. botulinum spore risk — this is consumer safety guidance, not a processing standard, but is critical food-safety information associated with this product.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

@@ -1,0 +1,175 @@
+{
+  "id": "garlic",
+  "slug": "garlic",
+  "name": "Garlic",
+  "scientificName": "Allium sativum L.",
+  "nova": 1,
+  "icon": "🧄",
+  "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?w=600&auto=format&fit=crop",
+  "origin": "Central Asia (likely Kyrgyzstan/Tian Shan region); cultivated for over 5,000 years and used medicinally across ancient Egyptian, Chinese, and Indian traditions",
+  "category": "Vegetables",
+  "subcategory": null,
+  "overview": "Garlic is a NOVA 1 bulb vegetable, harvested and cured with no substances added. Its characteristic pungency and health-associated sulfur compounds (notably allicin) are not present in the intact clove — they form only when cells are damaged (cutting/crushing) and the enzyme alliinase converts the odorless precursor alliin into allicin within seconds. India is the world's second-largest garlic producer after China, with Madhya Pradesh, Rajasthan, and Gujarat as major growing states.",
+  "nutrition": {
+    "moisture": 62,
+    "protein": 6.4,
+    "fat": 0.1,
+    "ash": 1.5,
+    "fibre": 1.4,
+    "carbs": 28.6
+  },
+  "labValues": {
+    "moisture": 62,
+    "protein": 6.4,
+    "fat": 0.1,
+    "ash": 1.5,
+    "fibre": 1.4,
+    "carbs": 28.6
+  },
+  "qualityParameters": [
+    {
+      "name": "Allicin-generating Capacity",
+      "fssai": "Not regulated; quality/pharmacological indicator",
+      "unit": "mg allicin equivalent/g (post-crushing)",
+      "principle": "Allicin forms only after tissue damage activates alliinase on the alliin precursor; this enzymatic reaction, not stored allicin, drives garlic's characteristic pungency and bioactivity",
+      "method": "HPLC quantification after standardized crushing and reaction time",
+      "typical": "2.5–4.5 mg/g fresh weight (variety dependent)"
+    },
+    {
+      "name": "Total Soluble Solids (Bulb Dry Matter)",
+      "fssai": "Not regulated; quality/storage indicator",
+      "unit": "% dry matter",
+      "principle": "Higher dry matter correlates with better storage life and is preferred for dehydration processing (garlic powder/flakes)",
+      "method": "Oven drying to constant weight",
+      "typical": "35–40% dry matter (good storage varieties)"
+    },
+    {
+      "name": "Moisture Content (Dehydrated Garlic Products)",
+      "fssai": "Max 6–8% (FSSAI dehydrated vegetable standard, flakes/powder)",
+      "unit": "%",
+      "principle": "Controls microbial stability and prevents caking/clumping in powder form",
+      "method": "Air oven method (105°C to constant weight)",
+      "typical": "4–6% (well-dried flakes/powder)"
+    },
+    {
+      "name": "Bulb Firmness & Sprout Status",
+      "fssai": "Not regulated; grading parameter",
+      "unit": "qualitative/penetrometer",
+      "principle": "Firm, unsprouted bulbs indicate proper curing and dormancy; sprouting reduces pungency, market value, and storage life",
+      "method": "Visual inspection and hand-feel firmness assessment",
+      "typical": "Firm, dry outer skin with no visible green sprout"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🧄",
+      "specs": {
+        "Maturity Indicator": "60–80% of foliage yellowing/drying and neck softening",
+        "Equipment": "Hand-pulling or mechanical lifter",
+        "Timing": "Harvest in dry weather; wet-harvested garlic cures and stores poorly"
+      },
+      "description": "Bulbs are lifted once the majority of foliage has senesced, signaling the bulb has stopped actively growing and entered dormancy preparation",
+      "defects": "Premature harvest → underdeveloped cloves, poor storage life; delayed harvest → bulb splitting, increased disease entry points",
+      "fssaiImpact": "Harvest timing and weather conditions are the primary determinants of post-harvest storage success"
+    },
+    {
+      "step": "Curing",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Field curing (bulbs left with tops attached, 2–3 weeks) or artificial curing (35–38°C forced air, 3–5 days)",
+        "Purpose": "Dry outer skin layers and neck tissue to form a protective barrier against moisture loss and pathogen entry"
+      },
+      "description": "Controlled drying toughens the papery outer skin layers, which is the bulb's primary natural defense during storage",
+      "defects": "Inadequate curing → high storage rot rates and rapid moisture loss; over-curing in direct sun → skin scorching/discoloration",
+      "fssaiImpact": "Proper curing is the primary non-chemical control against storage mold and bacterial rot"
+    },
+    {
+      "step": "Cleaning, Trimming & Grading",
+      "icon": "✂️",
+      "specs": {
+        "Trimming": "Roots and dried tops removed, leaving intact outer skin layers",
+        "Equipment": "Mechanical trimmers, size-grading sieves/belts",
+        "Grades": "Size-graded (typically by bulb diameter) per Agmark standards"
+      },
+      "description": "Removal of dried foliage and roots followed by size-based sorting for market grading",
+      "defects": "Cutting too close to the bulb → exposes inner cloves, accelerating moisture loss and rot susceptibility",
+      "fssaiImpact": "Agmark grading underlies wholesale pricing tiers for fresh garlic"
+    },
+    {
+      "step": "Storage",
+      "icon": "📦",
+      "specs": {
+        "Cold Storage": "0–5°C, 65–70% RH, 6–8 months",
+        "Ambient Storage (Traditional)": "Well-ventilated braided ropes or mesh bags, 2–4 months at room temperature",
+        "Sprout Inhibition": "Gamma irradiation (where permitted) or controlled cold storage both significantly extend dormancy"
+      },
+      "description": "Storage strategy is chosen based on intended shelf life — traditional ventilated storage for short-term retail turnover, refrigerated storage for extended commercial supply chains",
+      "defects": "Poor ventilation → condensation-driven mold; inadequate temperature control → premature sprouting, loss of pungency and market value",
+      "fssaiImpact": "Garlic irradiation for sprout inhibition, where used, falls under FSSAI's permitted food irradiation categories with mandatory Radura symbol labelling"
+    },
+    {
+      "step": "Dehydration (for Garlic Powder/Flakes)",
+      "icon": "🌡️",
+      "specs": {
+        "Pre-treatment": "Peeling, slicing/crushing",
+        "Drying": "Hot air tunnel/tray drying, 55–60°C, 6–8 hours (lower than onion due to garlic's higher sensitivity to flavor volatile loss at high heat)",
+        "Target Moisture": "4–6%"
+      },
+      "description": "Industrial dehydration for shelf-stable garlic powder/flakes/granules used in spice blends and packaged seasonings",
+      "defects": "Excess drying temperature → significant loss of characteristic flavor/aroma compounds; under-drying → mold risk in storage",
+      "fssaiImpact": "Moisture limits for dehydrated garlic products fall under the same FSSAI dehydrated vegetable schedule as onion"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Fresh": "Mesh/net bags (breathable, prevents condensation-driven rot)",
+        "Dehydrated": "Moisture-barrier laminate pouches, often nitrogen-flushed",
+        "Garlic-in-Oil (Commercial)": "Must include acidification (citric/phosphoric acid to pH <4.6) and/or refrigeration mandate on label per food-safety requirement"
+      },
+      "description": "Packaging format is chosen based on product type, with garlic-in-oil products carrying the most stringent safety-driven packaging/labelling requirements due to genuine botulism risk",
+      "defects": "Sealed plastic on fresh garlic → trapped moisture accelerates rot; inadequately acidified garlic-in-oil at ambient temperature → real anaerobic toxin-production risk",
+      "fssaiImpact": "FSSAI mandates clear refrigeration instructions and/or acidification verification for garlic-in-oil and similar low-acid preserved garlic products"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Clostridium botulinum (the single most cited garlic-specific risk — garlic-in-oil preparations stored at room temperature without acidification create a genuine anaerobic, low-acid environment suitable for toxin production)",
+      "E. coli (surface contamination from soil/irrigation water)"
+    ],
+    "spoilage": [
+      "Penicillium spp. and Aspergillus niger (blue/black mold, especially in damaged or high-moisture storage)",
+      "Fusarium spp. (basal rot)",
+      "Embellisia allii (skin discoloration/rot in some growing regions)"
+    ],
+    "storage": "Cool, dry, well-ventilated storage at 0–5°C (long-term, 6–8 months) or ambient with good airflow (short-term, 2–4 months). RH 65–70%. CRITICAL: garlic-in-oil products must be refrigerated and/or acidified (commercial products typically add citric/phosphoric acid) — homemade garlic-in-oil left at room temperature is a well-documented, genuine botulism risk pathway, not a theoretical one."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Bleached or chemically treated garlic to appear whiter/cleaner",
+      "detection": "Visual inspection for unnaturally uniform whiteness; chemical residue testing (e.g. for chlorine-based bleaching agents) if suspected",
+      "health": "Bleaching agent residues can be irritant; primarily a deceptive-appearance practice rather than a major toxicological concern at typical exposure"
+    },
+    {
+      "adulterant": "China-origin garlic mislabeled as Indian-origin (or vice versa, depending on market price differential) — an origin-fraud rather than safety issue",
+      "detection": "Visual/morphological comparison (bulb size, clove count, skin color patterns differ by origin); DNA-based or isotope-ratio origin verification in formal disputes",
+      "health": "Primarily an economic/labelling fraud issue; both origins are typically food-safe if properly grown and stored, though import phytosanitary compliance becomes a separate concern"
+    }
+  ],
+  "storage": "Cool, dry, ventilated",
+  "shelfLife": "5–7 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule (fresh garlic); FSS (Food Products Standards) Regulations 2011 — Dehydrated Vegetables Schedule (max moisture 6–8% for flakes/powder). Garlic-in-oil/low-acid preserved garlic products: FSSAI food-safety guidance mandates pH control (<4.6) and/or refrigeration given documented botulism risk pathway. Agmark grading standards (DACS) for fresh garlic bulb size/quality.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

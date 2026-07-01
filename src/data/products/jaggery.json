@@ -1,0 +1,167 @@
+{
+  "id": "jaggery",
+  "slug": "jaggery",
+  "name": "Jaggery (Gur)",
+  "scientificName": "Concentrated, unrefined sugarcane (or palm) juice product — Saccharum officinarum is the primary source plant",
+  "nova": 2,
+  "icon": "🟤",
+  "image": "https://images.unsplash.com/photo-1605493725784-56cbb685ea30?w=600&auto=format&fit=crop",
+  "origin": "Indian subcontinent; jaggery production from sugarcane dates back over 2,000 years in India and predates industrial sugar refining by millennia; remains deeply embedded in Indian cuisine, Ayurveda, and ritual use",
+  "category": "Confectionery",
+  "subcategory": "traditional",
+  "overview": "Jaggery is a NOVA 2 processed culinary ingredient made by boiling and concentrating sugarcane (or palm/date palm) juice without the chemical refining and crystallization-separation steps used in white sugar production — no substances are added, and the molasses/mineral content that refining would normally remove stays in the final product, giving jaggery its characteristic brown color, complex flavor, and higher mineral content (notably iron) compared to refined sugar.",
+  "nutrition": {
+    "moisture": 6,
+    "protein": 0.4,
+    "fat": 0.1,
+    "ash": 1.8,
+    "fibre": 0,
+    "carbs": 91.7
+  },
+  "labValues": {
+    "moisture": 6,
+    "protein": 0.4,
+    "fat": 0.1,
+    "ash": 1.8,
+    "fibre": 0,
+    "carbs": 91.7
+  },
+  "qualityParameters": [
+    {
+      "name": "Sucrose Content",
+      "fssai": "Min 65% (FSSAI standard for jaggery)",
+      "unit": "%",
+      "principle": "Sucrose is the dominant sugar in jaggery, though notably lower as a percentage than refined white sugar (~99.9% sucrose) since jaggery retains other juice components (reducing sugars, minerals, moisture) that refining removes",
+      "method": "Polarimetric method or HPLC sugar profile",
+      "typical": "65–85% depending on processing quality and cane variety"
+    },
+    {
+      "name": "Reducing Sugar Content",
+      "fssai": "Max 10% (FSSAI standard)",
+      "unit": "%",
+      "principle": "Reducing sugars (glucose/fructose, formed from sucrose inversion during boiling) contribute to jaggery's characteristic flavor and its hygroscopic, softer texture compared to crystalline sugar; excessive levels can indicate improper boiling/quality issues",
+      "method": "Lane-Eynon titration or DNS method",
+      "typical": "5–10%"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 10% (FSSAI standard)",
+      "unit": "%",
+      "principle": "Controls storage stability and prevents mold growth/fermentation; jaggery's hygroscopic nature (it readily absorbs ambient moisture) makes this a genuinely practical, ongoing storage concern rather than just an at-manufacture specification",
+      "method": "Air oven method (105°C to constant weight)",
+      "typical": "5–8% (freshly made, well-stored jaggery)"
+    },
+    {
+      "name": "Sulphur Dioxide (SO₂) Residue",
+      "fssai": "Max 70 ppm (FSSAI limit for jaggery, where sulphitation is used during processing to improve color/clarity)",
+      "unit": "ppm (mg/kg)",
+      "principle": "Some commercial jaggery production uses sulphur fumigation/sulphitation to lighten color and improve appearance — this is an FSSAI-permitted processing aid at controlled levels, distinguishing 'chemical-free'/traditional dark jaggery from lighter, sulphur-treated commercial jaggery",
+      "method": "Monier-Williams distillation-titration method (AOAC)",
+      "typical": "Should be absent or well below limit in traditionally processed jaggery; relevant primarily for color-treated commercial product"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cane Harvesting & Crushing",
+      "icon": "🎋",
+      "specs": {
+        "Equipment": "Roller crushers (traditional bullock/motor-driven, or modern power crushers)",
+        "Juice Extraction Efficiency": "60–65% juice yield from cane weight typically",
+        "Timing": "Processing should occur promptly after harvest, since cut sugarcane juice quality (sucrose content) declines within 24–48 hours"
+      },
+      "description": "Mechanical crushing of harvested sugarcane stalks to extract raw juice, with extraction efficiency and juice freshness both affecting final jaggery quality and yield",
+      "defects": "Delayed processing after cane cutting → sucrose-to-reducing-sugar conversion (inversion) progresses, reducing both yield and final product quality",
+      "fssaiImpact": "Prompt processing is a quality determinant rather than a direct regulatory requirement"
+    },
+    {
+      "step": "Juice Clarification",
+      "icon": "🧹",
+      "specs": {
+        "Method": "Traditional clarificants include lime (calcium hydroxide) and natural mucilaginous plant extracts (e.g. okra/bhindi extract, or other traditional clarifying agents depending on regional practice) to coagulate and float off suspended impurities",
+        "Purpose": "Remove suspended solid impurities, plant fiber fragments, and some color-contributing compounds from the raw extracted juice"
+      },
+      "description": "Clarification removes physical impurities and some undesirable compounds before the concentration/boiling stage, improving both food safety (fewer foreign particles) and final product clarity/quality",
+      "defects": "Inadequate clarification → cloudy, impurity-laden final jaggery with shorter shelf life and lower market grade",
+      "fssaiImpact": "Traditional clarifying agents are generally recognized as safe/traditional processing aids rather than regulated additives"
+    },
+    {
+      "step": "Boiling & Concentration",
+      "icon": "🔥",
+      "specs": {
+        "Temp": "Progressive heating up to ~110–120°C as water evaporates and sugar concentration rises",
+        "Time": "2–4 hours of continuous boiling in open pans, with continuous skimming of surface scum/impurities",
+        "End-point Determination": "Traditional artisans judge readiness by observing the boiling mixture's color, consistency (string/thread test when a sample is dropped in cold water), and characteristic aroma development",
+        "Equipment": "Large open shallow pans (traditional, over wood/bagasse-fired furnaces) or vacuum pan systems (modern commercial operations, allowing lower-temperature boiling that better preserves nutritional/sensory quality)"
+      },
+      "description": "This is the defining transformation step — clarified juice is concentrated by evaporating water until it reaches the specific viscosity/sugar concentration needed for proper setting into solid jaggery upon cooling, with the high-temperature exposure also driving Maillard browning and caramelization reactions that create jaggery's characteristic complex flavor and dark color (distinct from refined sugar's neutral flavor)",
+      "defects": "Under-boiling → jaggery that doesn't set properly, remains too soft/syrupy; over-boiling → burnt flavor, excessive hardness, dark/bitter notes from excessive caramelization",
+      "fssaiImpact": "This is the single most quality-determining processing step, directly affecting the sucrose/reducing-sugar ratio and overall product grade"
+    },
+    {
+      "step": "Cooling & Molding",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Concentrated mass is poured into molds (traditional: shallow pans/molds creating the characteristic block or disc shapes; modern: standardized molds for consistent retail units) and allowed to cool and solidify",
+        "Time": "15–30 minutes to set sufficiently for demolding"
+      },
+      "description": "The hot concentrated juice solidifies as it cools, with continuous gentle stirring sometimes applied during early cooling to achieve a more uniform, less crystalline texture (versus a grainier set if left undisturbed)",
+      "defects": "Molding too hot → continued reaction/darkening in the mold; insufficient stirring during cooling (where desired) → uneven texture/crystallization",
+      "fssaiImpact": "Primarily a quality/textural consideration rather than a food-safety control point"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Wax paper or food-grade plastic wrap (traditional block/cube format), or sealed pouches for granulated jaggery powder",
+        "Storage Condition": "Airtight, cool, dry — jaggery's hygroscopic nature makes packaging integrity a genuinely important, ongoing practical concern",
+        "Shelf Life": "6–12 months (properly sealed, stored)"
+      },
+      "description": "Packaging must address jaggery's tendency to absorb ambient moisture, which can cause softening, surface stickiness, and eventually mold growth if seal integrity is compromised over the storage period",
+      "defects": "Inadequate moisture-barrier packaging → progressive softening and eventual spoilage from moisture absorption, a commonly reported real-world quality complaint for this product",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date; SO₂ declaration if sulphitation was used in processing (relevant for consumers seeking 'chemical-free' traditional jaggery specifically)"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk in properly dried jaggery — low moisture (aw <0.6) is strongly inhibitory to bacterial pathogens"
+    ],
+    "spoilage": [
+      "Osmotolerant yeasts (similar risk category to honey) if moisture content rises above safe storage thresholds, particularly in humid climates given jaggery's hygroscopic nature",
+      "Aspergillus and Penicillium spp. (mold) if moisture regain occurs during storage",
+      "Insect infestation in poorly sealed storage, a common practical issue given jaggery's attractiveness to ants and other pests"
+    ],
+    "storage": "Cool, dry, airtight container — jaggery's hygroscopic nature makes airtight sealing a genuinely important, ongoing practical storage requirement (more so than for refined sugar) rather than just a generic recommendation. Shelf life 6–12 months in proper sealed storage; can develop mold or soften/liquefy at the surface if exposed to humid ambient air for extended periods."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Chalk powder, washing soda, or other mineral additions to increase weight or alter texture/hardness",
+      "detection": "Acid-insoluble ash testing (excessive mineral matter beyond jaggery's natural ash content flags this); simple solubility/residue tests",
+      "health": "Primarily economic fraud; ingestion of non-food mineral adulterants carries some gastrointestinal risk depending on the specific substance and quantity"
+    },
+    {
+      "adulterant": "Synthetic color (e.g. metanil yellow analogues adapted for brown coloring) used to standardize appearance across batches or disguise lower-quality source material",
+      "detection": "Chemical/chromatographic dye testing if suspected; visual inspection for unnaturally uniform coloring inconsistent with traditional jaggery's natural batch-to-batch variation",
+      "health": "Unauthorized synthetic colorants carry toxicity/allergy risk and represent a regulatory violation when detected"
+    },
+    {
+      "adulterant": "Refined sugar mixed into jaggery to reduce production cost while maintaining sweetness, sold as pure traditional jaggery",
+      "detection": "Sucrose/reducing-sugar ratio testing (pure refined sugar addition shifts this ratio away from jaggery's characteristic profile); mineral/ash content testing (refined sugar dilution lowers the overall mineral content below typical jaggery levels)",
+      "health": "Primarily economic and nutritional-value fraud rather than acute toxicity"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "6–12 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Jaggery Schedule: sucrose min 65%, reducing sugar max 10%, moisture max 10%. SO₂ residue max 70 ppm where sulphitation is used in processing. Unauthorized synthetic colorants strictly prohibited under FSS Act 2006.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1605493725784-56cbb685ea30?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

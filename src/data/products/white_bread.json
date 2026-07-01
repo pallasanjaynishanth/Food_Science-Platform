@@ -1,0 +1,178 @@
+{
+  "id": "white_bread",
+  "slug": "white_bread",
+  "name": "White Bread (Sliced)",
+  "scientificName": "Baked leavened wheat product (no specific binomial — Triticum aestivum is the source grain)",
+  "nova": 3,
+  "icon": "🍞",
+  "image": "https://images.unsplash.com/photo-1549931319-a545177afb13?w=600&auto=format&fit=crop",
+  "origin": "Leavened bread traditions trace to ancient Egypt (~3000 BCE); modern sliced commercial white bread emerged in the early 20th century with the invention of automated bread-slicing machinery (1928, USA)",
+  "category": "Bakery Products",
+  "subcategory": null,
+  "overview": "White bread made from refined wheat flour, water, yeast, and salt — fermented and baked — sits at NOVA 3 when made traditionally (flour + water + yeast + salt only). Most commercial sliced bread sold in India, however, includes additional industrial ingredients (dough conditioners, emulsifiers, preservatives like calcium propionate) that would push it toward NOVA 4; this profile covers the base bread-making science applicable across both versions, distinguishing where additives change the classification.",
+  "nutrition": {
+    "moisture": 36,
+    "protein": 8,
+    "fat": 3,
+    "ash": 1.5,
+    "fibre": 2.5,
+    "carbs": 49
+  },
+  "labValues": {
+    "moisture": 36,
+    "protein": 8,
+    "fat": 3,
+    "ash": 1.5,
+    "fibre": 2.5,
+    "carbs": 49
+  },
+  "qualityParameters": [
+    {
+      "name": "Specific Volume",
+      "fssai": "Not regulated; quality/baking performance indicator",
+      "unit": "cm³/g",
+      "principle": "Measures loaf volume relative to weight — directly reflects gas retention during fermentation and proofing, a key quality/textural attribute",
+      "method": "Rapeseed/millet seed displacement method (AACC 10-05) or laser volume scanner",
+      "typical": "4.5–6.0 cm³/g (good quality pan bread)"
+    },
+    {
+      "name": "Crumb Moisture Content",
+      "fssai": "Not specifically capped; influences shelf life and staling rate",
+      "unit": "%",
+      "principle": "Higher crumb moisture generally extends softness/freshness perception but also increases mold risk if packaging seal is imperfect",
+      "method": "Air oven method (130°C/1h, AACC 44-15A)",
+      "typical": "35–40%"
+    },
+    {
+      "name": "Total Acidity (pH)",
+      "fssai": "Not regulated for plain white bread; relevant quality indicator",
+      "unit": "pH units",
+      "principle": "Reflects yeast fermentation activity — proper fermentation lowers pH moderately, contributing to flavor development and some natural preservative effect against bacterial spoilage",
+      "method": "pH meter on crumb slurry",
+      "typical": "pH 5.3–5.8 (yeast-leavened bread)"
+    },
+    {
+      "name": "Staling Rate (Starch Retrogradation)",
+      "fssai": "Not regulated; shelf-life quality parameter",
+      "unit": "qualitative/instrumental (texture analyzer firmness)",
+      "principle": "Starch retrogradation (amylopectin recrystallization) causes bread to firm and become stale over 1–3 days even when mold-free; emulsifiers/anti-staling agents in commercial bread slow but do not stop this process",
+      "method": "Texture analyzer compression test over storage time",
+      "typical": "Noticeable firming begins within 24–48 hours without anti-staling agents"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Mixing",
+      "icon": "🥣",
+      "specs": {
+        "Ingredients": "Refined wheat flour (maida), water (~60–65% of flour weight), yeast (1–2%), salt (1.8–2%), sugar (2–4%), fat/oil (2–4%)",
+        "Time": "8–12 minutes (until full gluten development)",
+        "Equipment": "Spiral or planetary dough mixer"
+      },
+      "description": "Combining ingredients and developing gluten structure through mechanical mixing — gluten forms an elastic network that will trap fermentation gases later",
+      "defects": "Under-mixing → weak gluten network, poor gas retention, dense crumb; over-mixing → gluten breakdown, sticky/slack dough",
+      "fssaiImpact": "Ingredient declaration on the final label traces directly back to this stage's formulation"
+    },
+    {
+      "step": "Bulk Fermentation",
+      "icon": "🫧",
+      "specs": {
+        "Temp": "26–28°C",
+        "RH": "75–80%",
+        "Time": "45–90 minutes (varies with yeast level and temperature)",
+        "Purpose": "Yeast (Saccharomyces cerevisiae) ferments available sugars, producing CO₂ (leavening) and ethanol/flavor compounds"
+      },
+      "description": "The dough rests to allow yeast fermentation to develop gas for leavening and to build flavor precursor compounds",
+      "defects": "Under-fermentation → dense, under-flavored bread; over-fermentation → weakened gluten structure, sour off-flavor, dough collapse",
+      "fssaiImpact": "Fermentation time/temperature is a key in-process quality control parameter for commercial bakeries"
+    },
+    {
+      "step": "Dividing & Shaping",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Dough divider (portions dough to target loaf weight), rounder, panning equipment",
+        "Target Weight": "Per standard loaf size (commonly 400g or 800g pan loaves in India)"
+      },
+      "description": "Dough is divided into individual loaf-sized portions, shaped, and placed into baking pans",
+      "defects": "Inconsistent portioning → variable loaf size/weight, a labelling-accuracy concern under Legal Metrology rules",
+      "fssaiImpact": "Declared net weight on packaging must match actual loaf weight within permitted tolerance"
+    },
+    {
+      "step": "Proofing (Final Fermentation)",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "30–35°C",
+        "RH": "80–85%",
+        "Time": "45–60 minutes",
+        "Purpose": "Final rise in the pan before baking, developing the loaf's final volume"
+      },
+      "description": "A second, warmer/more humid fermentation period that develops the final loaf volume and crumb structure just before baking",
+      "defects": "Under-proofing → small, dense loaf; over-proofing → loaf collapse during baking, coarse/irregular crumb structure",
+      "fssaiImpact": "Proofing conditions are tightly controlled in commercial bakeries via dedicated proofing chambers"
+    },
+    {
+      "step": "Baking",
+      "icon": "🔥",
+      "specs": {
+        "Oven Temp": "220–240°C",
+        "Time": "20–30 minutes (loaf-size dependent)",
+        "Internal Temp Target": ">90°C (ensures full starch gelatinization and pathogen destruction)",
+        "Equipment": "Tunnel oven (continuous commercial) or deck oven (smaller scale)"
+      },
+      "description": "Heat gelatinizes starch, sets the gluten structure permanently, drives the Maillard reaction for crust color/flavor, and destroys vegetative microorganisms",
+      "defects": "Underbaking → gummy crumb, raw dough taste, higher spoilage risk; overbaking → excessive crust darkening, dry crumb",
+      "fssaiImpact": "This is the primary microbiological kill-step in bread production — internal temperature monitoring is a food-safety control point"
+    },
+    {
+      "step": "Cooling, Slicing & Packaging",
+      "icon": "📦",
+      "specs": {
+        "Cooling": "Forced air cooling to <35°C core temperature before slicing/packaging (typically 60–90 minutes)",
+        "Slicing": "Multi-blade slicing machine",
+        "Packaging": "Polyethylene bags, often with a twist-tie or clip closure (or heat-sealed for extended-shelf-life products)",
+        "Shelf Life": "3–5 days (no preservative); 7–14 days (with calcium propionate, FSSAI-permitted level)"
+      },
+      "description": "Loaves must cool sufficiently before slicing/packaging to prevent condensation inside the bag, which would otherwise create a localized high-moisture zone ideal for mold growth",
+      "defects": "Packaging while still warm → condensation-driven mold growth at the bag's interior surface, often the actual cause of bread molding faster than expected",
+      "fssaiImpact": "FSSAI labelling: full ingredient list (including any preservatives/emulsifiers, which determine NOVA 3 vs NOVA 4 classification), FSSAI license, MFG/EXP date, net weight"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk in the baked product itself — baking temperatures (>90°C internal) destroy vegetative pathogens; risk is primarily from post-bake handling contamination"
+    ],
+    "spoilage": [
+      "Rope-forming Bacillus subtilis (causes sticky, stringy crumb texture with a distinctive fruity/fermented off-odor — a well-documented bakery spoilage issue, especially in warm/humid climates)",
+      "Penicillium and Aspergillus spp. (visible mold, the most common visible spoilage sign in bread within days of baking if preservatives are absent or packaging seal fails)",
+      "Rhizopus stolonifer ('black bread mold' — fast-growing, fuzzy grey-black colonization)"
+    ],
+    "storage": "Cool, dry, sealed packaging at ambient temperature (NOT refrigerated — refrigeration actually accelerates starch retrogradation/staling compared to room temperature storage, a counterintuitive but well-established bread-science fact). Shelf life: 3–5 days (preservative-free, ambient); 7–14 days (with permitted preservatives). Freezing (-18°C) is the most effective method to halt both staling and mold growth for longer storage."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excess potassium bromate use (historically used as a dough improver/oxidizing agent, now banned/restricted in India due to carcinogenicity concerns)",
+      "detection": "Chemical residue testing (iodometric or HPLC methods); regulatory testing led to FSSAI's 2016 ban on potassium bromate in bread-making",
+      "health": "Potassium bromate is classified as a possible human carcinogen (IARC Group 2B); its ban in Indian bread is a clear regulatory food-safety action, not just a quality issue"
+    },
+    {
+      "adulterant": "Undeclared or excess preservative (e.g. calcium propionate beyond permitted limits) to extend shelf life without disclosure",
+      "detection": "HPLC quantification of preservative levels against FSSAI permitted maximums",
+      "health": "Calcium propionate itself is FSSAI-permitted at controlled levels; the concern is exceeding permitted limits or non-declaration, both labelling/safety-margin violations"
+    }
+  ],
+  "storage": "Cool, dry, sealed",
+  "shelfLife": "5–7 days",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Bread Schedule (A.07.01 and related). Potassium bromate banned in bread-making in India since 2016 (FSSAI directive following a 2016 CSE study). Calcium propionate permitted as a preservative at controlled levels (FSS Food Additive Regulations). Legal Metrology Act governs declared net weight accuracy.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1549931319-a545177afb13?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

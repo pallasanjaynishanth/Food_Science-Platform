@@ -1,0 +1,176 @@
+{
+  "id": "turmeric",
+  "slug": "turmeric",
+  "name": "Turmeric (Whole)",
+  "scientificName": "Curcuma longa L.",
+  "nova": 1,
+  "icon": "🟡",
+  "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&auto=format&fit=crop",
+  "origin": "South Asia (likely the Indian subcontinent); cultivated and used in India for over 4,000 years, deeply embedded in Ayurvedic medicine, religious ritual, and cuisine; India produces roughly 75–80% of the world's turmeric, with Telangana, Maharashtra, and Tamil Nadu as major growing states",
+  "category": "Spices & Condiments",
+  "subcategory": "ground",
+  "overview": "Turmeric is a NOVA 1 spice rhizome — harvested, boiled/cured, dried, and (for whole turmeric) polished, with no substances added. Its color and most-studied bioactive compound is curcumin, a curcuminoid with notably poor natural bioavailability (the body absorbs very little unmodified curcumin), which is why turmeric is traditionally consumed with black pepper (piperine inhibits curcumin's rapid metabolic breakdown) and fat (curcumin is fat-soluble).",
+  "nutrition": {
+    "moisture": 11.4,
+    "protein": 6.3,
+    "fat": 5.1,
+    "ash": 6.8,
+    "fibre": 2.6,
+    "carbs": 67.8
+  },
+  "labValues": {
+    "moisture": 11.4,
+    "protein": 6.3,
+    "fat": 5.1,
+    "ash": 6.8,
+    "fibre": 2.6,
+    "carbs": 67.8
+  },
+  "qualityParameters": [
+    {
+      "name": "Curcumin Content",
+      "fssai": "Min 2% (BIS/Spices Board standard for turmeric, whole or powder)",
+      "unit": "% by weight",
+      "principle": "Curcumin is the primary coloring and most-studied bioactive curcuminoid; content is the key quality/authenticity benchmark and varies significantly by variety and growing region",
+      "method": "HPLC quantification (ASTA/ISO method) or UV-Vis spectrophotometry against a curcumin standard",
+      "typical": "2–8% depending on variety (e.g. Alleppey turmeric, grown in Kerala, is internationally recognized for notably high curcumin content, often 4–5%+)"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 10% (BIS standard, whole/dried turmeric)",
+      "unit": "%",
+      "principle": "Controls storage stability and prevents mold growth; turmeric rhizomes are harvested at high moisture (~70-80%) and must be cured/dried down substantially",
+      "method": "Air oven method or moisture meter",
+      "typical": "8–10% (well-dried turmeric)"
+    },
+    {
+      "name": "Volatile Oil Content",
+      "fssai": "Min 4% v/w (BIS standard)",
+      "unit": "% v/w",
+      "principle": "Contributes aroma distinct from curcumin's color/taste contribution; declines with storage age",
+      "method": "Clevenger apparatus steam distillation",
+      "typical": "4–7%"
+    },
+    {
+      "name": "Lead Chromate / Other Heavy-Metal-Based Color Adulteration",
+      "fssai": "Heavy metal limits apply under FSS Contaminants Regulations; lead chromate specifically prohibited as an additive",
+      "unit": "mg/kg (lead content)",
+      "principle": "Lead chromate has historically been used (illegally) to artificially brighten turmeric's yellow color and increase apparent weight — a serious, well-documented adulteration practice rather than a theoretical risk",
+      "method": "ICP-MS or AAS for lead quantification; specific colorimetric/chemical tests for chromate presence",
+      "typical": "Lead must be below FSSAI contaminant limits; ANY detected lead chromate addition is a clear violation, not a tolerance/limit question"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🟡",
+      "specs": {
+        "Timing": "7–9 months after planting, when leaves yellow and dry (indicating rhizome maturity)",
+        "Equipment": "Hand-digging or mechanical diggers to lift rhizomes from soil"
+      },
+      "description": "Mature rhizome clumps are dug up once the above-ground foliage has senesced, indicating the underground rhizome has reached full development",
+      "defects": "Premature harvest → underdeveloped rhizomes with lower curcumin content; harvest in wet/muddy conditions → increased soil contamination requiring more intensive cleaning",
+      "fssaiImpact": "Harvest maturity directly affects final curcumin content, the core quality/regulatory benchmark"
+    },
+    {
+      "step": "Cleaning",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Washing to remove adhering soil, sometimes followed by a brief immersion/scrubbing step",
+        "Purpose": "Remove field soil before curing — critical given turmeric's documented Salmonella contamination risk pathway through unhygienic field/drying conditions"
+      },
+      "description": "Thorough washing reduces soil-borne contamination risk before the rhizomes proceed to curing and drying",
+      "defects": "Inadequate washing → retained soil and associated microbial/pathogen load carried into subsequent processing stages",
+      "fssaiImpact": "This step is a meaningful food-safety control point given documented spice-category Salmonella contamination concerns"
+    },
+    {
+      "step": "Curing (Boiling)",
+      "icon": "🔥",
+      "specs": {
+        "Method": "Boiling fresh rhizomes in water (sometimes with added turmeric powder/leaves in traditional practice, though plain water boiling is standard for commercial processing) for 45–60 minutes",
+        "Purpose": "Gelatinize starch, ensure uniform color distribution throughout the rhizome, reduce raw odor, and soften tissue for more efficient drying"
+      },
+      "description": "Boiling is a traditional and still-standard step that improves color uniformity and reduces the drying time needed, while also providing some degree of surface decontamination via heat",
+      "defects": "Under-boiling → uneven color, longer drying time required, raw/bitter taste retained; over-boiling → excessive softening, nutrient/curcumin loss into the boiling water",
+      "fssaiImpact": "Proper curing improves both quality (color uniformity, the key visual/market quality trait) and provides some food-safety benefit through heat treatment"
+    },
+    {
+      "step": "Drying",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Sun-drying on clean mats/concrete floors (traditional, dominant) or mechanical drying (50–60°C) at larger operations",
+        "Time": "10–15 days (sun-drying) until rhizomes become hard and brittle",
+        "Target Moisture": "8–10%"
+      },
+      "description": "Drying reduces moisture from the boiled rhizome's elevated water content down to a storage-stable level, with the characteristic hard, dense 'turmeric finger' forming as the tissue dehydrates",
+      "defects": "Drying on unhygienic surfaces → genuine contamination risk (the same concern documented for other ground/sun-dried spices); inadequate drying → mold/mycotoxin risk during storage",
+      "fssaiImpact": "Drying surface hygiene and adequate moisture reduction are critical food-safety control points, paralleling the same concerns documented for black pepper processing"
+    },
+    {
+      "step": "Polishing",
+      "icon": "✨",
+      "specs": {
+        "Method": "Mechanical drum polishing (tumbling dried rhizomes against each other or abrasive surfaces) to remove the outer rough skin layer and produce a smooth, bright appearance",
+        "Purpose": "Improve visual market appeal of whole dried turmeric fingers"
+      },
+      "description": "A purely cosmetic mechanical step (no substances added in legitimate processing) that smooths the rough outer skin for better market presentation of whole turmeric",
+      "defects": "This step has NO legitimate role for adding color/brightness chemically — any color-enhancement beyond simple mechanical polishing (e.g. lead chromate or dye addition, sometimes fraudulently combined with this stage) is the adulteration practice described above, not a normal part of polishing",
+      "fssaiImpact": "This is the specific processing stage where illegal color-adulteration has historically been introduced in some bad-actor supply chains, making it a key regulatory inspection focus point"
+    },
+    {
+      "step": "Grinding & Packaging (for Turmeric Powder)",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Pulverizing mills (for powder production)",
+        "Packaging": "Whole fingers: jute/PP bags (bulk), retail pouches; Powder: moisture-barrier laminate pouches, often with minimal headspace",
+        "Shelf Life": "2–3 years (whole, properly stored); 12–18 months (ground powder)"
+      },
+      "description": "Whole dried turmeric is either packaged directly or ground into powder, with powder requiring more protective packaging given its greater susceptibility to both quality decline and the adulteration risks noted above",
+      "defects": "Poor moisture-barrier packaging on powder → faster curcumin/volatile oil degradation and increased mold risk if moisture regain occurs",
+      "fssaiImpact": "FSSAI/BIS labelling: curcumin content declaration increasingly emphasized given adulteration history, FSSAI license, MFG/packing date; heavy metal contaminant testing is a standard regulatory inspection focus for turmeric specifically"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (documented contamination risk in dried spices broadly, including turmeric, especially when curing/drying occurs in unhygienic conditions)",
+      "Aflatoxin-producing Aspergillus spp. and Ochratoxin A-producing fungi (both are recognized contamination risks if turmeric is inadequately dried or stored at elevated humidity)"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold growth above ~10% moisture)",
+      "Insect infestation in poorly sealed storage"
+    ],
+    "storage": "Cool, dry, airtight, away from light. RH <65%. Whole turmeric (dried 'fingers'/rhizome pieces) retains quality for 2–3 years if properly stored; ground turmeric powder is more susceptible to both quality decline (curcumin/volatile oil degradation with light/air exposure) and, if from a compromised source, the adulteration risks noted above — buying whole turmeric and grinding as needed, or sourcing powder from a verified/tested supplier, both reduce practical adulteration exposure."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Lead chromate (PbCrO₄) added to brighten color and increase weight — this is one of the most serious and well-documented spice adulteration issues globally, with significant public health research attention on turmeric specifically",
+      "detection": "ICP-MS/AAS lead quantification; specific chromate ion testing; visual inspection for unnaturally bright/uniform yellow color",
+      "health": "Lead is a potent neurotoxin with no safe exposure threshold, particularly harmful to child neurodevelopment; chromium (VI) is also carcinogenic. This is a genuinely severe food-safety issue, not a minor quality concern — it has been the subject of major public health investigations in multiple countries including India and Bangladesh"
+    },
+    {
+      "adulterant": "Metanil Yellow or other unauthorized synthetic dyes added to enhance/standardize color",
+      "detection": "Paper chromatography, HPLC, or simple chemical spot tests (concentrated HCl turns metanil-yellow-adulterated turmeric a pink/violet color)",
+      "health": "Metanil Yellow is a non-permitted industrial dye associated with neurotoxicity and is banned for food use; this is a serious adulteration practice with direct health consequences"
+    },
+    {
+      "adulterant": "Starch or chalk powder added to increase weight in turmeric powder specifically",
+      "detection": "Iodine test for starch (blue-black color); acid-insoluble ash testing for excessive mineral/chalk content",
+      "health": "Primarily economic fraud diluting the genuine spice content, though the foreign material itself may also introduce other contamination risks"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "2–3 years",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Spices Schedule. BIS standard for turmeric: moisture max 10%, curcumin min 2%, volatile oil min 4% v/w. Lead chromate and other unauthorized colorants strictly prohibited under FSS Act 2006 — subject to significant regulatory enforcement attention given documented widespread contamination findings in market surveys. Heavy metal (lead) limits under FSS (Contaminants, Toxins & Residues) Regulations 2011.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

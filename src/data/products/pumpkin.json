@@ -1,0 +1,154 @@
+{
+  "id": "pumpkin",
+  "slug": "pumpkin",
+  "name": "Pumpkin",
+  "scientificName": "Cucurbita moschata Duchesne (the most common pumpkin/squash type cultivated and consumed in India, often locally called 'kaddu' or 'sitaphal' in various regions, distinct from Cucurbita pepo which is more common in some other global contexts)",
+  "nova": 1,
+  "icon": "🎃",
+  "image": "https://images.unsplash.com/photo-1506917728037-b6af01a7d403?w=600&auto=format&fit=crop",
+  "origin": "Central/South America; pumpkin and related squash varieties are cultivated across India and notable among common vegetables for their unusually long storage potential when properly cured, owing to the thick, protective rind structure.",
+  "category": null,
+  "subcategory": null,
+  "overview": "Pumpkin is a NOVA 1 fruit-vegetable (botanically a fruit, culinarily treated as a vegetable, similar to the pattern already discussed for tomato, cucumber, and several other crops on this platform), harvested and cured with no substances added. It is notable among common vegetables for its genuinely exceptional storage life when mature and properly cured — whole, intact pumpkins can store for months at relatively simple ambient/cool conditions without refrigeration, a storage characteristic distinguishing it from most of the more rapidly perishable vegetables already covered on this platform, attributable to its thick rind and naturally lower water activity at the surface compared to thin-skinned produce.",
+  "nutrition": {
+    "moisture": 91.6,
+    "protein": 1,
+    "fat": 0.1,
+    "ash": 0.6,
+    "fibre": 0.5,
+    "carbs": 6.5
+  },
+  "labValues": {
+    "moisture": 91.6,
+    "protein": 1,
+    "fat": 0.1,
+    "ash": 0.6,
+    "fibre": 0.5,
+    "carbs": 6.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Rind Hardness (Maturity/Curing Indicator)",
+      "fssai": "Not regulated; key harvest-maturity and storage-readiness indicator",
+      "unit": "qualitative assessment (resistance to thumbnail pressure) or instrumental hardness testing",
+      "principle": "A hard rind that resists thumbnail penetration indicates proper maturity and readiness for extended storage; a soft, easily-penetrated rind indicates immaturity and poor storage potential — this is the standard, practical maturity/storage-readiness test for this crop",
+      "method": "Thumbnail pressure test (practical, widely used) or instrumental hardness measurement in research contexts",
+      "typical": "Hard, thumbnail-resistant rind in properly mature fruit suitable for extended storage"
+    },
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated; sweetness/quality indicator",
+      "unit": "°Brix",
+      "principle": "Reflects sugar content, contributing to flesh sweetness and culinary quality",
+      "method": "Refractometer on flesh juice",
+      "typical": "Variable by variety, generally moderate sweetness contributing to the vegetable's characteristic flavor in both savory and sweet culinary applications"
+    },
+    {
+      "name": "Flesh Color/Carotenoid Content",
+      "fssai": "Not regulated; nutritional/quality indicator",
+      "unit": "visual color assessment; carotenoid content quantifiable via HPLC",
+      "principle": "Deep orange flesh color reflects beta-carotene and other carotenoid content, similar in principle to the carotenoid-richness already discussed for carrot and orange-fleshed sweet potato on this platform",
+      "method": "Visual color assessment; HPLC carotenoid quantification in research contexts",
+      "typical": "Deep orange color generally associated with higher carotenoid content and is a positive quality marker"
+    },
+    {
+      "name": "Stem/Peduncle Condition",
+      "fssai": "Not regulated; storage-quality indicator",
+      "unit": "visual assessment",
+      "principle": "An intact, dried (not green/fresh-cut) stem attachment is associated with better storage potential — a damaged or missing stem creates an entry point for decay organisms, similar in underlying principle to stem-attachment considerations already discussed for several other fruits/vegetables on this platform",
+      "method": "Visual inspection",
+      "typical": "Intact, dried stem preferred for fruit intended for extended storage"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🎃",
+      "specs": {
+        "Maturity Indicator": "Rind hardness (thumbnail test) and stem drying/browning",
+        "Equipment": "Hand-cutting, leaving a portion of stem attached (cutting rather than pulling/breaking, to preserve stem integrity, similar in principle to the stem-attachment care already discussed for several other crops)"
+      },
+      "description": "Harvest timing targets full maturity (unlike several other vegetables on this platform harvested at an immature/tender stage) given that pumpkin's storage value specifically depends on rind hardness that only develops with full maturity",
+      "defects": "Harvesting immature fruit (soft rind) → poor storage potential, defeating one of this crop's primary practical advantages; stem damage during harvest → reduced storage life from the resulting decay-entry point",
+      "fssaiImpact": "No formal regulatory standard; full-maturity harvest timing is essential to realizing this crop's distinctive storage-life advantage"
+    },
+    {
+      "step": "Curing",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Exposure to warm, dry conditions (sometimes simply leaving harvested fruit in a warm, sunny location for a period) to further harden the rind and heal any minor surface wounds",
+        "Time": "Approximately 1-2 weeks of curing, conditions/duration varying by climate and specific practice",
+        "Temp": "Warm ambient conditions, ideally 25-30°C"
+      },
+      "description": "A relatively simple curing process (less technically elaborate than the specific controlled curing already discussed for sweet potato) that further hardens the rind and improves storage readiness",
+      "defects": "Inadequate curing → reduced storage potential and increased susceptibility to the rot organisms noted above",
+      "fssaiImpact": "Proper curing is an important, if relatively simple, determinant of this crop's exceptional storage-life potential"
+    },
+    {
+      "step": "Cleaning & Grading",
+      "icon": "🧹",
+      "specs": {
+        "Method": "Removal of field soil/debris and sorting by size and rind condition",
+        "Equipment": "Manual handling (predominant, given the fruit's substantial size and weight in many varieties)"
+      },
+      "description": "Basic cleaning and classification before storage or market dispatch",
+      "defects": "Rough handling causing rind damage → compromised storage potential",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level for size/quality classification"
+    },
+    {
+      "step": "Storage",
+      "icon": "📦",
+      "specs": {
+        "Storage Temp": "10–15°C, 50–70% RH (notably lower humidity preference than most vegetables)",
+        "Shelf Life": "2–6 months for properly matured, cured, intact fruit — among the longest of common vegetables covered on this platform"
+      },
+      "description": "This exceptional storage life, achievable under relatively simple ambient/cool-room conditions without requiring the more elaborate refrigerated cold-chain infrastructure many other vegetables on this platform depend on, is one of pumpkin's most practically valuable characteristics, particularly relevant in contexts with limited cold-storage infrastructure",
+      "defects": "Storage at excessive humidity (counter to this crop's lower-humidity preference) → increased rot risk despite otherwise favorable temperature conditions",
+      "fssaiImpact": "No specific regulatory storage mandate; this crop's favorable ambient storage characteristics are a recognized practical agricultural/food-security advantage, particularly valuable where refrigerated storage infrastructure is limited"
+    },
+    {
+      "step": "Processing (Cut/Prepared, Where Applicable)",
+      "icon": "🔪",
+      "specs": {
+        "Method": "Washing the exterior before cutting (similar in principle to the watermelon pre-cutting hygiene consideration already discussed), followed by cutting/peeling/portioning",
+        "Storage": "Refrigerate cut pieces at 4°C",
+        "Shelf Life": "5-7 days (cut, refrigerated)"
+      },
+      "description": "Once the protective rind barrier is breached through cutting, pumpkin transitions from its exceptional whole-fruit storage characteristics to a much more standard, shorter cut-produce shelf life requiring refrigeration",
+      "defects": "Inadequate exterior washing before cutting → surface contamination transferred to the cut flesh, similar to the watermelon principle already discussed",
+      "fssaiImpact": "FSSAI fresh-cut produce hygiene guidance applies once this product is cut, a meaningfully different food-safety consideration from the whole, intact, long-storing fruit"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally low documented direct pathogen-outbreak association for the whole, intact fruit given the thick protective rind; risk increases once cut and the protective barrier is breached, similar in principle to the cut-produce risk pattern already discussed for watermelon"
+    ],
+    "spoilage": [
+      "Various rot-causing fungi (Fusarium, Rhizopus spp.) particularly at any rind damage/injury sites or the stem-attachment point if compromised",
+      "Bacterial soft rot, primarily relevant once the rind is breached"
+    ],
+    "storage": "Whole, mature, properly cured pumpkin: 10–15°C, 50–70% RH (notably, LOWER humidity than most other vegetables already covered on this platform — excessive humidity can actually promote rot for this specific product given its different storage-physiology profile), 2–6 months — among the longest storage potentials of common vegetables. Once cut: refrigerate at 4°C and use within 5-7 days, since cutting breaches the protective rind barrier that is responsible for the whole fruit's exceptional storage characteristics."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive pesticide residue from conventional cultivation practices",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "Whole, mature, properly cured pumpkin: 10–15°C, 50–70% RH (notably, LOWER humidity than most other vegetables already covered on this platform — excessive humidity can actually promote rot for this specific product given its different storage-physiology profile), 2–6 months — among the longest storage potentials of common vegetables. Once cut: refrigerate at 4°C and use within 5-7 days, since cutting breaches the protective rind barrier that is responsible for the whole fruit's exceptional storage characteristics.",
+  "shelfLife": null,
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. Agmark grading standards (DACS) for fresh pumpkin/squash. Fresh-cut produce hygiene guidance becomes relevant once the whole fruit's protective rind is breached through cutting, given the meaningful shift in shelf-life/safety profile this represents for this particular crop.",
+    "note": null
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1506917728037-b6af01a7d403?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

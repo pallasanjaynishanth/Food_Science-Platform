@@ -1,0 +1,162 @@
+{
+  "id": "watermelon",
+  "slug": "watermelon",
+  "name": "Watermelon",
+  "scientificName": "Citrullus lanatus (Thunb.) Matsum. & Nakai",
+  "nova": 1,
+  "icon": "🍉",
+  "image": "https://images.unsplash.com/photo-1587049332298-1c42e83937a7?w=600&auto=format&fit=crop",
+  "origin": "Africa (Kalahari Desert region/sub-Saharan Africa, with wild ancestors still found there); widely cultivated across India, particularly valued as a summer-season fruit given its high water content and cooling perception",
+  "category": "Fruits",
+  "subcategory": null,
+  "overview": "Watermelon is a NOVA 1 fruit, harvested and graded with no substances added. It is composed of roughly 90-92% water, among the highest water content of common fruits, and is notable for being one of the few fruits where harvest-maturity assessment is genuinely difficult to determine from external appearance alone — since the fruit's appearance changes relatively little as it ripens compared to color-changing fruits, several indirect assessment techniques (the characteristic 'thump test' sound, ground-spot color, tendril dryness) have developed as practical, if imperfect, harvest-readiness indicators.",
+  "nutrition": {
+    "moisture": 91.5,
+    "protein": 0.6,
+    "fat": 0.2,
+    "ash": 0.3,
+    "fibre": 0.4,
+    "carbs": 7.2
+  },
+  "labValues": {
+    "moisture": 91.5,
+    "protein": 0.6,
+    "fat": 0.2,
+    "ash": 0.3,
+    "fibre": 0.4,
+    "carbs": 7.2
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated; the most reliable objective harvest-maturity/sweetness indicator for this fruit",
+      "unit": "°Brix",
+      "principle": "Since external visual cues are notably unreliable for watermelon maturity assessment, TSS testing (where feasible, e.g. via destructive sampling of a few fruits from a batch) provides the most objective sweetness/maturity confirmation available",
+      "method": "Refractometer on expressed juice from a sample fruit",
+      "typical": "10–12°Brix at good harvest maturity"
+    },
+    {
+      "name": "Ground Spot Color (Practical Field Indicator)",
+      "fssai": "Not regulated; traditional/practical harvest-readiness indicator",
+      "unit": "visual color assessment of the fruit's ground-contact spot",
+      "principle": "The fruit's underside ground-contact area typically changes from white/pale to a creamy yellow as the fruit matures — one of the more reliable, if still imperfect, non-destructive external maturity indicators commonly used by growers and consumers",
+      "method": "Visual inspection of the ground spot",
+      "typical": "Creamy yellow ground spot generally indicates good maturity; white/pale ground spot suggests immaturity"
+    },
+    {
+      "name": "Tendril Dryness (Practical Field Indicator)",
+      "fssai": "Not regulated; traditional harvest-readiness indicator",
+      "unit": "visual/tactile assessment of the nearest curling tendril on the vine",
+      "principle": "The small curling tendril nearest the fruit's stem typically dries and browns as the fruit reaches maturity — another traditional, practical (if imperfect) non-destructive maturity indicator",
+      "method": "Visual/tactile inspection",
+      "typical": "Dried, browned tendril generally associated with good maturity"
+    },
+    {
+      "name": "Flesh Firmness/Texture",
+      "fssai": "Not regulated; quality indicator",
+      "unit": "qualitative assessment (typically only assessable once cut)",
+      "principle": "Properly mature watermelon flesh should be firm yet juicy with a crisp texture, distinct from either underripe (hard, pale, less sweet) or overripe (mealy, watery, sometimes with internal voids) characteristics",
+      "method": "Visual/textural assessment upon cutting",
+      "typical": "Firm, crisp, deep-colored flesh in good-quality fruit"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🍉",
+      "specs": {
+        "Maturity Assessment": "Combination of ground-spot color, tendril dryness, and the characteristic 'thump test' (a dull, hollow sound when thumped indicates good maturity, versus a sharper sound for underripe fruit) — none individually fully reliable, so growers typically use multiple indicators together",
+        "Equipment": "Hand-cutting from the vine with care to leave a short stem attached"
+      },
+      "description": "Harvest-readiness assessment for this specific fruit is notably more challenging than for many other crops given the lack of dramatic external visual change during ripening — experienced growers rely on a combination of imperfect indirect indicators rather than any single definitive test",
+      "defects": "Misjudging maturity (a genuine, common practical challenge for this crop) → harvesting underripe fruit (pale, less sweet, hard) that will not improve post-harvest given the fruit's non-climacteric-like behavior in terms of sugar development",
+      "fssaiImpact": "No formal regulatory standard; harvest-maturity assessment difficulty is a recognized practical agronomic challenge specific to this crop"
+    },
+    {
+      "step": "Field Handling & Transport",
+      "icon": "🚚",
+      "specs": {
+        "Method": "Careful handling given the fruit's substantial size/weight and rind's susceptibility to impact damage/cracking during loading and transport",
+        "Equipment": "Padded transport containers or careful manual stacking practices"
+      },
+      "description": "Watermelon's size and the rind's vulnerability to impact damage make careful handling throughout transport a meaningful practical consideration distinct from smaller, more impact-resistant fruits",
+      "defects": "Impact damage during handling → rind cracking, creating entry points for spoilage organisms and significantly shortening practical shelf life",
+      "fssaiImpact": "No specific regulatory standard; handling care is purely a practical loss-prevention consideration given this fruit's particular size/fragility profile"
+    },
+    {
+      "step": "Washing & Grading",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Water washing to remove field soil",
+        "Criteria": "Size, shape uniformity, absence of cracks/damage, rind color/pattern characteristic of the variety",
+        "Equipment": "Manual sorting (predominant) or mechanical grading at larger operations"
+      },
+      "description": "Cleaning and classification into market grades based on external characteristics, since (as noted) internal quality assessment without destructive sampling remains imperfect for this crop",
+      "defects": "Including cracked/damaged fruit in market lots → rapid spoilage onset and potential cross-contamination risk to adjacent fruit",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level, based primarily on the external characteristics available for non-destructive assessment"
+    },
+    {
+      "step": "Storage & Distribution (Whole Fruit)",
+      "icon": "📦",
+      "specs": {
+        "Storage": "10–15°C, 90% RH",
+        "Shelf Life": "2–3 weeks (whole, intact fruit)",
+        "Transport": "Careful handling throughout to avoid impact damage given the fruit's size and rind fragility"
+      },
+      "description": "Whole watermelon's relatively good storage stability (compared to its very short post-cut shelf life) reflects the rind's effective protective barrier function while intact",
+      "defects": "Impact damage during distribution → significantly shortened shelf life and increased spoilage risk",
+      "fssaiImpact": "No specific regulatory storage mandate for whole fruit beyond general fresh-produce provisions"
+    },
+    {
+      "step": "Fresh-Cut Processing (Where Applicable)",
+      "icon": "🔪",
+      "specs": {
+        "Method": "Washing the whole fruit's exterior before cutting (critical, since any surface contamination can be transferred to the cut flesh by the cutting implement), followed by cutting/portioning",
+        "Packaging": "Sealed clamshells or wrap, refrigerated display/storage",
+        "Critical Control": "Refrigeration (4°C) immediately after cutting and limiting time-to-consumption given the documented elevated risk profile of cut watermelon"
+      },
+      "description": "Pre-cut watermelon products require notably more stringent hygiene and refrigeration control than whole fruit, given the genuine, documented elevated pathogen-growth risk once the protective rind barrier is removed and the high-moisture, near-neutral-pH flesh is exposed",
+      "defects": "Inadequate exterior washing before cutting → surface contamination transferred directly to the cut flesh; inadequate refrigeration post-cutting → significant pathogen-growth risk given the flesh's favorable growth conditions",
+      "fssaiImpact": "FSSAI fresh-cut produce hygiene guidance is particularly relevant for this specific product given its documented elevated risk profile once cut — a meaningfully different food-safety consideration from the whole, intact fruit"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (documented contamination risk for cut/fresh-cut watermelon specifically, given the high-moisture, near-neutral-pH flesh creating favorable conditions for bacterial growth once the protective rind is breached)",
+      "Listeria monocytogenes (relevant for pre-cut, refrigerated watermelon products in some documented international cases)"
+    ],
+    "spoilage": [
+      "Fusarium spp. and various soil-borne fungi causing fruit rot, particularly at any rind injury sites",
+      "Bacterial soft rot organisms, especially relevant once the rind is breached (cutting) given the flesh's high moisture and near-neutral pH",
+      "Natural over-ripening leading to mealy, watery texture — not microbial, but a common quality-decline pattern in overripe fruit"
+    ],
+    "storage": "Whole, uncut watermelon: 10–15°C, 90% RH, 2–3 weeks (whole fruit is relatively storage-stable given the intact rind's protective function). CRITICAL: once cut, watermelon must be refrigerated (4°C) and consumed within 3-4 days given the high-moisture, near-neutral-pH flesh's favorable conditions for bacterial growth once the protective rind barrier is removed — this is a much shorter, more safety-critical storage window than the whole fruit, a genuinely important practical distinction for this specific product."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Historically reported but largely unsubstantiated rumors of dye/chemical injection to enhance redness — a pattern of consumer concern similar to other 'injection' food-safety rumors periodically circulating, generally without strong supporting evidence of widespread actual practice",
+      "detection": "Visual inspection for unnatural uniformity; the practical/economic feasibility of fruit injection at any meaningful commercial scale is questionable, and this concern, while periodically raised, lacks the kind of substantiated evidence base that exists for documented adulteration practices covered elsewhere on this platform (e.g. milk, oil, spice adulteration)",
+      "health": "No strong evidence of widespread actual occurrence; included here primarily to note the distinction between well-documented adulteration risks (covered extensively elsewhere on this platform) and less-substantiated consumer-circulated concerns for this particular fruit"
+    },
+    {
+      "adulterant": "Excessive pesticide/fertilizer residue, a more practically substantiated concern than the dye-injection rumor",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening; nitrate testing for excessive fertilizer-related residue",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs — this is the more genuinely documented food-safety consideration for this crop compared to the less-substantiated injection concern"
+    }
+  ],
+  "storage": "10–15°C, 90% RH",
+  "shelfLife": "2–3 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Fruits Schedule. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. Fresh-cut produce hygiene guidance is particularly relevant for cut watermelon products given documented Salmonella/pathogen risk specifically associated with this product category once the protective rind is breached. Agmark grading standards (DACS) for fresh watermelon.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1587049332298-1c42e83937a7?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

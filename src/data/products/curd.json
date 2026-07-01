@@ -1,0 +1,191 @@
+{
+  "id": "curd",
+  "slug": "curd",
+  "name": "Curd / Dahi (Fermented Milk)",
+  "scientificName": "Fermented Milk (Streptococcus thermophilus + Lactobacillus delbrueckii)",
+  "nova": 3,
+  "icon": "🥛",
+  "image": "https://images.unsplash.com/photo-1598965402089-897ce52e8355?w=600&auto=format&fit=crop",
+  "origin": "India, Central Asia (>8000 years)",
+  "category": "Milk & Dairy",
+  "subcategory": "dairy_fermented",
+  "overview": "Curd (Dahi) is a NOVA 3 fermented milk product made by inoculating pasteurized milk with lactic acid bacteria (LAB) starter cultures. Only two ingredients: milk + live cultures. Fermentation converts lactose to lactic acid, lowering pH to 4.6, forming the characteristic gel structure via casein aggregation at the isoelectric point.",
+  "nutrition": {
+    "moisture": 85.1,
+    "protein": 3.1,
+    "fat": 4,
+    "ash": 0.8,
+    "fibre": 0,
+    "carbs": 3.4
+  },
+  "labValues": {
+    "moisture": 85.1,
+    "protein": 3.1,
+    "fat": 4,
+    "ash": 0.8,
+    "fibre": 0,
+    "carbs": 3.4
+  },
+  "qualityParameters": [
+    {
+      "name": "Titratable Acidity",
+      "fssai": "Min 0.6% as lactic acid",
+      "unit": "% lactic acid",
+      "principle": "LAB produce lactic acid from lactose; acidity > 0.6% ensures proper fermentation and pathogen control",
+      "method": "Titration with 0.1N NaOH; phenolphthalein; express as % lactic acid",
+      "typical": "0.6–1.2% (lactic acid)"
+    },
+    {
+      "name": "Total Solids (TS)",
+      "fssai": "Min 8.5% (cow curd)",
+      "unit": "%",
+      "principle": "Includes fat, protein, lactose, minerals. Low TS = water addition or skimming",
+      "method": "Gravimetric (105°C oven to constant weight) or Lactometer formula",
+      "typical": "12–16%"
+    },
+    {
+      "name": "Fat Content",
+      "fssai": "Min 3.0% (cow), Min 5.0% (buffalo)",
+      "unit": "%(m/m)",
+      "principle": "Critical for flavour and texture; Gerber method is standard industry test",
+      "method": "Gerber method (H₂SO₄ + amyl alcohol, centrifuge)",
+      "typical": "3.5–4.0% cow; 6–8% buffalo"
+    },
+    {
+      "name": "pH",
+      "fssai": "4.0–4.6 (set curd)",
+      "unit": "pH units",
+      "principle": "Proper fermentation; below 4.0 = over-acidification; above 4.6 = incomplete fermentation",
+      "method": "Calibrated glass electrode pH meter (25°C)",
+      "typical": "4.2–4.5"
+    },
+    {
+      "name": "Coliform Count",
+      "fssai": "Absent in 1 mL (pasteurized-based)",
+      "unit": "MPN/mL",
+      "principle": "Coliforms indicate post-pasteurization contamination; FSSAI mandates absence in 1 mL",
+      "method": "Most Probable Number (MPN) method; Brilliant Green Bile Broth",
+      "typical": "<10 MPN/g (good hygiene)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Milk Reception & Quality Check",
+      "icon": "🥛",
+      "specs": {
+        "Tests": "Organoleptic, Clot-on-boiling, MBRT, platform test, SNF/Fat check",
+        "Accepted Milk": "Min 3.0% fat, 8.5% SNF (cow)",
+        "Rejected": "Mastitis milk, antibiotic-positive (inhibits starter)",
+        "Equipment": "Lactometer, Gerber centrifuge, MBRT tubes"
+      },
+      "description": "Incoming milk quality verification before processing",
+      "defects": "Antibiotic residues → starter culture inhibition → fermentation failure",
+      "fssaiImpact": "Platform test mandatory; adulterated milk rejected under FSSAI standards"
+    },
+    {
+      "step": "Standardization",
+      "icon": "⚖️",
+      "specs": {
+        "Fat Target": "3.0% (cow type curd)",
+        "SNF Target": "8.5% min",
+        "Method": "Cream separation or skim milk addition",
+        "Equipment": "Cream separator, standardization tank"
+      },
+      "description": "Adjustment of fat and SNF to meet product standard and FSSAI requirements",
+      "defects": "Under-standardization → product non-compliance; consumer complaint",
+      "fssaiImpact": "FSSAI standard: A.02.06 — Dahi min fat and SNF specifications"
+    },
+    {
+      "step": "Pasteurization / Heat Treatment",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "HTST: 72°C/15 sec or Batch: 85–90°C/15–30 min (set curd typically uses higher heat)",
+        "Purpose": "Destroy pathogens, denature whey proteins (enhances gel firmness)",
+        "Equipment": "Plate heat exchanger or jacketed vat"
+      },
+      "description": "Thermal destruction of pathogens and partial denaturation of whey proteins for gel enhancement",
+      "defects": "Insufficient heat → pathogens survive; excess heat → cooked flavor, reduced L. monocytogenes kill",
+      "fssaiImpact": "Pasteurization mandatory under FSSAI for commercial dairy operations"
+    },
+    {
+      "step": "Inoculation with Starter Culture",
+      "icon": "🦠",
+      "specs": {
+        "Culture": "Streptococcus thermophilus + Lactobacillus delbrueckii subsp. bulgaricus",
+        "Inoculation Temp": "42–45°C",
+        "Inoculation Rate": "1–3% (v/v)",
+        "Equipment": "Culture tank, dosing pump"
+      },
+      "description": "Addition of thermophilic LAB starter cultures to initiate controlled lactic acid fermentation",
+      "defects": "Low inoculation rate → slow fermentation; wrong temp → culture inhibition",
+      "fssaiImpact": "Must use food-grade GRAS cultures; not permitted to use antibiotics or inhibitors"
+    },
+    {
+      "step": "Incubation / Fermentation",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "40–42°C",
+        "Time": "4–6 hours (until pH 4.5)",
+        "Target Acidity": "> 0.6% lactic acid",
+        "Target pH": "4.0–4.5",
+        "Equipment": "Incubation room/cabinet, thermostat control"
+      },
+      "description": "Temperature-controlled fermentation: LAB convert lactose → lactic acid → pH drops → casein coagulation at isoelectric point (pH 4.6) forming curd gel",
+      "defects": "Temp fluctuation → whey separation (syneresis); contamination → gas formation, off-flavors",
+      "fssaiImpact": "Critical CCP — fermentation temp and time control ensures safety"
+    },
+    {
+      "step": "Cooling & Packaging",
+      "icon": "❄️",
+      "specs": {
+        "Cooling Temp": "< 5°C (immediately post-set)",
+        "Packaging": "HDPE tubs (100g, 200g, 500g, 1 kg), cups",
+        "Shelf Life": "7–21 days at 4°C (commercial)",
+        "MAP": "Not typical; sealed to prevent contamination"
+      },
+      "description": "Rapid cooling to halt fermentation at target acidity, followed by filling and sealing",
+      "defects": "Insufficient cooling → over-acidification; contamination during filling → coliform counts",
+      "fssaiImpact": "Cold chain must be maintained from dispatch to retail; labeled with MFG and EXP dates"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Listeria monocytogenes (if post-acidification contamination)",
+      "Staphylococcus aureus (if milk not properly pasteurized)",
+      "Yersinia enterocolitica (in milk before fermentation)"
+    ],
+    "spoilage": [
+      "Yeasts (Kluyveromyces marxianus) — gassy, off-flavor",
+      "Molds (Penicillium spp.) — surface mold in open containers",
+      "Pseudomonas fragi — ropy texture, off-odor"
+    ],
+    "storage": "4°C refrigerated, sealed container, consume within 3–5 days. Do not freeze (ice crystal damage to gel structure). Keep away from cross-contamination sources."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Starch / Corn Flour addition (to increase viscosity)",
+      "detection": "Iodine solution: blue-black colour confirms starch. Microscopy: starch granules visible.",
+      "health": "Economically fraudulent; misleads composition labelling; potential allergens"
+    },
+    {
+      "adulterant": "Washing soda / Neutralizer (hides excess acidity)",
+      "detection": "Rosolic acid test: add few drops of 0.1% rosolic acid → red colour = alkali present. pH >6 = suspicious.",
+      "health": "Hides spoilage; GI irritant; masks pathogen growth indicators"
+    }
+  ],
+  "storage": "4°C refrigerated",
+  "shelfLife": "7–21 days",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — A.02.06 — Dahi: Min fat 3.0% (cow), 5.0% (buffalo), Min SNF 8.5%. Titratable acidity min 0.6% lactic acid. Coliforms: absent in 1 mL. SPC max 10,000 CFU/mL.",
+    "note": "Subject to FSS (Food Products Standards) Regulations 2011 product standards and FSS (Labelling & Display) Regulations 2020 labelling requirements."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1598965402089-897ce52e8355?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

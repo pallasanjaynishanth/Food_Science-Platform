@@ -1,0 +1,154 @@
+{
+  "id": "beetroot",
+  "slug": "beetroot",
+  "name": "Beetroot",
+  "scientificName": "Beta vulgaris L. (Garden Beet group)",
+  "nova": 1,
+  "icon": "🔴",
+  "image": "https://images.unsplash.com/photo-1593105544559-ecb03bf76f82?w=600&auto=format&fit=crop",
+  "origin": "Mediterranean/Western European coastal regions (the same wild ancestor species, Beta vulgaris, also gave rise to sugar beet and chard through separate selective breeding lineages — a genuinely interesting shared-ancestor relationship worth noting given sugar beet's major global sugar-industry role, distinct from this root-vegetable form)",
+  "category": null,
+  "subcategory": null,
+  "overview": "Beetroot is a NOVA 1 root vegetable, harvested and graded with no substances added. Its characteristic deep red-purple color comes from betalain pigments (distinct from the anthocyanin pigments responsible for color in many other red/purple fruits and vegetables already covered on this platform), and it is also notably rich in dietary nitrates — a compound class that has drawn particular research and sports-nutrition interest for its conversion to nitric oxide in the body, distinguishing beetroot's nitrate content from being purely the food-safety caution already discussed for spinach (where nitrate is framed primarily as an infant-feeding caution) to also being a feature actively highlighted in some marketing/dietary contexts.",
+  "nutrition": {
+    "moisture": 87.6,
+    "protein": 1.6,
+    "fat": 0.2,
+    "ash": 1.1,
+    "fibre": 2.8,
+    "carbs": 9.6
+  },
+  "labValues": {
+    "moisture": 87.6,
+    "protein": 1.6,
+    "fat": 0.2,
+    "ash": 1.1,
+    "fibre": 2.8,
+    "carbs": 9.6
+  },
+  "qualityParameters": [
+    {
+      "name": "Betalain Pigment Content",
+      "fssai": "Not regulated; quality/color indicator distinctive to this vegetable",
+      "unit": "mg/100g (betacyanin fraction primarily, the red-purple component)",
+      "principle": "Betalain content directly determines beetroot's characteristic deep color and is also of interest as a natural food-colorant source (beetroot extract is itself used as a permitted natural red colorant in some other food products) — content varies by variety and growing conditions",
+      "method": "Spectrophotometric extraction and quantification",
+      "typical": "Notably high in well-grown, properly mature roots, with some variety-dependent variation"
+    },
+    {
+      "name": "Nitrate Content",
+      "fssai": "Not specifically capped for fresh beetroot under FSSAI (similar regulatory gap to the one already discussed for spinach); EU regulates nitrate in some leafy vegetables but root vegetables like beetroot are generally treated somewhat differently in international nitrate-regulation frameworks",
+      "unit": "mg/kg fresh weight",
+      "principle": "Beetroot is a notably nitrate-accumulating crop, similar to spinach already covered on this platform, though the practical framing differs somewhat — beetroot's nitrate content is sometimes specifically sought after in sports-nutrition contexts (nitrate-to-nitric-oxide conversion) even as the same general infant-feeding caution discussed for spinach would technically apply",
+      "method": "Ion-selective electrode or HPLC nitrate quantification",
+      "typical": "Can be substantial, variable with growing/fertilization conditions, similar to the general pattern already discussed for spinach"
+    },
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated; quality/sweetness indicator",
+      "unit": "°Brix",
+      "principle": "Reflects sugar content, which is notably higher in beetroot than in many other common root vegetables — beetroot is, after all, taxonomically related to sugar beet, and this relatively high natural sweetness is a recognized characteristic of the vegetable",
+      "method": "Refractometer on expressed juice",
+      "typical": "Moderately high relative to many other root vegetables, reflecting the shared sugar-accumulation trait with its sugar-beet relative"
+    },
+    {
+      "name": "Firmness",
+      "fssai": "Not regulated; freshness indicator",
+      "unit": "hand-feel assessment",
+      "principle": "Firm, smooth-skinned roots indicate freshness; softening or wrinkled skin indicates progressing moisture loss",
+      "method": "Hand-feel assessment",
+      "typical": "Firm, smooth in fresh, good-quality roots"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🔴",
+      "specs": {
+        "Maturity Indicator": "Root diameter reaching target market size, typically 60–70 days after sowing depending on variety",
+        "Equipment": "Hand-pulling (smallholder) or mechanical harvesters (larger commercial operations)"
+      },
+      "description": "Roots are lifted once they reach target market size",
+      "defects": "Harvesting too mature → increasingly woody/fibrous texture and reduced eating quality; harvesting too immature → reduced yield and underdeveloped color/sweetness",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is a quality/yield-driven agronomic consideration"
+    },
+    {
+      "step": "Washing & Topping",
+      "icon": "🚿",
+      "specs": {
+        "Washing": "Water washing to remove adhering soil",
+        "Topping": "Removal of the green leafy top (if sold topped) or retention (if sold with greens attached, a format some markets specifically value, similar to how some root vegetable markets prefer leaf-attached presentation)",
+        "Equipment": "Washing lines, mechanical or manual topping"
+      },
+      "description": "Cleaning and, depending on market format, removal or retention of the leafy top",
+      "defects": "Inadequate washing → retained soil and associated microbial load",
+      "fssaiImpact": "Wash water quality is a meaningful food-safety consideration given this root vegetable's direct soil contact, similar to the principle already discussed for carrot"
+    },
+    {
+      "step": "Grading & Packing",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size, color uniformity, absence of cracks/disease/insect damage",
+        "Equipment": "Manual sorting (predominant) or mechanical grading at larger operations"
+      },
+      "description": "Sorting into market grades based on size and visual quality characteristics",
+      "defects": "Poor grading → mixed-quality batches with inconsistent market value",
+      "fssaiImpact": "Agmark grading standards apply at the wholesale market level"
+    },
+    {
+      "step": "Storage",
+      "icon": "📦",
+      "specs": {
+        "Storage Temp": "0–2°C, 95–98% RH",
+        "Shelf Life": "2–4 months under proper cold storage"
+      },
+      "description": "Cold storage leveraging beetroot's favorable storage characteristics among root vegetables, supporting extended market availability",
+      "defects": "Storage above recommended temperature → accelerated quality decline and soft rot development",
+      "fssaiImpact": "No specific regulatory storage mandate; proper cold storage is primarily a commercial quality/loss-reduction practice"
+    },
+    {
+      "step": "Processing (For Juice/Powder, Where Applicable)",
+      "icon": "🏭",
+      "specs": {
+        "Juice Route": "Washing, peeling, juicing, pasteurization (85-90°C) for packaged beetroot juice products",
+        "Powder Route": "Washing, slicing, dehydration (55-60°C), grinding for beetroot powder used as a natural colorant or nutritional supplement ingredient"
+      },
+      "description": "Beetroot's distinctive betalain pigment content makes it a recognized source for both direct juice/powder consumer products and as a natural food colorant ingredient supplied to other food manufacturers",
+      "defects": "Excessive processing temperature → betalain pigment degradation, reducing both the visual and (for colorant applications) functional value of the processed product",
+      "fssaiImpact": "Beetroot-derived natural colorant falls under FSSAI's permitted natural color additive framework when supplied as a colorant ingredient to other food products"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "E. coli and Salmonella spp. (standard root-vegetable soil-contact contamination risk, similar in principle to carrot already covered on this platform, given comparable growing/harvesting conditions)"
+    ],
+    "spoilage": [
+      "Sclerotinia sclerotiorum (white mold/watery soft rot, similar to the disease already noted for carrot)",
+      "Botrytis cinerea (grey mold)",
+      "Bacterial soft rot organisms, particularly relevant once the root's protective skin is breached"
+    ],
+    "storage": "0–2°C, 95–98% RH — beetroot stores well among root vegetables, similar in principle to carrot's favorable storage characteristics already documented on this platform. Shelf life 2–4 months under proper cold storage."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive pesticide/fertilizer residue from intensive cultivation practices",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening; nitrate testing for excessive fertilizer-related residue",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "0–2°C, 95–98% RH — beetroot stores well among root vegetables, similar in principle to carrot's favorable storage characteristics already documented on this platform. Shelf life 2–4 months under proper cold storage.",
+  "shelfLife": null,
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs under FSS (Contaminants, Toxins & Residues) Regulations 2011. Beetroot-derived betalain extract is a recognized natural colorant permitted under FSSAI food additive regulations when used as a colorant ingredient in other food products. Agmark grading standards (DACS) for fresh beetroot.",
+    "note": null
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1593105544559-ecb03bf76f82?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

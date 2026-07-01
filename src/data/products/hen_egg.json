@@ -1,0 +1,161 @@
+{
+  "id": "hen_egg",
+  "slug": "hen_egg",
+  "name": "Hen Egg (Fresh)",
+  "scientificName": "Gallus gallus domesticus (egg)",
+  "nova": 1,
+  "icon": "🥚",
+  "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=600&auto=format&fit=crop",
+  "origin": "Domesticated red junglefowl (Gallus gallus), Southeast/South Asia, over 7,000 years ago; eggs are one of the most universally consumed animal-derived foods globally",
+  "category": "Eggs",
+  "subcategory": "eggs",
+  "overview": "Hen egg is a NOVA 1 animal-source food — laid, collected, cleaned, and graded with no substances added. It is a uniquely self-contained, naturally packaged food with its own internal antimicrobial defenses (notably the protein lysozyme in the albumen/egg white, and the physical barrier of the shell and its cuticle coating), but it also carries a genuine, well-documented Salmonella risk specific to eggs (notably Salmonella Enteritidis, which can be present inside an apparently intact, clean egg via transovarian transmission from an infected hen, not just via shell contamination) — this distinction matters significantly for safe handling guidance.",
+  "nutrition": {
+    "moisture": 75.8,
+    "protein": 13.3,
+    "fat": 11.5,
+    "ash": 1,
+    "fibre": 0,
+    "carbs": 0.7
+  },
+  "labValues": {
+    "moisture": 75.8,
+    "protein": 13.3,
+    "fat": 11.5,
+    "ash": 1,
+    "fibre": 0,
+    "carbs": 0.7
+  },
+  "qualityParameters": [
+    {
+      "name": "Haugh Unit (Internal Quality/Freshness)",
+      "fssai": "Not regulated as a mandatory limit; widely used grading/freshness indicator",
+      "unit": "Haugh Units (calculated from albumen height and egg weight)",
+      "principle": "As an egg ages, the thick albumen (egg white) progressively thins (due to ongoing CO₂ loss through the shell and protein structural changes) — Haugh Unit directly quantifies this, providing the most widely used objective internal-quality/freshness metric",
+      "method": "HU = 100 × log(H − 1.7W^0.37 + 7.57), where H = albumen height (mm), W = egg weight (g)",
+      "typical": "Grade AA: HU ≥72 (very fresh); Grade A: HU 60–72; Grade B: HU <60 (lower quality, suitable for processing rather than premium retail)"
+    },
+    {
+      "name": "Air Cell Size",
+      "fssai": "Not regulated as a mandatory limit; quality grading parameter",
+      "unit": "mm depth",
+      "principle": "The air cell (air pocket at the egg's blunt end) enlarges over time as moisture evaporates through the shell — a larger air cell directly indicates an older egg, and can be assessed non-destructively via candling (shining light through the shell)",
+      "method": "Candling (visual transillumination) for non-destructive assessment",
+      "typical": "<4–5mm depth in fresh eggs, enlarging progressively with age/storage time"
+    },
+    {
+      "name": "Shell Quality (Cuticle Integrity)",
+      "fssai": "Not regulated as a mandatory limit; quality/safety-relevant parameter",
+      "unit": "qualitative visual/tactile assessment",
+      "principle": "The shell's outer cuticle layer is a natural antimicrobial barrier — washing practices (more common in some countries' commercial egg handling than in traditional Indian practice) can remove this cuticle, which is why washed eggs generally require refrigeration to compensate for the reduced natural barrier, while unwashed eggs with intact cuticle have historically been stored at room temperature in many traditional contexts",
+      "method": "Visual/tactile inspection; cuticle presence can be confirmed via specific staining methods in research contexts",
+      "typical": "Intact cuticle preferred for room-temperature storage practices; if washed, refrigeration becomes the appropriate safety-relevant storage recommendation"
+    },
+    {
+      "name": "Yolk Color/Index",
+      "fssai": "Not regulated; quality/consumer-preference indicator",
+      "unit": "Roche color fan scale (1–15) or yolk index ratio",
+      "principle": "Yolk color reflects the hen's diet (carotenoid-rich feed produces deeper orange/yellow color) rather than nutritional superiority per se — a common consumer misconception treats darker yolk color as indicating better quality/nutrition, though the relationship is primarily feed-composition-driven rather than a direct quality marker",
+      "method": "Roche color fan visual comparison or colorimeter measurement",
+      "typical": "Varies widely based on hen feed formulation; not itself a reliable freshness or safety indicator"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Collection",
+      "icon": "🥚",
+      "specs": {
+        "Method": "Hand collection (smaller operations) or automated belt collection systems (larger commercial layer operations)",
+        "Timing": "Frequent, regular collection minimizes the time eggs spend at ambient farm/coop temperature before cooling"
+      },
+      "description": "Eggs are gathered from laying hens — collection frequency and promptness directly affects how quickly eggs begin cooling toward storage temperature, which matters for both quality retention and limiting any potential pathogen proliferation window",
+      "defects": "Infrequent collection → eggs remain at warm ambient temperature longer, accelerating both quality decline and any contamination-related risk if present",
+      "fssaiImpact": "Collection practice is primarily a commercial quality/efficiency consideration rather than a directly regulated step"
+    },
+    {
+      "step": "Candling & Inspection",
+      "icon": "🔍",
+      "specs": {
+        "Method": "Shining a bright light through the egg (candling) to visually assess internal quality — checking for cracks, blood spots, internal abnormalities, and air cell size without breaking the shell",
+        "Equipment": "Candling light box or automated optical candling systems at larger facilities"
+      },
+      "description": "Non-destructive internal quality assessment that allows sorting/grading without physically opening the egg, checking for both quality issues (blood spots, abnormalities) and shell integrity (cracks, which significantly increase contamination risk)",
+      "defects": "Cracked eggs passing inspection → significantly elevated contamination risk since the shell's protective barrier is compromised, allowing more direct microbial entry pathways",
+      "fssaiImpact": "Crack detection and removal is a meaningful food-safety control point given how much the intact shell contributes to the egg's natural protective barrier"
+    },
+    {
+      "step": "Washing & Sanitizing (Where Used)",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Warm water washing (water temperature should exceed egg temperature to prevent contamination being drawn INTO the egg through the pores via a thermal-contraction effect) with approved sanitizer, common in larger commercial/export-oriented operations",
+        "Note": "Traditional Indian egg handling/retail more commonly does NOT wash eggs, relying instead on the intact natural cuticle as the protective barrier — this is a genuine, significant practice difference between washed-egg systems (e.g. US-style) and unwashed-egg systems (e.g. much of Europe and traditional India), each with different appropriate downstream storage-temperature guidance"
+      },
+      "description": "Washing practice fundamentally changes the egg's appropriate post-handling storage requirements — washing removes the protective cuticle (necessitating refrigeration to compensate), while unwashed eggs retain more of their natural barrier",
+      "defects": "Washing with water cooler than the egg's temperature → can actually draw contamination from the shell surface into the egg through the shell's microscopic pores via thermal contraction, a counterintuitive but well-documented food-science principle",
+      "fssaiImpact": "Whether eggs are washed or not in a given commercial system should directly inform the appropriate storage-temperature recommendation communicated to consumers/retailers"
+    },
+    {
+      "step": "Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Weight/size classification (small, medium, large, extra-large), shell quality, internal quality (via candling)",
+        "Equipment": "Weight-sorting grading lines (automated at scale) or manual sorting",
+        "Grades": "Size-based classification per trade/Agmark-equivalent standards for eggs"
+      },
+      "description": "Sorting into standardized size and quality grades for consistent market presentation and pricing",
+      "defects": "Inconsistent grading → mixed-size cartons and consumer dissatisfaction; including poor-quality eggs in premium grades → misrepresentation",
+      "fssaiImpact": "Grading underlies the size/quality classification typically declared on retail egg packaging"
+    },
+    {
+      "step": "Packaging & Distribution",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Molded pulp or plastic egg cartons/trays (retail), bulk crates (wholesale)",
+        "Storage Temp": "4°C refrigerated (recommended, particularly important for washed eggs); cooler-end ambient acceptable for short-term unwashed-egg traditional handling though refrigeration remains the safer practice in India's typically warm climate",
+        "Shelf Life": "3–5 weeks (refrigerated, from lay date)"
+      },
+      "description": "Final packaging and distribution, with the cold-chain consistency from this point through retail/consumer storage being the primary remaining quality/safety-relevant variable",
+      "defects": "Inconsistent or absent refrigeration through distribution and retail, particularly in India's warmer climate for much of the year, accelerates both quality decline and any contamination-related risk window",
+      "fssaiImpact": "FSSAI labelling: size/grade declaration, packing date, FSSAI license; the Egg/Fresh Food Safety guidance increasingly emphasizes consistent cold-chain handling given documented Salmonella risk considerations"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella enterica serovar Enteritidis (the most significant egg-specific pathogen concern — critically, this organism can be present INSIDE an apparently clean, intact egg via transovarian transmission from an infected hen's reproductive tract, meaning shell-surface cleanliness alone does not guarantee internal safety)",
+      "Salmonella Typhimurium and other serovars (shell-surface contamination route, distinct from the transovarian pathway)"
+    ],
+    "spoilage": [
+      "Pseudomonas spp. (can penetrate the shell given sufficient time/moisture and cause greenish discoloration and off-odor — 'green rot')",
+      "Various molds (black/pink/yellow rots, generally associated with shell-penetrating fungal growth under poor storage conditions)",
+      "Natural quality decline (thinning albumen, enlarging air cell) — not microbial spoilage, but the dominant practical 'freshness' consideration for most home/retail-timeframe egg consumption"
+    ],
+    "storage": "4°C refrigerated is the FSSAI/international food-safety-recommended practice, particularly important given the genuine, documented internal-Salmonella risk pathway that shell cleanliness alone cannot fully address — cooking eggs thoroughly (especially for vulnerable populations: young children, elderly, pregnant women, immunocompromised individuals) substantially reduces this risk since Salmonella is heat-sensitive. Shelf life: 3–5 weeks refrigerated from lay date (quality remains acceptable, though freshness/Haugh Unit progressively declines); much shorter if stored at room temperature, particularly in India's warmer ambient climate for much of the year."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Mislabeling of egg size/grade, or selling eggs beyond appropriate shelf-life as 'fresh'",
+      "detection": "Haugh Unit testing and candling for objective freshness assessment against label claims",
+      "health": "Primarily an economic/labelling-accuracy issue rather than acute toxicity, though significantly aged eggs do carry somewhat elevated spoilage-organism risk"
+    },
+    {
+      "adulterant": "Artificial/fake egg concerns (a recurring but largely unsubstantiated consumer-fear topic in various markets, India included, similar in pattern to 'plastic rice' rumors)",
+      "detection": "Visual/physical examination — genuine fake/synthetic eggs would show clearly distinguishable physical/chemical properties under basic testing; no credible widespread evidence supports this being an actual significant market issue despite periodic viral claims",
+      "health": "No confirmed major verified incidents; the persistent rumor itself, however, reflects genuine and reasonable underlying consumer concern about food authenticity broadly"
+    }
+  ],
+  "storage": "4°C refrigerated",
+  "shelfLife": "3–5 weeks (refrigerated)",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Animal-Origin Foods provisions. No specific compositional standard for fresh shell eggs beyond general food-safety/hygiene requirements, though grading/size classification follows trade-standard practice. Salmonella absence requirements apply specifically to processed/liquid egg products under FSS (Food Products Standards) Regulations 2011, reflecting that whole fresh shell eggs are handled under general fresh-food safety principles given the practical impossibility of guaranteeing zero risk in a naturally-produced, minimally processed animal food.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

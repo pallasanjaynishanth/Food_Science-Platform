@@ -1,0 +1,174 @@
+{
+  "id": "rice",
+  "slug": "rice",
+  "name": "Rice (Raw, Milled)",
+  "scientificName": "Oryza sativa L.",
+  "nova": 1,
+  "icon": "🍚",
+  "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&auto=format&fit=crop",
+  "origin": "Yangtze River Valley, China (domesticated ~8,000–9,000 years ago); India is among the earliest independent domestication centers",
+  "category": "Cereals & Millets",
+  "subcategory": null,
+  "overview": "Rice is the staple cereal for over half the world's population and India's single largest food crop by area. As milled white rice (NOVA 1), only the husk and bran layers are mechanically removed — no substances are added. Milling removes most of the fibre, B-vitamins, and minerals concentrated in the bran, which is why parboiling and fortification exist as separate interventions to retain or restore nutrients.",
+  "nutrition": {
+    "moisture": 13.7,
+    "protein": 6.8,
+    "fat": 0.5,
+    "ash": 0.6,
+    "fibre": 0.2,
+    "carbs": 78.2
+  },
+  "labValues": {
+    "moisture": 13.7,
+    "protein": 6.8,
+    "fat": 0.5,
+    "ash": 0.6,
+    "fibre": 0.2,
+    "carbs": 78.2
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 14% (raw milled rice)",
+      "unit": "%",
+      "principle": "Controls storage stability; above 14% promotes mold growth (Aspergillus, Penicillium) and insect infestation",
+      "method": "Air Oven Method (130°C/2h) or moisture meter (IS 4333 Part I)",
+      "typical": "12–13.5% (well-dried rice)"
+    },
+    {
+      "name": "Head Rice Yield (HRY)",
+      "fssai": "Min 50–60% (grade dependent, BIS IS 4407)",
+      "unit": "% of paddy weight",
+      "principle": "Proportion of whole, unbroken kernels recovered after milling; higher HRY = better milling quality and market value",
+      "method": "Laboratory huller + sieve classification of milled output",
+      "typical": "55–65% (good quality paddy)"
+    },
+    {
+      "name": "Broken Grain Percentage",
+      "fssai": "Max permissible varies by grade (BIS grading)",
+      "unit": "% by weight",
+      "principle": "Excess breakage during milling/handling lowers grade and price; affected by paddy moisture at milling and machine settings",
+      "method": "Manual/sieve separation of broken vs. whole kernels, weighed",
+      "typical": "<25% for premium grades; up to 40–50% for lower/economy grades"
+    },
+    {
+      "name": "Amylose Content",
+      "fssai": "Not regulated; declared for premium/specialty rice",
+      "unit": "% of starch",
+      "principle": "Determines cooking texture — high amylose (>25%) rice cooks firm and separate (e.g. Basmati); low amylose (<20%) gives soft, sticky texture (e.g. short-grain/glutinous types)",
+      "method": "Iodine colorimetric method (IS 6720) or near-infrared spectroscopy",
+      "typical": "20–25% (most non-glutinous Indian varieties)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Paddy Drying",
+      "icon": "☀️",
+      "specs": {
+        "Initial Moisture": "20–25% (harvest)",
+        "Target Moisture": "12–14%",
+        "Method": "Sun drying or mechanical dryer (50–55°C)"
+      },
+      "description": "Harvested paddy is dried to a safe moisture level for storage and milling, either by sun-drying on threshing floors or in mechanical dryers for large-scale operations",
+      "defects": "Uneven drying → cracked kernels during milling (increases broken rice %); over-drying → brittle grain",
+      "fssaiImpact": "Proper drying is the primary control against post-harvest aflatoxin development"
+    },
+    {
+      "step": "Cleaning & De-stoning",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Vibrating sieve cleaners, de-stoners, magnetic separators",
+        "Goal": "Remove straw, dust, stones, metal fragments, immature grains"
+      },
+      "description": "Removal of foreign matter and impurities from dried paddy before husking",
+      "defects": "Inadequate cleaning → stones/metal in final product (physical hazard), reduced milling efficiency",
+      "fssaiImpact": "Physical contaminant removal is a basic food-safety control point"
+    },
+    {
+      "step": "Husking (De-hulling)",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Rubber-roll husker or under-runner disc husker",
+        "Output": "Brown rice (bran layer intact) + husk (by-product)"
+      },
+      "description": "Mechanical removal of the outer husk, yielding brown rice — this step alone defines NOVA 1 brown rice as a product",
+      "defects": "Excess pressure → cracked/broken kernels; insufficient husking → incomplete husk removal requiring re-pass",
+      "fssaiImpact": "Husk by-product is used industrially as fuel/fiber; not a safety concern at this stage"
+    },
+    {
+      "step": "Whitening / Polishing",
+      "icon": "✨",
+      "specs": {
+        "Equipment": "Abrasive or friction-type whitening machines (multiple passes)",
+        "Output": "White milled rice + bran/polish (by-products)",
+        "Bran Removal": "Removes ~8–10% of brown rice weight"
+      },
+      "description": "Sequential abrasive removal of bran layers to produce white rice; this step removes most fibre, B-vitamins, and minerals concentrated in the bran",
+      "defects": "Over-polishing → excessive nutrient loss and breakage; under-polishing → residual bran specks, shorter shelf life due to retained oil",
+      "fssaiImpact": "This nutrient loss is the technical rationale behind FSSAI-mandated rice fortification (with iron, folic acid, B12) in government distribution schemes"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Equipment": "Length graders, color sorters (optical)",
+        "Criteria": "Whole vs. broken kernel separation, discoloration removal"
+      },
+      "description": "Separation of milled rice into grades based on kernel length, brokenness, and visual defects (discolored, chalky, or damaged grains)",
+      "defects": "Poor sorting → mixed-grade product, lower market value, inconsistent cooking behavior",
+      "fssaiImpact": "Grading underlies BIS/Agmark grade standards and influences consumer price tiers"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PP/HDPE woven sacks (25–50 kg bulk), laminated pouches (1–10 kg retail)",
+        "Storage MC": "<14%",
+        "RH": "<65%",
+        "Shelf Life": "12–24 months (white rice); 6–9 months (brown rice, due to bran oil rancidity)"
+      },
+      "description": "Bagging and storage under controlled humidity to prevent moisture regain, mold growth, and insect infestation",
+      "defects": "High-humidity storage → mold, caking, insect infestation; brown rice specifically prone to rancidity from retained bran oil",
+      "fssaiImpact": "FSSAI labelling: variety, FSSAI license, MFG/EXP or packing date, net weight, fortification declaration if applicable"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Bacillus cereus (cooked rice held warm — classic 'fried rice syndrome')",
+      "Aflatoxin-producing Aspergillus spp. if stored at high moisture/humidity"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold, musty odor at aw > 0.70)",
+      "Rice weevil (Sitophilus oryzae) and other storage insects (quality, not microbial, but often co-occurs)",
+      "Rancidity in rice bran layer if not removed (parboiled/brown rice more prone than fully milled white rice)"
+    ],
+    "storage": "Cool, dry godown at <14% moisture, RH <65%. Hermetic storage (sealed bags/silos) extends shelf life significantly. Cooked rice: cool within 1 hour and refrigerate — do not hold at warm/ambient temperature, since B. cereus spores can survive cooking and germinate rapidly between 15–50°C."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Plastic rice / synthetic rice rumors (largely unsubstantiated but tested)",
+      "detection": "Burn test — natural rice will not melt or produce a plastic smell; boiling test — synthetic rice would float and not soften normally; visual uniformity check",
+      "health": "No confirmed major incidents in India despite viral claims, but the perception drives consumer testing demand"
+    },
+    {
+      "adulterant": "Old/stale rice mixed with fresh, or low-grade rice mixed with premium Basmati",
+      "detection": "Grain length/shape measurement against BIS Basmati standards; DNA-based variety testing for Basmati authenticity (FSSAI mandates this for export)",
+      "health": "Primarily economic fraud rather than a direct health hazard, though mixed-quality batches may have inconsistent moisture and higher spoilage risk"
+    }
+  ],
+  "storage": "Cool, dry, sealed",
+  "shelfLife": "12–24 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Cereals and Cereal Products Schedule. BIS IS 4407 (rice grading), IS 6720 (amylose). Moisture max 14%. FSS (Fortification of Foods) Regulations 2018 — fortified rice with iron, folic acid, B12 mandatory in select government distribution schemes (ICDS, PDS, PM POSHAN).",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

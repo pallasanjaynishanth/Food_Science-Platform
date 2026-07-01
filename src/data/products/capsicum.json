@@ -1,0 +1,145 @@
+{
+  "id": "capsicum",
+  "slug": "capsicum",
+  "name": "Capsicum (Bell Pepper)",
+  "scientificName": "Capsicum annuum L. (sweet/bell pepper variety group)",
+  "nova": 1,
+  "icon": "🫑",
+  "image": "https://images.unsplash.com/photo-1566842600175-97dca489844f?w=600&auto=format&fit=crop",
+  "origin": "Mexico/Central America; the sweet bell pepper variety group (lacking the capsaicin pungency of chili peppers, despite being the same species) was developed through selective breeding and is now grown globally, with significant Indian cultivation particularly in protected/greenhouse conditions for premium quality and extended growing seasons",
+  "category": "Vegetables",
+  "subcategory": "fruit_veg",
+  "overview": "Capsicum (bell pepper) is a NOVA 1 fruit-vegetable, harvested and graded with no substances added. Notably, despite belonging to the same species (Capsicum annuum) as many hot chili peppers, bell peppers lack capsaicin almost entirely due to a recessive genetic trait selectively bred into this variety group — a genuinely distinct genetic/breeding story from simply being 'mild chilies.' Color (green, red, yellow, orange) primarily reflects ripeness stage rather than different varieties in many cases — green peppers are the same fruit harvested earlier than fully ripe red/yellow/orange peppers, which is why red bell peppers are typically sweeter and more expensive (longer time on the plant, lower yield per growing cycle).",
+  "nutrition": {
+    "moisture": 93.9,
+    "protein": 0.9,
+    "fat": 0.3,
+    "ash": 0.5,
+    "fibre": 1.7,
+    "carbs": 2.9
+  },
+  "labValues": {
+    "moisture": 93.9,
+    "protein": 0.9,
+    "fat": 0.3,
+    "ash": 0.5,
+    "fibre": 1.7,
+    "carbs": 2.9
+  },
+  "qualityParameters": [
+    {
+      "name": "Color/Ripeness Stage",
+      "fssai": "Not regulated; market-classification and quality indicator",
+      "unit": "visual color classification (green, red, yellow, orange)",
+      "principle": "Reflects the fruit's ripeness at harvest — green peppers are harvested immature, while red/yellow/orange peppers have been allowed to fully ripen on the plant, accumulating more sugar (sweeter taste) and different carotenoid profiles (different colors, different antioxidant compound types) in the process",
+      "method": "Visual color assessment against standardized maturity/color charts",
+      "typical": "All colors are botanically valid harvest stages of the same general fruit type; market price typically reflects the longer growing time and lower yield-per-cycle associated with fully-ripened colored peppers versus green"
+    },
+    {
+      "name": "Vitamin C Content",
+      "fssai": "Not regulated; nutritional indicator",
+      "unit": "mg/100g",
+      "principle": "Bell peppers, particularly red/ripened ones, are an exceptionally good vitamin C source — often exceeding citrus fruits on a per-100g basis — though content declines with storage time and cooking, similar to other vitamin-C-rich produce",
+      "method": "Titration with DCPIP or HPLC",
+      "typical": "Notably high, particularly in red/fully-ripened peppers compared to green; declining over storage and with cooking"
+    },
+    {
+      "name": "Firmness/Turgidity",
+      "fssai": "Not regulated; freshness indicator",
+      "unit": "hand-feel assessment or penetrometer",
+      "principle": "Firm, crisp, glossy-skinned peppers indicate freshness; wrinkling or softening (particularly near the stem) indicates progressing moisture loss and quality decline",
+      "method": "Hand-feel assessment (predominant practical method) or instrumental firmness testing",
+      "typical": "Firm, glossy, well-filled (not wrinkled) in fresh, high-quality product"
+    },
+    {
+      "name": "Pesticide Residue (Notably Relevant Given Greenhouse/Protected Cultivation Practices)",
+      "fssai": "MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011",
+      "unit": "mg/kg (compound-specific)",
+      "principle": "Premium/export-grade capsicum is often grown under protected cultivation (greenhouse/polyhouse) conditions in India, which can involve different pest-management approaches than open-field cultivation — residue compliance remains equally important across both production systems",
+      "method": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "typical": "Should comply with FSSAI MRLs regardless of cultivation system"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🫑",
+      "specs": {
+        "Maturity Indicator": "Target color stage (green for immature harvest, or full color development for ripened-stage harvest) and size specification",
+        "Equipment": "Hand-picking with care to avoid stem damage (a stem-attached harvest, using scissors/clippers rather than pulling, is preferred to minimize damage that would accelerate post-harvest decay)"
+      },
+      "description": "Harvest timing is a deliberate choice between earlier (green, higher yield, faster turnaround) versus later (colored, sweeter, lower yield, longer growing time, premium pricing) harvest stages — both represent legitimate, intentional harvest decisions rather than one being 'more correct' than the other",
+      "defects": "Pulling fruit rather than cutting the stem → torn stem attachment point, accelerating decay entry; harvesting before adequate size/color development for the intended market segment → reduced value",
+      "fssaiImpact": "No formal regulatory standard; harvest stage decision is purely a commercial/market-positioning choice"
+    },
+    {
+      "step": "Washing & Grading",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Water washing to remove field debris, followed by size/color/quality-based sorting",
+        "Equipment": "Washing lines, optical color/size sorters at larger commercial operations",
+        "Grades": "Size, color, and visual-quality based per Agmark and export-quality standards"
+      },
+      "description": "Cleaning and classification into market grades, with color-based sorting being particularly relevant given the price differentiation between green and fully-ripened colored peppers",
+      "defects": "Mixed-grade lots → inconsistent pricing/market positioning",
+      "fssaiImpact": "Grading standards underlie both domestic wholesale and export-quality classification, the latter being particularly relevant given capsicum's significant role in India's fresh vegetable export sector"
+    },
+    {
+      "step": "Waxing (Optional, Premium/Export Grade)",
+      "icon": "✨",
+      "specs": {
+        "Method": "Thin food-grade wax application",
+        "Purpose": "Reduce moisture loss and enhance visual appeal for extended-distance distribution, particularly relevant for export-oriented or premium domestic retail product"
+      },
+      "description": "An optional finishing step for premium/export-grade product, addressing moisture retention during longer distribution chains",
+      "defects": "Excessive/non-food-grade wax application → the adulteration concern noted above",
+      "fssaiImpact": "FSSAI permits specific food-grade waxes at controlled levels"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Corrugated fiberboard cartons with tray inserts (premium/export), perforated plastic bags or crates (domestic retail)",
+        "Storage Temp": "7–10°C",
+        "Shelf Life": "2–3 weeks under proper storage — among the better-storing common fresh vegetables"
+      },
+      "description": "Capsicum's relatively favorable storage characteristics (versus more rapidly-perishable vegetables) support a somewhat more flexible distribution timeline than crops like spinach or green peas",
+      "defects": "Storage below the optimal range for extended periods → some chilling-related quality decline, though notably less severe a concern than for cucumber/brinjal",
+      "fssaiImpact": "No specific regulatory storage mandate, though export-quality protocols often specify storage/transport temperature ranges"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (documented contamination risk in peppers internationally in some outbreak investigations, typically traced to irrigation water or field contamination rather than the fruit's inherent properties)"
+    ],
+    "spoilage": [
+      "Botrytis cinerea (grey mold, particularly at the stem/calyx area)",
+      "Alternaria spp. (dark lesions, particularly on fruit with any skin damage)",
+      "Erwinia/Pectobacterium spp. (bacterial soft rot)",
+      "Natural moisture loss and stem-end shriveling — the most common practical quality-decline sign consumers observe"
+    ],
+    "storage": "7–10°C, 90–95% RH — like several other Solanaceae/related fruit-vegetables discussed in this platform, capsicum shows some chilling sensitivity below this range (though notably less severe than cucumber or brinjal). Shelf life 2–3 weeks under proper storage — genuinely one of the better-storing common fresh vegetables, particularly for thicker-walled, well-matured fruit."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Wax coating beyond permitted limits to enhance glossy appearance, similar in principle to the apple/cucumber waxing concern",
+      "detection": "Visual inspection for unnaturally excessive shine; chemical wax-type identification if non-food-grade substitution suspected",
+      "health": "Non-food-grade wax substitution represents a food-safety violation when detected, distinct from FSSAI-permitted legitimate food-grade wax use"
+    }
+  ],
+  "storage": "7–10°C, 90–95% RH",
+  "shelfLife": "2–3 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs: FSS (Contaminants, Toxins & Residues) Regulations 2011, particularly relevant given capsicum's significant protected-cultivation (greenhouse) production segment in India. Food-grade wax coating permitted under FSS Food Additive Regulations at controlled levels. Agmark grading and export-quality standards govern market classification, the latter notably relevant given capsicum's substantial role in Indian fresh vegetable exports.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1566842600175-97dca489844f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

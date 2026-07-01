@@ -1,0 +1,177 @@
+{
+  "id": "black_pepper",
+  "slug": "black_pepper",
+  "name": "Black Pepper (Whole)",
+  "scientificName": "Piper nigrum L.",
+  "nova": 1,
+  "icon": "⚫",
+  "image": "https://images.unsplash.com/photo-1599909533730-f4d3a3a9e5b3?w=600&auto=format&fit=crop",
+  "origin": "Malabar Coast, Kerala, India (the historic 'Spice Coast'); central to ancient and medieval spice trade routes connecting India to Rome, the Arab world, and later European colonial trade",
+  "category": "Spices & Condiments",
+  "subcategory": null,
+  "overview": "Black pepper is a NOVA 1 spice — the dried, unripe berry (peppercorn) of a flowering vine, harvested and naturally dried with no substances added. Often called the 'King of Spices,' it remains economically and culturally central to Kerala, which produces the majority of India's crop. Its pungency comes from piperine, an alkaloid distinct from the capsaicin that makes chili peppers hot — the two 'peppers' are botanically unrelated.",
+  "nutrition": {
+    "moisture": 10.5,
+    "protein": 11.5,
+    "fat": 3.3,
+    "ash": 4.5,
+    "fibre": 13,
+    "carbs": 57.2
+  },
+  "labValues": {
+    "moisture": 10.5,
+    "protein": 11.5,
+    "fat": 3.3,
+    "ash": 4.5,
+    "fibre": 13,
+    "carbs": 57.2
+  },
+  "qualityParameters": [
+    {
+      "name": "Piperine Content",
+      "fssai": "Min 2% (BIS/Spices Board standard for black pepper)",
+      "unit": "% by weight",
+      "principle": "Piperine is the primary pungency-contributing alkaloid; its concentration directly determines black pepper's characteristic heat and is a key quality/authenticity benchmark",
+      "method": "HPLC quantification (ASTA/ISO method)",
+      "typical": "3.5–9% depending on variety, growing region, and maturity at harvest"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 12% (whole black pepper, BIS standard)",
+      "unit": "%",
+      "principle": "Controls storage stability; above this level promotes mold growth (particularly relevant given black pepper's susceptibility to ochratoxin-producing fungi if improperly dried)",
+      "method": "Air oven method or moisture meter (ISO 939 toluene distillation method also used for spices)",
+      "typical": "10–11% (well-dried, properly stored pepper)"
+    },
+    {
+      "name": "Volatile Oil Content",
+      "fssai": "Min 1% v/w (BIS standard, whole black pepper)",
+      "unit": "% v/w",
+      "principle": "Volatile oil contributes the characteristic aroma (distinct from piperine's pungency); oil content declines with storage age and improper drying/storage conditions",
+      "method": "Clevenger apparatus steam distillation (ISO 6571)",
+      "typical": "1.5–3.5% in fresh, well-processed pepper"
+    },
+    {
+      "name": "Non-Volatile Ether Extract",
+      "fssai": "Min 6% (BIS standard)",
+      "unit": "% w/w",
+      "principle": "Reflects total extractable oleoresin content, encompassing both pungency and flavor compounds — a broader quality indicator than piperine alone",
+      "method": "Soxhlet extraction with diethyl ether",
+      "typical": "6–10%"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🫛",
+      "specs": {
+        "Maturity Indicator": "When 1–2 berries on the spike turn from green to red/yellow (full red ripening is avoided for black pepper since it's processed from the still-unripe/just-turning stage)",
+        "Equipment": "Hand-picking of entire fruit spikes",
+        "Timing": "Typically December–March in Kerala's main growing season"
+      },
+      "description": "Spikes are harvested at the point where berries are still predominantly green but beginning to show the first color change — black pepper is specifically made from unripe berries (unlike white pepper, which uses fully ripe berries with the outer skin removed)",
+      "defects": "Harvesting too early (fully green) → lower piperine content, weaker pungency; harvesting too late (fully ripe/red) → moves toward white pepper character and is less suited to standard black pepper processing",
+      "fssaiImpact": "Harvest timing directly determines final piperine/volatile oil content, the core quality benchmarks under BIS standards"
+    },
+    {
+      "step": "Threshing (Berry Separation)",
+      "icon": "⚙️",
+      "specs": {
+        "Method": "Manual rubbing/treading or mechanical thresher to separate individual berries from the spike",
+        "Purpose": "Free individual peppercorns from the fruit spike structure before drying"
+      },
+      "description": "Mechanical or manual separation of the small round berries from the woody spike they grow on",
+      "defects": "Damage to berries during rough threshing → increased susceptibility to mold during subsequent drying",
+      "fssaiImpact": "Gentle handling at this stage reduces downstream spoilage risk"
+    },
+    {
+      "step": "Blanching (Optional, for Color Uniformity)",
+      "icon": "🌡️",
+      "specs": {
+        "Method": "Brief hot water immersion (80–90°C, a few seconds to ~1 minute) — used by some processors to accelerate and even out the black color development",
+        "Purpose": "Promote rapid, uniform enzymatic browning during the subsequent drying stage"
+      },
+      "description": "A brief heat treatment some processors use to encourage faster, more uniform darkening of the berry skin during drying, though traditional sun-drying without blanching remains widespread",
+      "defects": "Excessive blanching → can damage the berry, affecting final piperine/oil retention",
+      "fssaiImpact": "This step is process-optional rather than a regulatory requirement"
+    },
+    {
+      "step": "Drying",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Sun-drying on clean mats/concrete floors (traditional, dominant method) or mechanical drying (40–50°C) at larger commercial operations",
+        "Time": "5–7 days (sun-drying) until berries shrivel and darken to the characteristic black, wrinkled peppercorn appearance",
+        "Target Moisture": "10–12%"
+      },
+      "description": "Drying causes the green berry skin to enzymatically darken to black while shrinking and wrinkling — this transformation from green berry to black peppercorn happens entirely during this drying stage, not through any added coloring",
+      "defects": "Drying on unhygienic surfaces (bare ground, exposed to animals) → genuine Salmonella/fecal contamination risk, a documented concern in informal spice drying practices; inadequate drying → mold risk, including ochratoxin-producing species",
+      "fssaiImpact": "Drying surface hygiene and achieving adequate moisture reduction are the two most critical food-safety control points in black pepper processing"
+    },
+    {
+      "step": "Cleaning & Grading",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Sieves, air classifiers, density separators, optical color sorters at larger operations",
+        "Criteria": "Removal of stalks, light/empty berries, foreign matter; grading by berry density/size (heavier, denser berries generally indicate higher piperine/oil content)"
+      },
+      "description": "Mechanical cleaning and grading to remove extraneous plant matter and classify peppercorns by quality grade",
+      "defects": "Poor cleaning → elevated foreign matter content exceeding BIS acid-insoluble ash limits",
+      "fssaiImpact": "BIS grading standards (e.g. Spices Board India quality grades like MG1, Garbled, Ungarbled) apply at this stage"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Food-grade jute/PP bags (bulk export/wholesale), laminated pouches or glass/PET containers (retail)",
+        "Storage Condition": "Cool, dry, airtight, away from light",
+        "Shelf Life": "2–3 years (whole peppercorns, properly stored); 6–12 months (ground pepper)"
+      },
+      "description": "Final packaging chosen to protect against moisture regain and light exposure, both of which degrade volatile oil content and overall quality over time",
+      "defects": "Inadequate moisture barrier → mold risk during storage/transport, particularly in humid climates",
+      "fssaiImpact": "FSSAI/BIS labelling: grade declaration, FSSAI license, MFG/packing date; ochratoxin A limits apply as a contaminant-monitoring requirement"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. (a recognized contamination risk in dried spices broadly, including pepper, due to potential fecal contamination during drying on open ground/unhygienic surfaces)",
+      "Bacillus cereus (spores can survive drying and persist in dried spice products)"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold growth, particularly the ochratoxin-producing species, if moisture exceeds ~12% during storage)",
+      "Insect infestation (weevils, beetles) in poorly sealed/stored lots — a quality rather than microbial concern but often co-occurring"
+    ],
+    "storage": "Cool, dry, airtight, away from light. RH <65%. Whole peppercorns retain quality (pungency, aroma) for 2–3 years if properly stored; ground pepper loses volatile oil/aroma much faster (6–12 months) due to greater surface area exposure — whole peppercorns ground just before use retain significantly more flavor than pre-ground pepper."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Papaya seeds (dried, dark, similarly-sized) mixed into whole black peppercorns — a long-documented classic spice adulteration",
+      "detection": "Visual/microscopic examination (papaya seeds have a distinct wrinkled surface texture and lack the characteristic peppercorn ridging); float test in water can sometimes separate due to density differences; chemical test for absence of piperine in suspected foreign seeds",
+      "health": "Primarily economic fraud and dilution of the genuine spice's pungency/value; papaya seeds themselves are not acutely toxic but the substitution is a clear food-fraud violation"
+    },
+    {
+      "adulterant": "Light berries/dust/spent pepper waste mixed back into the lot, or excessive stalks/foreign plant matter",
+      "detection": "Visual inspection for non-uniform appearance, excessive light/empty berries; ash content testing (BIS specifies acid-insoluble ash limits to flag excessive extraneous matter)",
+      "health": "Reduces actual spice concentration delivered per gram purchased; primarily an economic/quality issue"
+    },
+    {
+      "adulterant": "Ochratoxin A contamination from inadequately dried or improperly stored pepper",
+      "detection": "HPLC with fluorescence detection or ELISA screening for ochratoxin A",
+      "health": "Ochratoxin A is nephrotoxic and a probable carcinogen (IARC Group 2B); FSSAI regulates permissible limits in spices including black pepper given documented contamination risk in humid post-harvest handling conditions"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "2–3 years",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Spices Schedule. BIS standard for black pepper: moisture max 12%, piperine min 2%, volatile oil min 1% v/w, non-volatile ether extract min 6%. Ochratoxin A limit under FSS (Contaminants, Toxins & Residues) Regulations 2011. Spices Board of India grading standards (MG1, Garbled, Ungarbled grades) apply at the trade level.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1599909533730-f4d3a3a9e5b3?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

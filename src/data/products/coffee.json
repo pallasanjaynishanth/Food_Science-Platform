@@ -1,0 +1,173 @@
+{
+  "id": "coffee",
+  "slug": "coffee",
+  "name": "Coffee (Roasted, Ground)",
+  "scientificName": "Coffea arabica L. / Coffea canephora (robusta) Pierre ex A.Froehner",
+  "nova": 2,
+  "icon": "☕",
+  "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&auto=format&fit=crop",
+  "origin": "Ethiopian highlands (Coffea arabica); cultivation/trade history dates to 15th century Yemen, spread globally via Ottoman and colonial trade routes",
+  "category": "Beverages",
+  "subcategory": null,
+  "overview": "Roasted ground coffee is a NOVA 2 processed culinary ingredient — green coffee beans are roasted (transforming flavor/aroma via Maillard reaction and pyrolysis) and ground, with no substances added, then used to brew a beverage rather than consumed directly. India is a significant producer, primarily of Robusta and Arabica from Karnataka, Kerala, and Tamil Nadu (the traditional South Indian coffee belt), often grown under shade in intercropped systems.",
+  "nutrition": {
+    "moisture": 5,
+    "protein": 13,
+    "fat": 15,
+    "ash": 4.5,
+    "fibre": 0,
+    "carbs": 62.5
+  },
+  "labValues": {
+    "moisture": 5,
+    "protein": 13,
+    "fat": 15,
+    "ash": 4.5,
+    "fibre": 0,
+    "carbs": 62.5
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 5% (BIS/FSSAI standard for roasted ground coffee)",
+      "unit": "%",
+      "principle": "Controls shelf stability and prevents mold growth; roasting itself drives moisture down from ~10–12% (green bean) to ~2–3% immediately post-roast, equilibrating slightly upward during storage",
+      "method": "Air oven method (105°C to constant weight) or moisture analyzer",
+      "typical": "3–5% (properly stored roasted ground coffee)"
+    },
+    {
+      "name": "Caffeine Content",
+      "fssai": "Not capped for plain roasted coffee; declared on nutritional label",
+      "unit": "% or mg/100g",
+      "principle": "Arabica beans naturally contain less caffeine (~1.2–1.5%) than Robusta (~2.2–2.7%) — a key compositional difference driving blend formulation and flavor/strength profile",
+      "method": "HPLC quantification",
+      "typical": "1.2–1.5% (pure Arabica); 2.2–2.7% (pure Robusta)"
+    },
+    {
+      "name": "Total Ash",
+      "fssai": "Max 5% (BIS standard, roasted coffee)",
+      "unit": "% on dry basis",
+      "principle": "Reflects mineral content; also used as an adulteration check — excessive ash suggests extraneous mineral matter or non-coffee filler material",
+      "method": "Muffle furnace combustion (525°C)",
+      "typical": "3.5–4.5%"
+    },
+    {
+      "name": "Roast Degree (Color Value)",
+      "fssai": "Not regulated; quality/flavor parameter",
+      "unit": "Agtron color scale or visual roast classification",
+      "principle": "Roast degree directly determines flavor profile — light roasts retain more acidity/origin character, dark roasts develop more bitterness and roasted/smoky notes via deeper Maillard and caramelization reactions",
+      "method": "Agtron spectrophotometer or visual color-tile comparison",
+      "typical": "Light: Agtron 55–65; Medium: 35–45; Dark: <30"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cherry Harvesting & Processing",
+      "icon": "🍒",
+      "specs": {
+        "Method": "Wet (washed) processing — pulp removed, beans fermented briefly (12–36h) to remove mucilage, then washed and dried; or Dry (natural) processing — whole cherries sun-dried before hulling",
+        "Purpose": "Remove the fruit pulp/mucilage surrounding the green coffee bean"
+      },
+      "description": "Coffee cherries are processed to extract the green bean from the surrounding fruit, using either wet processing (cleaner, brighter flavor profile) or dry/natural processing (heavier body, fruitier notes)",
+      "defects": "Over-fermentation in wet processing → off-flavors (vinegary, overly sour); uneven drying in dry processing → mold risk on cherries",
+      "fssaiImpact": "This stage is the primary control point against Ochratoxin A development — proper, prompt drying to <12% bean moisture is critical"
+    },
+    {
+      "step": "Hulling & Grading (Green Bean)",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Hulling machines (remove parchment/dried pulp layer), size graders, density/color sorters",
+        "Grades": "Graded by bean size (screen size), density, and defect count per international/Indian Coffee Board grading standards"
+      },
+      "description": "Removal of the dried parchment layer and sorting of green beans by size, density, and visual defects before export/roasting",
+      "defects": "Poor sorting → mixed-quality lots with inconsistent roast behavior; high defect-bean content → off-flavors in final cup",
+      "fssaiImpact": "Coffee Board of India grading standards apply at this stage for both domestic and export quality classification"
+    },
+    {
+      "step": "Roasting",
+      "icon": "🔥",
+      "specs": {
+        "Temp": "Bean reaches 180–230°C internal temperature depending on target roast level",
+        "Time": "8–15 minutes (drum or fluid-bed roaster)",
+        "Moisture Change": "From ~10–12% (green bean) down to 2–3% (roasted bean)",
+        "Equipment": "Drum roaster or fluid-bed roaster with precise temperature/airflow control"
+      },
+      "description": "The single most flavor-determining step — heat drives the Maillard reaction and subsequent pyrolysis, developing hundreds of aroma/flavor compounds while darkening the bean and developing characteristic roasted notes",
+      "defects": "Under-roasting → grassy, sour, underdeveloped flavor; over-roasting/scorching → bitter, ashy, burnt notes and loss of origin character",
+      "fssaiImpact": "Roast profile (time-temperature curve) is the primary quality-control parameter monitored by roasters, typically via batch records and cupping (sensory) evaluation"
+    },
+    {
+      "step": "Cooling",
+      "icon": "🌬️",
+      "specs": {
+        "Method": "Forced air cooling immediately post-roast",
+        "Time": "3–5 minutes to ambient temperature",
+        "Purpose": "Halt the roasting reaction precisely at the target endpoint and prevent continued internal cooking from residual heat"
+      },
+      "description": "Rapid cooling locks in the roast profile achieved and prevents over-roasting from carryover heat within the bean mass",
+      "defects": "Slow cooling → continued roasting beyond intended endpoint, inconsistent batch-to-batch roast levels",
+      "fssaiImpact": "Consistent cooling is essential for roast-batch reproducibility in commercial operations"
+    },
+    {
+      "step": "Grinding",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Burr grinders (commercial scale) for consistent particle size",
+        "Grind Size": "Varies by intended brew method — coarse (French press/percolation, common in South Indian filter coffee) to fine (espresso)"
+      },
+      "description": "Mechanical reduction of roasted beans to the particle size appropriate for the intended brewing method, since grind size directly affects extraction rate and brew strength",
+      "defects": "Inconsistent particle size → uneven extraction (some particles over-extracted/bitter, others under-extracted/weak)",
+      "fssaiImpact": "Grind size is a quality/consumer-experience parameter rather than a regulated food-safety value"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Multi-layer foil/laminate pouches with one-way degassing valves (commercial), or simple sealed pouches/tins (retail)",
+        "Atmosphere": "Nitrogen flushing common in premium products to limit oxidative staling",
+        "Shelf Life": "12–18 months (sealed, ground); 18–24 months (sealed, whole bean — slower staling due to less exposed surface area)"
+      },
+      "description": "Sealing under conditions that minimize oxygen exposure, since coffee's volatile aroma compounds and oils oxidize progressively after roasting, with ground coffee staling faster than whole bean",
+      "defects": "Inadequate barrier packaging → rapid flavor staling, though this is a quality rather than safety concern",
+      "fssaiImpact": "FSSAI/BIS labelling: declared chicory percentage if blended, FSSAI license, MFG/roast date, net weight"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk — low moisture (aw <0.65) in properly roasted/dried coffee inhibits pathogen growth",
+      "Ochratoxin A risk originates at the GREEN (unroasted) bean stage if storage/drying was inadequate — roasting reduces but does not completely eliminate already-formed mycotoxin"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold) primarily a green-bean storage risk before roasting, not typically an issue in well-stored roasted ground coffee",
+      "Staling/rancidity of coffee oils (not microbial — oxidative loss of volatile aroma compounds is the dominant quality-loss mechanism for roasted coffee)"
+    ],
+    "storage": "Cool, dry, airtight, away from light. RH <60%. Roasted ground coffee is best consumed within 2–4 weeks of roasting for peak flavor (whole bean retains quality longer than pre-ground due to less surface area for oxidation); food safety shelf life (12–18 months sealed) is much longer than flavor-quality shelf life."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Chicory root (roasted and ground) mixed into coffee powder — historically common and still legally regulated in India as a declared blend category",
+      "detection": "Microscopic examination of cell structure (chicory has distinctive woody fiber structure absent in coffee); chemical tests for inulin (present in chicory, absent in coffee)",
+      "health": "Chicory itself is not harmful and is a long-established legal additive in Indian filter coffee blends IF properly declared (e.g. '70% coffee, 30% chicory'); the issue is undeclared/excess chicory sold as '100% pure coffee'"
+    },
+    {
+      "adulterant": "Date seed powder, tamarind seed powder, or other roasted plant material as undeclared bulking agents",
+      "detection": "Microscopic cell structure examination; caffeine content testing (a real coffee sample should show caffeine consistent with its declared Arabica/Robusta composition — diluted samples test low)",
+      "health": "Primarily economic fraud and nutritional misrepresentation rather than acute toxicity, though origin/safety of the undeclared filler material is unverified"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "6–9 months (ground); 12 months (whole bean)",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Coffee and Coffee Products Schedule. BIS standards for roasted coffee: moisture max 5%, total ash max 5%. Chicory-coffee blends must declare exact percentage composition (e.g. FSSAI mandates clear labelling distinguishing '100% coffee' from blended products). Coffee Board of India Act 1942 governs green coffee grading/quality at the producer level.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

@@ -1,0 +1,157 @@
+{
+  "id": "mushrooms",
+  "slug": "mushrooms",
+  "name": "Mushrooms (Button)",
+  "scientificName": "Agaricus bisporus (J.E.Lange) Imbach",
+  "nova": 1,
+  "icon": "🍄",
+  "image": "https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=600&auto=format&fit=crop",
+  "origin": "Europe (the white button mushroom is a cultivated selection of a wild species found across Europe and North America); commercial cultivation in India has grown significantly in recent decades, with substantial production concentrated in temperate/hill regions and increasingly in climate-controlled growing facilities elsewhere",
+  "category": null,
+  "subcategory": null,
+  "overview": "Button mushroom is a NOVA 1 fungal food (notably the only fungal/non-plant, non-animal food category covered as a primary product on this platform, distinct from the molds and yeasts covered as microorganisms elsewhere), harvested and graded with no substances added. Unlike plant vegetables, mushrooms lack chlorophyll and obtain nutrients by decomposing organic substrate (commercially, a prepared compost medium) rather than photosynthesis — this fundamentally different biology is reflected in cultivation practices that bear little resemblance to typical vegetable farming, more closely resembling a controlled-environment manufacturing process than traditional agriculture.",
+  "nutrition": {
+    "moisture": 91.1,
+    "protein": 3.1,
+    "fat": 0.3,
+    "ash": 0.9,
+    "fibre": 1,
+    "carbs": 3.3
+  },
+  "labValues": {
+    "moisture": 91.1,
+    "protein": 3.1,
+    "fat": 0.3,
+    "ash": 0.9,
+    "fibre": 1,
+    "carbs": 3.3
+  },
+  "qualityParameters": [
+    {
+      "name": "Cap Color/Browning",
+      "fssai": "Not regulated; freshness/quality indicator",
+      "unit": "visual color assessment",
+      "principle": "Fresh button mushrooms are white to cream-colored; browning (both surface bruising-type browning and the natural color the cap develops with age) is a key, readily visible freshness indicator for this specific product, given mushrooms' notably fast post-harvest browning tendency compared to many vegetables",
+      "method": "Visual inspection",
+      "typical": "White/cream in fresh product, progressively browning with age — a genuinely fast and visually obvious quality-decline indicator distinguishing mushroom freshness assessment from many other produce categories"
+    },
+    {
+      "name": "Cap Opening (Veil Status)",
+      "fssai": "Not regulated; maturity/freshness indicator",
+      "unit": "visual assessment of the gill-covering veil/membrane beneath the cap",
+      "principle": "Younger, fresher mushrooms have a tightly closed cap with the veil (thin membrane protecting the gills) intact; as the mushroom ages, the cap opens and the veil breaks, exposing darkening gills — this is one of the most reliable visual freshness/maturity indicators specific to this product",
+      "method": "Visual inspection of the cap underside",
+      "typical": "Closed cap with intact veil in fresh product; progressive opening with age/maturity"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Not regulated for fresh mushrooms; relevant for dried mushroom products",
+      "unit": "%",
+      "principle": "Fresh mushrooms have notably high moisture content, contributing to their characteristic rapid post-harvest quality decline and short shelf life",
+      "method": "Air oven method (for dried products)",
+      "typical": "~90-92% (fresh); processed/dried mushroom products are reduced to much lower, storage-stable moisture levels"
+    },
+    {
+      "name": "Firmness",
+      "fssai": "Not regulated; quality indicator",
+      "unit": "hand-feel assessment",
+      "principle": "Firm, slightly springy texture indicates freshness; sliminess or excessive softness indicates spoilage onset",
+      "method": "Hand-feel assessment",
+      "typical": "Firm in fresh product, becoming soft/slimy as spoilage progresses"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Substrate Preparation (Composting)",
+      "icon": "🌾",
+      "specs": {
+        "Method": "Specially formulated compost (typically based on agricultural residues like wheat straw combined with other organic materials) undergoes a controlled composting process before mushroom spawning",
+        "Time": "Several weeks of controlled composting",
+        "Purpose": "Create a nutrient-rich, properly conditioned growing substrate"
+      },
+      "description": "This substrate-preparation stage has no real parallel among the vegetable crops already covered on this platform — mushroom cultivation is fundamentally a controlled-decomposition process rather than traditional soil-based plant growing",
+      "defects": "Improperly prepared substrate → poor mushroom yield/quality or increased contamination by competing, undesired fungi/bacteria",
+      "fssaiImpact": "Substrate quality is the foundational determinant of the entire subsequent growing cycle's success, analogous in importance to the koji preparation stage already discussed for soy sauce fermentation"
+    },
+    {
+      "step": "Spawning & Casing",
+      "icon": "🦠",
+      "specs": {
+        "Method": "Mushroom spawn (mycelium grown on a carrier material, comparable in concept to how starter cultures are used in fermentation) is mixed into the prepared compost, followed later by application of a 'casing' layer (typically peat-based) on top",
+        "Temp": "Controlled, typically around 22-25°C during the mycelium colonization phase"
+      },
+      "description": "Introduction of the mushroom-producing fungal organism into the substrate, followed by the casing layer that triggers the transition from vegetative mycelium growth to the formation of actual mushroom fruiting bodies",
+      "defects": "Contamination by competing molds/bacteria during this stage → reduced yield and potential crop failure",
+      "fssaiImpact": "This stage's hygiene is critical to crop success, given the controlled-environment, decomposition-substrate nature of the growing process"
+    },
+    {
+      "step": "Cropping (Fruiting)",
+      "icon": "🍄",
+      "specs": {
+        "Temp": "Lowered to approximately 16-18°C to trigger and support fruiting body (mushroom) development",
+        "RH": "85-95%",
+        "Time": "Several weeks of cropping, typically across multiple successive harvest 'flushes'"
+      },
+      "description": "The controlled-environment growing room conditions support the formation and growth of the actual edible mushroom fruiting bodies from the colonized substrate",
+      "defects": "Inadequate temperature/humidity control → poor yield or quality issues in the developing mushrooms",
+      "fssaiImpact": "Environmental control precision is central to commercial mushroom cultivation, more closely resembling controlled-environment manufacturing than traditional field agriculture"
+    },
+    {
+      "step": "Harvesting",
+      "icon": "✂️",
+      "specs": {
+        "Method": "Hand-picking (twisting/cutting at the base) once caps reach target size, ideally while still closed/unopened for premium fresh-market quality",
+        "Timing": "Frequent harvesting passes given the rapid, continuous fruiting cycle and the importance of harvesting before cap-opening for best quality"
+      },
+      "description": "Careful hand-harvesting timed to capture mushrooms at the closed-cap stage valued for premium fresh-market quality, given how quickly the visual/textural freshness indicators discussed above change with continued maturation",
+      "defects": "Delayed harvest → cap opening and quality decline before the mushroom even leaves the growing facility",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is purely a quality-driven commercial consideration, notably time-sensitive given this crop's particularly fast maturation/quality-change cycle"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Perforated punnets/trays with breathable film (balancing some moisture retention against the need to avoid excessive condensation, which accelerates spoilage as noted above)",
+        "Storage Temp": "0–4°C, 90% RH",
+        "Shelf Life": "3–7 days — notably short even under good refrigerated conditions"
+      },
+      "description": "Packaging specifically balanced to avoid both excessive moisture loss (causing shriveling) and excessive condensation (accelerating sliming/spoilage), a more delicate balance than for many other vegetables given mushroom's particular spoilage characteristics",
+      "defects": "Excessive humidity/condensation in packaging → accelerated sliming and spoilage, a counterintuitive consideration relative to the 'more humidity is always better for produce storage' principle that applies to many other vegetables",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, packing date given this product's notably short shelf-life window"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Listeria monocytogenes (a documented contamination risk for mushrooms in some international surveillance/outbreak contexts, relevant given the cultivation substrate's organic-decomposition nature potentially harboring various microorganisms, and mushrooms' refrigerated storage/shelf life)",
+      "Generally low direct foodborne pathogen association compared to some other fresh produce categories, though the compost-substrate growing medium is a distinctive consideration relative to soil-grown vegetables"
+    ],
+    "spoilage": [
+      "Bacterial soft rot/sliming (various bacteria, causing the characteristic slimy texture and off-odor of spoiled mushrooms)",
+      "Natural rapid browning and cap-opening progression — not microbial, but the dominant, very fast visible quality-decline mechanism distinguishing mushroom shelf-life behavior from most vegetables already covered on this platform",
+      "Dry rot/shriveling if stored in conditions with inadequate humidity"
+    ],
+    "storage": "0–4°C, 90% RH (notably, mushrooms benefit from somewhat LOWER humidity than many other fresh vegetables — excessive moisture/condensation actually accelerates the sliming/spoilage process for this specific product, a distinguishing storage consideration). Shelf life is notably short — typically just 3–7 days even under good refrigerated conditions, among the shorter shelf lives of common fresh produce covered on this platform, given the combination of high moisture content and rapid natural browning/aging progression."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive use of bleaching/whitening treatment to mask early browning and extend apparent freshness",
+      "detection": "Visual inspection for unnaturally uniform/excessive whiteness; chemical residue testing if unauthorized bleaching agents are suspected",
+      "health": "Unauthorized bleaching agent residues carry potential irritant/toxicity concern and represent a food-safety violation when detected, distinct from any limited, properly regulated treatment"
+    }
+  ],
+  "storage": "0–4°C, 90% RH (notably, mushrooms benefit from somewhat LOWER humidity than many other fresh vegetables — excessive moisture/condensation actually accelerates the sliming/spoilage process for this specific product, a distinguishing storage consideration). Shelf life is notably short — typically just 3–7 days even under good refrigerated conditions, among the shorter shelf lives of common fresh produce covered on this platform, given the combination of high moisture content and rapid natural browning/aging progression.",
+  "shelfLife": null,
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables/Mushroom Schedule. No specific solanine/glycoalkaloid concern applicable given mushroom's fundamentally different (fungal, non-plant) biology from vegetables already covered on this platform. General fresh-produce hygiene and pesticide MRL provisions apply, though mushroom cultivation's controlled-substrate (compost-based) growing method differs meaningfully from soil-based vegetable cultivation in terms of relevant contamination pathways.",
+    "note": null
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

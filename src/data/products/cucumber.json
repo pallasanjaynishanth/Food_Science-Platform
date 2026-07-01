@@ -1,0 +1,163 @@
+{
+  "id": "cucumber",
+  "slug": "cucumber",
+  "name": "Cucumber",
+  "scientificName": "Cucumis sativus L.",
+  "nova": 1,
+  "icon": "🥒",
+  "image": "https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=600&auto=format&fit=crop",
+  "origin": "South Asia (likely India, where wild relatives are still found); cultivated for over 3,000 years and among the most widely grown vegetable crops globally",
+  "category": "Vegetables",
+  "subcategory": null,
+  "overview": "Cucumber is a NOVA 1 fruit-vegetable (botanically a fruit, culinarily treated as a vegetable, similar to tomato), harvested and graded with no substances added. It is composed of roughly 95% water, making it one of the lowest-calorie-density common vegetables, and its high water content combined with thin skin (in many varieties) makes it notably more prone to rapid moisture loss and wilting than many other vegetables — a meaningfully shorter practical shelf-life vegetable than its sturdy appearance might suggest.",
+  "nutrition": {
+    "moisture": 95.2,
+    "protein": 0.7,
+    "fat": 0.1,
+    "ash": 0.4,
+    "fibre": 0.5,
+    "carbs": 3
+  },
+  "labValues": {
+    "moisture": 95.2,
+    "protein": 0.7,
+    "fat": 0.1,
+    "ash": 0.4,
+    "fibre": 0.5,
+    "carbs": 3
+  },
+  "qualityParameters": [
+    {
+      "name": "Bitterness (Cucurbitacin Content)",
+      "fssai": "Not regulated; natural-compound quality indicator",
+      "unit": "qualitative taste assessment / instrumental where tested",
+      "principle": "Cucurbitacins are naturally occurring bitter compounds that can develop under environmental stress (heat, water stress, certain growing conditions) — modern commercial varieties are specifically bred for low cucurbitacin content, but bitterness can still occasionally occur, particularly concentrated near the stem end and in the skin",
+      "method": "Sensory evaluation (taste); specialized HPLC quantification in research contexts",
+      "typical": "Modern slicing varieties bred for minimal bitterness under normal growing conditions; stress conditions can still trigger some bitter compound development"
+    },
+    {
+      "name": "Firmness",
+      "fssai": "Not regulated; freshness/quality indicator",
+      "unit": "kgf (penetrometer) or hand-feel assessment",
+      "principle": "Firmness decline is the primary, most readily observable quality-loss indicator for cucumber given its high water content — a softening or slightly shriveled cucumber has typically lost significant water content even if not yet visibly spoiled",
+      "method": "Penetrometer or standard hand-feel firmness assessment",
+      "typical": "Firm, crisp texture in fresh product; softening progresses notably faster than in many other vegetables given the crop's high water content and generally thinner skin"
+    },
+    {
+      "name": "Skin Wax/Coating (Where Applied)",
+      "fssai": "FSSAI permits specific food-grade waxes at controlled levels, similar to apple",
+      "unit": "qualitative/visual; chemical identification if non-food-grade substitution suspected",
+      "principle": "Some commercial cucumber varieties (particularly slicing cucumbers, less so the thin-skinned 'salad'/Indian varieties) are waxed to reduce moisture loss during distribution, given the crop's inherent moisture-retention challenge",
+      "method": "Visual inspection; chemical wax-type identification if needed",
+      "typical": "Food-grade wax application is a legitimate, regulated practice when properly disclosed and within permitted material/level limits"
+    },
+    {
+      "name": "Seed Cavity Development",
+      "fssai": "Not regulated; maturity/quality indicator",
+      "unit": "qualitative visual assessment upon cutting",
+      "principle": "Over-mature cucumbers develop larger, more developed seeds and a more pronounced seed cavity, generally associated with declining eating quality (tougher texture, more bitter notes) compared to harvesting at the optimal immature-seed stage",
+      "method": "Visual cross-sectional inspection",
+      "typical": "Commercial harvest targets immature seed development for optimal eating quality"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🥒",
+      "specs": {
+        "Maturity Indicator": "Size and color reaching target market specification, harvested while seeds are still immature for optimal eating quality (commercial slicing cucumbers are picked well before full botanical/seed maturity)",
+        "Equipment": "Hand-picking (predominant) or mechanical harvesters for large-scale processing-destined crops",
+        "Timing": "Frequent harvesting (often every 1-2 days during peak season) since cucumbers continue rapid growth and can quickly exceed target size if not picked promptly"
+      },
+      "description": "Cucumbers are harvested at an immature stage relative to full botanical development — unlike many fruits where ripeness is the target, cucumber harvest deliberately targets an early developmental stage for optimal culinary quality",
+      "defects": "Delayed harvest → oversized, seedier, less desirable fruit; this crop's rapid growth rate makes harvest-timing discipline particularly important to avoid quality decline from simply waiting too long between picking passes",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is purely a quality-driven commercial practice"
+    },
+    {
+      "step": "Washing & Grading",
+      "icon": "🚿",
+      "specs": {
+        "Method": "Water washing to remove field soil, followed by size/quality-based sorting",
+        "Equipment": "Washing lines, size/visual graders",
+        "Grades": "Size and visual-quality based per Agmark standards"
+      },
+      "description": "Basic cleaning and classification into market grades, with washing also providing some surface-contamination reduction given cucumber's documented pathogen-contamination risk history",
+      "defects": "Contaminated wash water → cross-contamination risk, the same general concern documented for other fresh produce washed in shared water systems",
+      "fssaiImpact": "Wash water quality is a meaningful food-safety consideration given cucumber's documented international outbreak history"
+    },
+    {
+      "step": "Waxing (Optional, Commercial Slicing Varieties)",
+      "icon": "✨",
+      "specs": {
+        "Method": "Thin food-grade wax coating application, primarily used on slicing-type cucumbers intended for extended-distance distribution/storage (less commonly applied to thin-skinned varieties more typical of Indian markets)",
+        "Purpose": "Reduce moisture loss during distribution, addressing cucumber's inherent high-water-content/moisture-loss vulnerability"
+      },
+      "description": "An optional finishing step specifically addressing cucumber's characteristic rapid moisture loss, more commonly used for varieties/markets involving longer distribution chains",
+      "defects": "Excessive or non-food-grade wax application → the adulteration concern noted above",
+      "fssaiImpact": "FSSAI permits specific food-grade waxes at controlled levels when this practice is used"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Perforated plastic wrap or simple crates (allows some air circulation while reducing moisture loss)",
+        "Storage Temp": "10–13°C (NOT standard refrigerator temperature, given chilling-injury sensitivity)",
+        "Shelf Life": "1–2 weeks under proper storage conditions"
+      },
+      "description": "Storage temperature management is a genuinely important, somewhat counterintuitive consideration for this product — standard refrigeration (often colder than cucumber's optimal storage range) can actually accelerate quality decline through chilling injury rather than extending shelf life as it would for most produce",
+      "defects": "Storage below ~10°C for extended periods → chilling injury (pitting, water-soaked lesions, accelerated decay) — a frequently overlooked storage-temperature consideration similar to the same principle discussed for tomato",
+      "fssaiImpact": "No specific regulatory storage mandate, though this temperature consideration is an important practical post-harvest handling principle"
+    },
+    {
+      "step": "Processing (for Pickled Cucumber/Gherkins, where applicable)",
+      "icon": "🏭",
+      "specs": {
+        "Pre-treatment": "Washing, sorting, sometimes brining (salt solution soak) before final pickling",
+        "Pickling Method": "Vinegar/brine immersion with spices, sometimes combined with controlled fermentation",
+        "pH Target": "<4.6 for safe shelf-stable pickled product (acidified food classification)"
+      },
+      "description": "For pickled cucumber/gherkin production, the key food-safety control point is achieving and maintaining sufficient acidity (pH below 4.6) to prevent C. botulinum risk in the sealed jar/container format, similar in principle to the acidification requirement discussed for other low-acid vegetables processed into acidified pickled products",
+      "defects": "Inadequate acidification → low-acid product in a sealed format, creating genuine anaerobic botulism risk if not properly processed/validated",
+      "fssaiImpact": "FSSAI acidified-food safety standards (pH verification, proper sealed-container processing) apply to commercial pickled cucumber/gherkin products"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Salmonella spp. and E. coli (documented contamination risk in cucumber internationally, typically traced to contaminated irrigation/wash water or soil contact, with several notable outbreak investigations specifically implicating cucumber in various countries)",
+      "Listeria monocytogenes (relevant for pre-cut cucumber products under refrigeration)"
+    ],
+    "spoilage": [
+      "Pythium and Phytophthora spp. (water-soaked soft rot, often starting at the blossom end)",
+      "Erwinia spp. (bacterial soft rot)",
+      "Natural moisture loss and shriveling — not microbial, but the dominant practical quality-decline mechanism given cucumber's high water content"
+    ],
+    "storage": "10–13°C, 90–95% RH — notably, cucumber (like tomato) is chilling-sensitive and should NOT be stored at standard refrigerator temperatures below ~10°C for extended periods, since this causes pitting, water-soaking, and accelerated decay (chilling injury) rather than the expected shelf-life extension that colder storage provides for most produce. Shelf life: 1–2 weeks under proper (not-too-cold) storage; cut cucumber should be refrigerated and consumed within 1–2 days given its high water content's favorability to microbial growth once the protective skin barrier is breached."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive or non-food-grade wax coating to mask quality decline or extend apparent shelf life",
+      "detection": "Visual inspection for unnaturally glossy/uniform appearance; chemical wax identification if non-food-grade substitution suspected",
+      "health": "Non-food-grade wax substitution represents a genuine food-safety violation when it occurs, distinct from the FSSAI-permitted legitimate use of approved food-grade waxes"
+    },
+    {
+      "adulterant": "Excessive pesticide residue, given cucumber's susceptibility to various pests/diseases often prompting intensive spray programs",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs"
+    }
+  ],
+  "storage": "10–13°C, 90–95% RH",
+  "shelfLife": "1–2 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Vegetables Schedule. Pesticide MRLs: FSS (Contaminants, Toxins & Residues) Regulations 2011. Food-grade wax coating permitted under FSS Food Additive Regulations at controlled levels. Pickled cucumber/gherkin products fall under FSS (Food Products Standards) Regulations 2011 acidified-food provisions requiring pH <4.6 for shelf-stable sealed products. Agmark grading standards (DACS) for fresh cucumber.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

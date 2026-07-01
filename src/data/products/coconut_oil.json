@@ -1,0 +1,159 @@
+{
+  "id": "coconut_oil",
+  "slug": "coconut_oil",
+  "name": "Coconut Oil",
+  "scientificName": "Cocos nucifera L. (oil extracted from the dried kernel/copra or fresh kernel)",
+  "nova": 2,
+  "icon": "🥥",
+  "image": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop",
+  "origin": "Indo-Pacific region (exact origin debated between Indian Ocean and Pacific origin theories); central to coastal Indian cuisine and culture for millennia, particularly in Kerala, Tamil Nadu, Karnataka, and Goa",
+  "category": "Edible Oils",
+  "subcategory": "edible_oils",
+  "overview": "Coconut oil is a NOVA 2 processed culinary ingredient extracted from coconut kernel (either dried copra via expeller pressing, or fresh kernel via 'wet process'/cold extraction for virgin coconut oil) with no additives. It is distinctive among common cooking oils for its unusually high saturated fat content (~85-90%), dominated by medium-chain fatty acids (notably lauric acid), and its characteristic solid-at-room-temperature, melt-at-body-temperature physical behavior (melting point ~24-25°C) — a direct consequence of this fatty acid profile.",
+  "nutrition": {
+    "moisture": 0.2,
+    "protein": 0,
+    "fat": 99.5,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "labValues": {
+    "moisture": 0.2,
+    "protein": 0,
+    "fat": 99.5,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "qualityParameters": [
+    {
+      "name": "Iodine Value (IV)",
+      "fssai": "7–11 g I₂/100g (FSSAI standard for coconut oil)",
+      "unit": "g I₂/100g fat",
+      "principle": "Coconut oil's notably LOW iodine value (compared to most other edible oils, which typically range 80-140+) directly reflects its highly saturated fatty acid profile — this is one of the clearest distinguishing chemical fingerprints used to verify coconut oil authenticity",
+      "method": "Wijs method (AOAC 920.159)",
+      "typical": "7.5–10.5 g I₂/100g"
+    },
+    {
+      "name": "Saponification Value (SV)",
+      "fssai": "251–264 mg KOH/g (FSSAI standard)",
+      "unit": "mg KOH/g fat",
+      "principle": "Coconut oil's notably HIGH saponification value (versus most other oils' 188-196 range) reflects its predominance of short/medium-chain fatty acids (lower average molecular weight = more soap-forming groups per gram) — this is the other key chemical fingerprint distinguishing coconut oil",
+      "method": "Reflux with alcoholic KOH, back-titration (AOAC 920.160)",
+      "typical": "255–262 mg KOH/g"
+    },
+    {
+      "name": "Lauric Acid Content",
+      "fssai": "Not specifically mandated as a standalone limit, but characteristic of authentic composition",
+      "unit": "% of total fatty acids",
+      "principle": "Lauric acid (C12:0) is the single dominant fatty acid in coconut oil, distinctive among common edible oils — its high proportion drives much of coconut oil's unique physical (melting point) and some claimed physiological properties discussed in nutrition literature",
+      "method": "GC-FID fatty acid profile analysis",
+      "typical": "45–53% of total fatty acids"
+    },
+    {
+      "name": "Free Fatty Acid / Acid Value",
+      "fssai": "Max 0.2 mg KOH/g (refined, FSSAI standard); higher permitted for unrefined/virgin grades",
+      "unit": "mg KOH/g fat",
+      "principle": "Indicates hydrolytic rancidity from lipase activity, often related to copra (dried kernel) moisture/storage quality before extraction",
+      "method": "Titration with 0.1N KOH (AOAC 940.28)",
+      "typical": "<0.2 (refined); up to 2–3 (some traditional unrefined grades, FSSAI allows higher tolerance reflecting different processing intent)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Kernel Preparation",
+      "icon": "🥥",
+      "specs": {
+        "Copra Method": "Mature coconuts split, kernel dried (sun-drying or kiln-drying, 6-8% final moisture) to produce copra before extraction",
+        "Wet/Fresh Method (Virgin Coconut Oil)": "Fresh kernel is grated/ground and the oil extracted directly without a drying step, typically via cold-pressing or centrifugal/fermentation-based separation methods"
+      },
+      "description": "Two fundamentally different starting-material approaches exist: the traditional copra (dried kernel) route used for standard/commercial coconut oil, versus the fresh-kernel 'wet process' specifically used to produce virgin coconut oil with claimed superior flavor/nutrient retention",
+      "defects": "Poor copra drying (inadequate temperature control, contamination during drying) → quality degradation and aflatoxin risk, parallel to the groundnut/copra-specific concern noted for other oilseeds; for virgin oil, delayed processing of fresh kernel → quality decline before extraction",
+      "fssaiImpact": "FSSAI's distinct 'Virgin Coconut Oil' standard specifically requires the fresh-kernel extraction method (not derived from copra) to use that labelling claim"
+    },
+    {
+      "step": "Oil Extraction (Copra Route)",
+      "icon": "🔩",
+      "specs": {
+        "Method": "Expeller pressing of dried copra, sometimes followed by solvent extraction of the press cake for maximum yield recovery (similar two-stage approach to groundnut/mustard oil)",
+        "Equipment": "Continuous screw expeller; solvent extraction plant for cake processing",
+        "Output": "Crude coconut oil + coconut oil cake (by-product, used in animal feed)"
+      },
+      "description": "Mechanical (and optionally solvent-supplemented) extraction of oil from dried copra, broadly analogous to other oilseed extraction processes covered elsewhere in this platform",
+      "defects": "Excess heat during expelling → some quality/flavor degradation, though coconut oil's saturated fat profile makes it generally more heat-tolerant during processing than highly unsaturated oils",
+      "fssaiImpact": "Standard oilseed extraction food-safety controls (hexane residue limits, etc.) apply equally to coconut oil processing via this route"
+    },
+    {
+      "step": "Oil Extraction (Virgin/Wet Route)",
+      "icon": "💧",
+      "specs": {
+        "Method": "Cold-pressing of fresh grated kernel without heat, OR centrifugal separation of coconut milk into oil/water/solid fractions, OR controlled natural fermentation of coconut milk followed by oil separation (multiple traditional and modern variants exist)",
+        "Temp": "Typically kept below ~40-50°C to qualify as 'cold-pressed' or 'virgin'"
+      },
+      "description": "Methods specifically designed to extract oil from fresh (not dried) kernel while avoiding the heat/processing intensity of standard copra-based extraction, intended to better preserve flavor compounds and minor bioactive components",
+      "defects": "Inadequate process control in fermentation-based methods → inconsistent quality/flavor batch-to-batch; excess heat in any method → loses the 'virgin'/cold-processed quality distinction",
+      "fssaiImpact": "FSSAI's Virgin Coconut Oil standard (a distinct regulatory category from standard refined coconut oil) specifies both the source material (fresh kernel) and processing method constraints required for this labelling claim"
+    },
+    {
+      "step": "Refining (Standard/Commercial Coconut Oil Only — Virgin Oil Skips This Step)",
+      "icon": "🏭",
+      "specs": {
+        "Process": "Degumming, neutralization, bleaching, deodorization — similar general refining sequence to other vegetable oils, though coconut oil's stability means it requires somewhat less intensive deodorization than highly unsaturated oils",
+        "Note": "Virgin coconut oil, by regulatory definition, does NOT undergo this refining sequence — refining would disqualify it from 'virgin' labelling"
+      },
+      "description": "Standard refined coconut oil undergoes conventional refining to remove impurities/odor and achieve a neutral flavor profile suitable for general cooking use, while virgin coconut oil deliberately retains its natural, more pronounced coconut flavor and aroma by skipping this stage entirely",
+      "defects": "Applying refining to oil intended for 'virgin' labelling → regulatory mislabeling violation",
+      "fssaiImpact": "This is the key processing decision point determining whether a batch can legally be labeled 'Virgin Coconut Oil' versus standard 'Coconut Oil' under FSSAI's distinct standards for each category"
+    },
+    {
+      "step": "Packaging",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PET bottles, glass jars (premium/virgin grades), tin containers",
+        "Storage": "Room temperature acceptable given coconut oil's inherent stability; will naturally solidify below ~24°C, which is normal and reversible",
+        "Shelf Life": "18–24 months"
+      },
+      "description": "Coconut oil's packaging requirements are somewhat less stringent than for highly unsaturated oils given its inherent oxidative stability, though basic protection from contamination remains standard practice",
+      "defects": "No major coconut-oil-specific packaging defect beyond standard contamination-prevention practices applicable to all edible oils",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, batch number, MFG/EXP date; clear distinction between 'Virgin Coconut Oil' and standard 'Coconut Oil' labelling given their distinct regulatory standards"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk — coconut oil's processing (heat exposure during expelling/extraction) and inherent properties are not conducive to pathogen survival; aflatoxin carry-over risk exists if source copra was contaminated during drying, similar to the groundnut oil risk pathway"
+    ],
+    "spoilage": [
+      "Oxidative rancidity — notably SLOWER than most vegetable oils due to coconut oil's high saturated fat content (saturated fats are inherently more oxidation-resistant than unsaturated ones), giving coconut oil a genuinely longer practical shelf life than many other cooking oils",
+      "Hydrolytic rancidity if moisture contamination occurs"
+    ],
+    "storage": "Sealed container, room temperature is fine (coconut oil's high saturation makes it notably stable). Shelf life 18–24 months — longer than most vegetable oils due to its inherent oxidative stability. Natural solidification below ~24°C (a common observation, especially in cooler climates/seasons) is a normal physical property, not spoilage, and the oil returns to liquid form on gentle warming with no quality loss."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Cheaper oils (palm kernel oil specifically, since it has a somewhat similar — though not identical — fatty acid profile to coconut oil, making it a historically common adulterant) blended in without declaration",
+      "detection": "GC fatty acid profile analysis (palm kernel oil's profile, while broadly similar, differs in specific fatty acid ratios detectable by careful analysis); IV/SV deviation from the narrow coconut-oil-specific range",
+      "health": "Primarily economic fraud; palm kernel oil itself is not acutely toxic but the undeclared substitution misrepresents the product"
+    },
+    {
+      "adulterant": "Mineral oil adulteration (a more serious concern applicable across many edible oils, including coconut oil in some reported cases)",
+      "detection": "Mineral oil contamination tests (e.g. saponification — mineral oil is non-saponifiable, so an abnormally low effective SV after accounting for declared oil content can flag this; UV fluorescence and specific chromatographic methods for confirmation)",
+      "health": "Mineral oil is not metabolized as a normal dietary fat and certain mineral oil fractions are of toxicological concern (some are classified as possible carcinogens) — this is a genuine food-safety issue, not just an economic one, when detected"
+    }
+  ],
+  "storage": "Cool, dark, sealed",
+  "shelfLife": "24 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Edible Oils Schedule for Coconut Oil: IV 7–11, SV 251–264, AV max 0.2 (refined). Separate, distinct FSSAI standard exists specifically for 'Virgin Coconut Oil' requiring fresh-kernel (non-copra) sourcing and restricting the refining process. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 apply given copra's similar contamination-risk profile to other dried oilseed materials.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

@@ -1,0 +1,189 @@
+{
+  "id": "mustard_oil",
+  "slug": "mustard_oil",
+  "name": "Mustard Oil (Brassica juncea)",
+  "scientificName": "Brassica juncea (L.) Czern.",
+  "nova": 2,
+  "icon": "🫙",
+  "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop",
+  "origin": "India, Central Asia",
+  "category": "Edible Oils",
+  "subcategory": "edible_oils",
+  "overview": "Mustard oil is extracted from mustard seeds by expeller pressing or solvent extraction followed by refining. A NOVA 2 food — deeply processed but NO additives added. Contains characteristic allyl isothiocyanate (pungency), erucic acid (20–45%), and omega-3 ALA. Dominant cooking oil in North and East India.",
+  "nutrition": {
+    "moisture": 0.1,
+    "protein": 0,
+    "fat": 99.7,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "labValues": {
+    "moisture": 0.1,
+    "protein": 0,
+    "fat": 99.7,
+    "ash": 0,
+    "fibre": 0,
+    "carbs": 0
+  },
+  "qualityParameters": [
+    {
+      "name": "Iodine Value (IV)",
+      "fssai": "96–112 g I₂/100g",
+      "unit": "g I₂/100g fat",
+      "principle": "Measures degree of unsaturation (C=C bonds). Indicates fatty acid profile; high IV = high PUFA = prone to oxidation",
+      "method": "Wijs method: excess ICl + fat; back-titrate with 0.1N Na₂S₂O₃ (AOAC 920.159)",
+      "typical": "96–112 g I₂/100g"
+    },
+    {
+      "name": "Saponification Value (SV)",
+      "fssai": "170–184 mg KOH/g",
+      "unit": "mg KOH/g fat",
+      "principle": "Reflects average MW of fatty acids. Short-chain = high SV (coconut ~255). Long-chain = low SV. Identifies oil type.",
+      "method": "Reflux with alcoholic KOH; back-titrate with 0.5N HCl (AOAC 920.160)",
+      "typical": "174–178 mg KOH/g"
+    },
+    {
+      "name": "Acid Value (AV)",
+      "fssai": "Max 6 mg KOH/g",
+      "unit": "mg KOH/g fat",
+      "principle": "Free fatty acid content — indicator of hydrolytic rancidity from lipase activity",
+      "method": "Titrate with 0.1N KOH in ethanol; phenolphthalein endpoint (AOAC 940.28)",
+      "typical": "<2 (fresh), 4–6 (borderline)"
+    },
+    {
+      "name": "Peroxide Value (PV)",
+      "fssai": "Max 10 mEq/kg",
+      "unit": "mEq O₂/kg fat",
+      "principle": "Primary oxidation products (hydroperoxides). Indicates early-stage oxidative rancidity.",
+      "method": "Acetic acid/chloroform + KI → liberates I₂ → titrate with 0.01N Na₂S₂O₃ (AOAC 965.33)",
+      "typical": "<1 (fresh)"
+    },
+    {
+      "name": "Erucic Acid Content",
+      "fssai": "Max 5% in blended oils; natural mustard oil exempt but must be labeled",
+      "unit": "% of total fatty acids",
+      "principle": "Long-chain fatty acid (C22:1). At high intake, associated with cardiac lipidosis in animal studies. Regulatory concern for infant foods.",
+      "method": "GC-FID after methylation (AOCS Ce 1h-05)",
+      "typical": "40–50% (Indian mustard oil)"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Seed Cleaning",
+      "icon": "🌿",
+      "specs": {
+        "Equipment": "Vibrating screen, aspiration channel, destoner",
+        "Goal": "Remove dust, stones, immature seeds, weed seeds",
+        "Seed MC": "< 8% for efficient extraction"
+      },
+      "description": "Removal of impurities from mustard seeds before oil extraction",
+      "defects": "Argemone seeds → Epidemic Dropsy risk if not removed",
+      "fssaiImpact": "Argemone contamination = criminal offense under FSS Act"
+    },
+    {
+      "step": "Conditioning / Heating",
+      "icon": "🌡️",
+      "specs": {
+        "Temp": "60–70°C",
+        "Time": "15–20 min",
+        "Equipment": "Steam cooker/kettle",
+        "Purpose": "Rupture oil cells, enhance oil release, denature enzymes"
+      },
+      "description": "Mild heat conditioning to improve oil extraction efficiency",
+      "defects": "Overheating → degradation of glucosinolates, quality loss",
+      "fssaiImpact": "Temperature control prevents acrylamide formation"
+    },
+    {
+      "step": "Expeller / Screw Press Extraction",
+      "icon": "🔩",
+      "specs": {
+        "Pressure": "50–200 bar",
+        "Temp": "<60°C (cold press)",
+        "Cake Residual Oil": "6–10%",
+        "Equipment": "Continuous screw press (expeller)",
+        "Output": "Crude mustard oil (~30–35% yield from seed)"
+      },
+      "description": "Mechanical pressing of conditioned seeds to extract oil. Cold-pressed retains maximum phytochemicals and pungency (allyl isothiocyanate).",
+      "defects": "Insufficient pressure → low yield; excess heat → quality degradation",
+      "fssaiImpact": "Cold-pressed label requires <27°C extraction per FSSAI cold-pressed regulation"
+    },
+    {
+      "step": "Solvent Extraction (of press cake)",
+      "icon": "⚗️",
+      "specs": {
+        "Solvent": "Hexane (boiling range 60–70°C)",
+        "Residual Hexane": "< 1 ppm (FSSAI limit)",
+        "Equipment": "Counter-current extractor, desolventizer-toaster",
+        "Miscella Concentration": "25–30% oil"
+      },
+      "description": "Hexane extraction of remaining oil from press cake; solvent recovered by distillation. Combined with press oil for full yield.",
+      "defects": "Inadequate desolventization → hexane residues >1 ppm (non-compliant)",
+      "fssaiImpact": "Hexane residue limit: max 1 mg/kg in refined oil (FSSAI regulation)"
+    },
+    {
+      "step": "Refining (Degumming → Neutralization → Bleaching → Deodorization)",
+      "icon": "🏭",
+      "specs": {
+        "Degumming": "Water degumming at 60°C; removes phospholipids (gums)",
+        "Neutralization": "NaOH neutralization; removes Free Fatty Acids (FFA)",
+        "Bleaching": "Activated earth (1–2%) at 100°C; removes colour pigments",
+        "Deodorization": "Steam distillation at 240–260°C, 2–5 mmHg; removes volatile off-flavors"
+      },
+      "description": "Sequential removal of impurities to produce refined, bleached, deodorized (RBD) mustard oil with neutral taste and higher stability",
+      "defects": "Over-refining → nutrient loss; poor deodorization → rancid off-notes remaining",
+      "fssaiImpact": "Refined oils must meet AV <6, PV <10, IV 96-112 (FSSAI standards)"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PET bottles (1L, 5L), tin containers, HDPE pouches",
+        "Headspace Treatment": "Nitrogen flushing (prevents oxidation)",
+        "Storage": "<25°C, away from light and heat",
+        "Shelf Life": "12–18 months"
+      },
+      "description": "Filling under nitrogen atmosphere to minimize oxidative rancidity",
+      "defects": "Clear PET without UV protection → photooxidation and rancidity",
+      "fssaiImpact": "Label: FSSAI license, batch no., MFG/EXP, nutritional info (FSS Labelling Regs 2020)"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low risk — low aw (0.1), antimicrobial isothiocyanates",
+      "Mold growth only possible in emulsified forms or if water contamination occurs"
+    ],
+    "spoilage": [
+      "Lipase-producing bacteria from contaminated water",
+      "Yeasts in adulterated versions with added water"
+    ],
+    "storage": "Sealed containers away from light and heat. Store below 25°C in dark. Oxidative rancidity (PV >10) is primary deterioration mechanism. Shelf life: 12–18 months (properly sealed)."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Argemone mexicana oil (leads to Epidemic Dropsy)",
+      "detection": "Nitric acid test: add 1 mL conc. HNO₃ to 1 mL oil → yellow colour = sanguinarine positive. Confirmatory: paper chromatography",
+      "health": "FATAL — sanguinarine alkaloid causes bilateral pitting edema, retinal hemorrhage, cardiac failure, death. Epidemic Dropsy is a notifiable disease."
+    },
+    {
+      "adulterant": "Refined palm / soybean oil (cheap adulteration)",
+      "detection": "Unsaponifiable matter > 1.2%; GC fatty acid profile; Baudouin test for sesame (negative for pure mustard)",
+      "health": "Economic fraud; dilution of nutritional and functional properties; affects authentic regional cuisine"
+    }
+  ],
+  "storage": "Cool, dark, sealed",
+  "shelfLife": "12–18 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Edible Oils Schedule. IV: 96–112, SV: 170–184, AV: max 6, PV: max 10. Erucic acid limit in blended oils: max 5%. Argemone contamination: FSS Act 2006, Section 3(1)(zz) — absolute prohibition.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

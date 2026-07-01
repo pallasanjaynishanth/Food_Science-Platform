@@ -1,0 +1,147 @@
+{
+  "id": "urad_dal_deep",
+  "slug": "urad_dal_deep",
+  "name": "Urad Dal (Black Gram, Split)",
+  "scientificName": "Vigna mungo (L.) Hepper (split, de-husked)",
+  "nova": 1,
+  "icon": "🫘",
+  "image": "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop",
+  "origin": "Indian subcontinent (black gram is believed to have originated in India); split urad dal is distinctive for its central, essential role in South Indian fermented foods, since it is the specific legume component that combines with rice in the idli/dosa batter fermentation already covered in depth elsewhere on this platform.",
+  "category": "Pulses & Legumes",
+  "subcategory": null,
+  "overview": "Urad dal is a NOVA 1 pulse — whole black gram that has been de-husked and split via milling, with no substances added. Beyond its direct culinary use cooked as dal, it is functionally central to South Indian fermented foods (idli, dosa, vada) specifically because of its mucilaginous, protein-rich composition, which contributes the characteristic batter viscosity/structure and provides favorable substrate for the lactic acid bacteria and yeasts that drive fermentation — making this dal's specific compositional properties directly relevant to the fermentation science already discussed in this platform's Idli Batter profile.",
+  "nutrition": {
+    "moisture": 10.9,
+    "protein": 25.2,
+    "fat": 1.4,
+    "ash": 3.2,
+    "fibre": 1.2,
+    "carbs": 58.1
+  },
+  "labValues": {
+    "moisture": 10.9,
+    "protein": 25.2,
+    "fat": 1.4,
+    "ash": 3.2,
+    "fibre": 1.2,
+    "carbs": 58.1
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 12% (general pulse storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability",
+      "method": "Air oven method",
+      "typical": "10–12%"
+    },
+    {
+      "name": "Mucilage/Soluble Protein Content (Relevant to Fermentation Use)",
+      "fssai": "Not regulated; functionally important compositional characteristic",
+      "unit": "qualitative/relative assessment; specific soluble protein fraction quantifiable via standard protein extraction methods",
+      "principle": "Urad dal's relatively high soluble protein and mucilaginous polysaccharide content (compared to many other dals) is specifically what contributes the characteristic viscous, well-aerating quality to fermented batters like idli/dosa batter — this compositional characteristic is functionally central to its specific culinary role beyond simple nutritional composition",
+      "method": "Comparative grinding/batter-viscosity assessment (practical) or specific protein solubility fractionation (research context)",
+      "typical": "Notably higher mucilage contribution to batter texture compared to most other common dals, which is precisely why urad dal specifically (rather than other dals) is the traditional partner to rice in South Indian fermented batter preparations"
+    },
+    {
+      "name": "Protein Content",
+      "fssai": "Not regulated; key compositional indicator",
+      "unit": "%",
+      "principle": "Among the higher-protein common dals, contributing significantly to dietary protein intake",
+      "method": "Kjeldahl method",
+      "typical": "24–26%"
+    },
+    {
+      "name": "Splitting Uniformity",
+      "fssai": "Not regulated; quality grading parameter",
+      "unit": "% intact split pieces",
+      "principle": "Reflects milling quality, similar in principle to other split dals already discussed",
+      "method": "Sieve-based classification",
+      "typical": "Premium grades show high intact-piece proportion with characteristic white/cream cotyledon color once husk is removed"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cleaning of Whole Black Gram",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Sieves, aspirators, destoners",
+        "Goal": "Remove foreign matter and damaged/discolored grains before milling"
+      },
+      "description": "Pre-milling cleaning of the whole black gram raw material",
+      "defects": "Inadequate cleaning → foreign matter contamination in the milled product",
+      "fssaiImpact": "Primary physical-hazard control point for the milling process"
+    },
+    {
+      "step": "Dehusking & Splitting",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Roller mills or traditional milling equipment",
+        "Output": "Split, de-husked urad dal (revealing the characteristic white/cream cotyledon, in contrast to the dal's black outer husk) + husk/bran (by-product, animal feed use)"
+      },
+      "description": "Mechanical milling removing the distinctive black outer husk and splitting the cotyledon to reveal the pale interior",
+      "defects": "Excessive milling force → increased breakage",
+      "fssaiImpact": "Milling efficiency and resulting cotyledon quality directly affect both general culinary use and the specific fermentation-performance characteristics relevant to this dal's South Indian culinary applications"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Color uniformity (pale, clean cotyledon preferred), size, broken-percentage classification",
+        "Equipment": "Manual and mechanical sorting"
+      },
+      "description": "Sorting into market grades based on visual quality characteristics",
+      "defects": "Inadequate grading → inconsistent quality, potentially affecting downstream fermentation performance for buyers using this dal in batter preparations",
+      "fssaiImpact": "Grading underlies market pricing; quality is particularly relevant to commercial idli/dosa batter producers who depend on consistent fermentation performance"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PP/jute bags (bulk), retail pouches",
+        "Storage": "Cool, dry, airtight, <12% moisture",
+        "Shelf Life": "9–12 months under good conditions"
+      },
+      "description": "Final packaging and storage for market distribution",
+      "defects": "Poor storage → mold risk and potential degradation of the fermentation-relevant compositional properties discussed above",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus risk under inadequate moisture control, consistent with the general legume storage risk category"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold) above safe moisture thresholds",
+      "Insect infestation in poorly sealed storage"
+    ],
+    "storage": "Cool, dry, airtight storage at <12% moisture. Shelf life 9–12 months under good conditions. Note that urad dal's fermentation-relevant compositional properties (mucilage, soluble protein) are best preserved with good storage practice, since degraded/aged dal can show measurably reduced fermentation/batter performance even before reaching outright spoilage."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Unauthorized synthetic whitening/bleaching to enhance the dal's pale color appearance",
+      "detection": "Visual inspection for unnatural uniformity; chemical residue testing for bleaching agents if suspected",
+      "health": "Unauthorized bleaching agent residues carry potential irritant/toxicity concern and represent a regulatory violation when detected"
+    },
+    {
+      "adulterant": "Mixing of lower-quality or aged stock into premium lots",
+      "detection": "Visual/quality assessment; batter-fermentation-performance testing can reveal quality issues specifically relevant to this dal's fermentation-use case",
+      "health": "Primarily an economic/quality fraud concern; significantly aged or poor-quality urad dal can also underperform in fermentation applications, a quality rather than safety issue but practically significant for this dal's primary use case"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "12 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Pulses and Legumes Schedule. Unauthorized synthetic colorants/bleaching agents strictly prohibited under FSS Act 2006. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

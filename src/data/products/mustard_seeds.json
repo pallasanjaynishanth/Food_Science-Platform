@@ -1,0 +1,154 @@
+{
+  "id": "mustard_seeds",
+  "slug": "mustard_seeds",
+  "name": "Mustard Seeds (Whole)",
+  "scientificName": "Brassica juncea (L.) Czern. (primary Indian mustard species; B. nigra and B. alba/Sinapis alba are related species used regionally/globally)",
+  "nova": 1,
+  "icon": "🟡",
+  "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&auto=format&fit=crop",
+  "origin": "Central Asia/Himalayan foothills region; mustard cultivation in India has ancient roots, with the seed serving dual roles as both a whole spice (tempering/seasoning) and the raw material for mustard oil, the dominant cooking oil across much of North and East India",
+  "category": "Spices & Condiments",
+  "subcategory": null,
+  "overview": "Whole mustard seeds are a NOVA 1 spice and oilseed, harvested and dried with no substances added — distinct in this platform from the already-covered Mustard Oil (the extracted/processed NOVA 2 product made from these seeds). The seed's characteristic pungency comes from glucosinolates (notably sinigrin), which are hydrolyzed by the enzyme myrosinase upon tissue damage (crushing, chewing, or hot oil tempering) to release allyl isothiocyanate — the compound responsible for mustard's sharp, characteristic aroma and flavor, in a chemical mechanism notably similar in principle to garlic's allicin formation discussed elsewhere on this platform.",
+  "nutrition": {
+    "moisture": 6,
+    "protein": 25.3,
+    "fat": 39.7,
+    "ash": 4.8,
+    "fibre": 11,
+    "carbs": 13.2
+  },
+  "labValues": {
+    "moisture": 6,
+    "protein": 25.3,
+    "fat": 39.7,
+    "ash": 4.8,
+    "fibre": 11,
+    "carbs": 13.2
+  },
+  "qualityParameters": [
+    {
+      "name": "Oil Content",
+      "fssai": "Not regulated as a mandatory limit for whole seed; relevant for oil-extraction-grade selection",
+      "unit": "%",
+      "principle": "Oil content (typically 35-40%) is the basis for mustard seed's major use as an oilseed crop, alongside its direct use as a whole spice — this dual-use nature distinguishes it from purely culinary spices",
+      "method": "Soxhlet extraction or NMR-based rapid testing",
+      "typical": "35–40%"
+    },
+    {
+      "name": "Glucosinolate (Sinigrin) Content",
+      "fssai": "Not specifically capped under a single FSSAI number for whole seed; relevant pungency/quality indicator",
+      "unit": "µmol/g",
+      "principle": "Sinigrin is the primary glucosinolate responsible for mustard's characteristic pungency upon hydrolysis by myrosinase — content varies by variety and growing conditions and directly determines the pungency intensity experienced when seeds are crushed/tempered",
+      "method": "HPLC quantification of intact glucosinolates",
+      "typical": "Variable by variety; Brassica juncea (Indian mustard) generally shows higher pungency-compound content than some related Brassica species"
+    },
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 8–10% for safe storage (general oilseed storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability and rancidity/mold risk, particularly relevant given the seed's substantial oil content",
+      "method": "Air oven method",
+      "typical": "6–8% (well-dried, properly stored seed)"
+    },
+    {
+      "name": "Erucic Acid Content (Relevant to the Oil Fraction)",
+      "fssai": "Not capped for whole seed sold as a spice (distinct from the blended-oil context where this limit applies, as covered in the Mustard Oil profile)",
+      "unit": "% of total fatty acids in the seed oil",
+      "principle": "The same erucic acid consideration discussed in the separate Mustard Oil deep-dive profile originates in this seed's oil composition — relevant context connecting the raw material to its downstream processed product",
+      "method": "GC-FID fatty acid profile analysis",
+      "typical": "40–50% of total fatty acids (Indian mustard varieties), consistent with the figures already documented in this platform's Mustard Oil profile"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🌾",
+      "specs": {
+        "Maturity Indicator": "Pod (siliqua) color change to yellow-brown and seed rattle within the pod when shaken",
+        "Equipment": "Combine harvester or traditional cutting/threshing methods depending on scale",
+        "Timing": "Harvest timing balances avoiding pod shattering/seed loss (if too late) against incomplete maturity (if too early)"
+      },
+      "description": "Harvesting at the correct maturity window is important given mustard pods' tendency to shatter and drop seed if left too long past maturity, a genuine yield-loss consideration distinct from many other crops",
+      "defects": "Delayed harvest → significant seed loss from pod shattering in the field; premature harvest → underdeveloped seed with lower oil content and quality",
+      "fssaiImpact": "No formal regulatory standard; harvest timing is purely a yield/quality-driven agronomic consideration"
+    },
+    {
+      "step": "Threshing & Cleaning",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Mechanical threshers, vibrating screens, aspiration channels for cleaning",
+        "Critical Control Point": "This is the key stage for Argemone seed removal — careful cleaning/sorting at this point is the practical food-safety control given the contamination risk discussed above"
+      },
+      "description": "Separation of seed from pod/plant material followed by cleaning to remove foreign matter, with particular attention to foreign seed contamination given the documented Argemone risk",
+      "defects": "Inadequate Argemone seed removal at this stage → contamination risk carries forward into both whole-seed spice sale and any subsequent oil extraction",
+      "fssaiImpact": "This cleaning stage is arguably the single most important food-safety control point for mustard seed/oil products, more fundamental than downstream oil-testing alone"
+    },
+    {
+      "step": "Drying",
+      "icon": "☀️",
+      "specs": {
+        "Method": "Sun-drying (traditional, common for smallholder production) or mechanical drying at larger operations",
+        "Target Moisture": "6–8%"
+      },
+      "description": "Reducing seed moisture to a storage-stable level, important given the seed's substantial oil content's susceptibility to both mold (at high moisture) and oxidative rancidity development over time",
+      "defects": "Inadequate drying → mold risk during storage; this risk parallels the general oilseed storage-stability concern documented elsewhere on this platform",
+      "fssaiImpact": "Proper drying supports both quality retention and basic microbiological safety during storage"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Equipment": "Sieves, density separators, optical sorters at larger operations",
+        "Criteria": "Seed size/uniformity, color, oil-content-correlated density characteristics, foreign matter removal"
+      },
+      "description": "Sorting into quality grades relevant to both direct whole-seed spice sale and oil-extraction-grade classification",
+      "defects": "Inadequate grading → inconsistent quality reaching either the spice market or oil-extraction processing stream",
+      "fssaiImpact": "Grading underlies trade classification for this dual-purpose (spice and oilseed) crop"
+    },
+    {
+      "step": "Packaging (for Whole Seed Spice Sale)",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PP/jute bags (bulk), retail pouches/jars for whole seed sold as a tempering spice",
+        "Storage": "Cool, dry, airtight, away from light",
+        "Shelf Life": "12–18 months (whole seed, properly stored)"
+      },
+      "description": "Final packaging for the whole-seed spice market, distinct from the seed destined for oil extraction (which follows the separate processing chain already documented in this platform's Mustard Oil profile)",
+      "defects": "Inadequate moisture-barrier packaging → both mold risk and accelerated oxidative quality decline given the seed's substantial oil content",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date for retail spice product"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Very low direct risk for the whole, properly dried seed given low moisture/water activity; aflatoxin risk theoretically possible under poor storage conditions, though less prominently documented for mustard seed specifically compared to groundnut"
+    ],
+    "spoilage": [
+      "Oxidative rancidity of the substantial oil content if stored improperly (heat, light, moisture exposure)",
+      "Insect infestation in poorly sealed storage"
+    ],
+    "storage": "Cool, dry, airtight, away from light. RH <65%. Whole mustard seed stores well for 12–18 months under good conditions, with oxidative rancidity of the oil fraction (rather than microbial spoilage) being the primary practical quality-loss mechanism over extended storage, similar in principle to other oilseeds covered on this platform."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Argemone mexicana seeds mixed into mustard seed lots — the same fundamental contamination risk already covered in depth in this platform's Mustard Oil profile, but originating at the raw-seed stage before oil extraction even occurs",
+      "detection": "Visual/physical seed differentiation (Argemone seeds differ somewhat in size/texture from mustard, though careful sorting is needed); the definitive nitric acid (sanguinarine) test is typically applied to the extracted oil rather than whole seed, making proper seed-cleaning before oil extraction the practical control point",
+      "health": "Same severe risk as documented for mustard oil — Epidemic Dropsy from sanguinarine alkaloid contamination; this underscores that seed-cleaning at the raw material stage (rather than only relying on downstream oil testing) is a meaningful, additional food-safety control point"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "12–18 months",
+  "fssai": {
+    "reference": "FSSAI FSS (Food Products Standards) Regulations 2011 — Spices Schedule (whole mustard seed as a spice). Argemone contamination control is a critical food-safety concern shared with this platform's Mustard Oil profile — absolute prohibition under FSS Act 2006, with seed-stage cleaning being a meaningful additional control point beyond downstream oil testing alone.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

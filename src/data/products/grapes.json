@@ -1,0 +1,161 @@
+{
+  "id": "grapes",
+  "slug": "grapes",
+  "name": "Grapes",
+  "scientificName": "Vitis vinifera L.",
+  "nova": 1,
+  "icon": "🍇",
+  "image": "https://images.unsplash.com/photo-1599819177626-b65bdab35d4c?w=600&auto=format&fit=crop",
+  "origin": "Caucasus/Near East region; grape cultivation in India is significantly concentrated in Maharashtra (particularly Nashik, often called India's wine capital), which produces the large majority of the country's table and wine grape crop",
+  "category": "Fruits",
+  "subcategory": "temperate",
+  "overview": "Grapes are a NOVA 1 fruit, harvested and graded with no substances added. Unlike many fruits, grapes are non-climacteric — meaning they do NOT continue ripening meaningfully after harvest (unlike climacteric fruits such as mango, banana, or tomato already covered on this platform) — which has a direct, important practical implication: grapes must be harvested at full ripeness/sweetness since they will not improve in sugar content or flavor after picking, making harvest-timing judgment notably more consequential and less forgiving than for climacteric fruits that can be picked underripe and ripen further in transit.",
+  "nutrition": {
+    "moisture": 81.8,
+    "protein": 0.7,
+    "fat": 0.2,
+    "ash": 0.5,
+    "fibre": 0.9,
+    "carbs": 16.3
+  },
+  "labValues": {
+    "moisture": 81.8,
+    "protein": 0.7,
+    "fat": 0.2,
+    "ash": 0.5,
+    "fibre": 0.9,
+    "carbs": 16.3
+  },
+  "qualityParameters": [
+    {
+      "name": "Total Soluble Solids (TSS/Brix)",
+      "fssai": "Not regulated for table grapes; key harvest-readiness indicator given the fruit's non-climacteric nature",
+      "unit": "°Brix",
+      "principle": "Since grapes do not continue accumulating sugar after harvest (unlike climacteric fruits), TSS at harvest time essentially determines the final sweetness the consumer will experience — there is no 'ripening in transit' safety margin, making this measurement particularly critical for harvest-timing decisions",
+      "method": "Refractometer on expressed juice",
+      "typical": "16–20°Brix at harvest for good table-grape quality, varying by variety"
+    },
+    {
+      "name": "Titratable Acidity",
+      "fssai": "Not regulated for table grapes; quality/balance indicator alongside TSS",
+      "unit": "% as tartaric acid (grapes' characteristic dominant organic acid)",
+      "principle": "The TSS-to-acid ratio (sugar-acid balance) is a key determinant of perceived flavor quality — grapes harvested too early show high acidity relative to sugar (tart/sour), while properly mature fruit shows a balanced ratio",
+      "method": "Titration with 0.1N NaOH",
+      "typical": "0.5–0.8% as tartaric acid at proper harvest maturity"
+    },
+    {
+      "name": "Berry Firmness",
+      "fssai": "Not regulated; quality/storage-life indicator",
+      "unit": "kgf or qualitative assessment",
+      "principle": "Firm, crisp berries indicate good quality and storage potential; softening indicates over-ripeness or progressing quality decline",
+      "method": "Hand-feel assessment or instrumental firmness testing",
+      "typical": "Firm, crisp texture in good-quality fresh grapes"
+    },
+    {
+      "name": "Sulphur Dioxide (SO₂) Residue — Relevant to Export/Extended Storage Treatment",
+      "fssai": "Max limits apply under FSS (Contaminants, Toxins & Residues) Regulations 2011 for SO₂-treated grapes",
+      "unit": "mg/kg",
+      "principle": "Some commercial table grape storage/export operations use SO₂ pad/sachet treatment specifically to control Botrytis cinerea (grey mold), grapes' most significant post-harvest disease — this is a permitted, controlled-level treatment distinct from any uncontrolled/excessive use",
+      "method": "Monier-Williams distillation-titration method",
+      "typical": "Should be below FSSAI permitted limits; relevant primarily to export-grade or extended-storage grapes rather than typical immediate domestic-market fruit"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Harvesting",
+      "icon": "🍇",
+      "specs": {
+        "Maturity Indicator": "TSS/Brix testing and visual/taste assessment — critical given grapes' non-climacteric nature meaning there is no post-harvest ripening safety margin",
+        "Equipment": "Hand-picking with care to avoid berry damage and excessive handling of the bunch",
+        "Timing": "Must coincide precisely with optimal ripeness since delayed harvest risks over-ripeness/quality decline in the field while early harvest yields permanently under-sweet fruit"
+      },
+      "description": "Harvest timing is unusually consequential for this specific fruit given its non-climacteric ripening pattern — unlike mango or banana (already covered on this platform), which can be picked underripe and will continue developing sweetness, grapes offer no such margin for error",
+      "defects": "Premature harvest → permanently under-sweet, tart fruit with no opportunity for correction; delayed harvest → over-ripeness, increased disease susceptibility, and berry splitting/drop",
+      "fssaiImpact": "No formal regulatory standard; this non-climacteric harvest-timing principle is a fundamental post-harvest physiology consideration distinguishing grape handling from many other common fruits already covered on this platform"
+    },
+    {
+      "step": "Field Pre-cooling",
+      "icon": "❄️",
+      "specs": {
+        "Method": "Forced-air cooling promptly after harvest to remove field heat",
+        "Target": "Rapid reduction toward the eventual storage temperature range"
+      },
+      "description": "Prompt cooling slows respiration and disease development (particularly relevant given Botrytis's temperature-sensitive growth) immediately after harvest",
+      "defects": "Delayed cooling → accelerated quality decline and increased disease development risk before the fruit even reaches storage",
+      "fssaiImpact": "Cold-chain promptness is a major determinant of eventual storage success for this disease-susceptible fruit"
+    },
+    {
+      "step": "Sorting & Grading",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Berry size, color uniformity, bunch presentation, absence of damage/disease",
+        "Equipment": "Manual sorting (predominant) or mechanical grading at larger export-oriented operations",
+        "Grades": "Size and visual-quality based per Agmark and export-quality standards"
+      },
+      "description": "Sorting into market grades, with disease-affected bunches removed given Botrytis's tendency to spread rapidly to adjacent healthy bunches if not segregated",
+      "defects": "Including disease-affected bunches in bulk storage → significant spoilage spread risk to the broader stored lot",
+      "fssaiImpact": "Agmark and export-quality grading standards apply, the latter particularly relevant given grapes' significant role in Indian fresh fruit exports from Maharashtra"
+    },
+    {
+      "step": "SO₂ Treatment (For Extended Storage/Export)",
+      "icon": "🧪",
+      "specs": {
+        "Method": "SO₂-generating pads or sachets placed with packed grapes, releasing controlled, low-level sulfur dioxide gas over the storage period",
+        "Purpose": "Specifically control Botrytis cinerea development during extended cold storage and export transit — this is the standard, widely-used commercial practice for extending table grape storage/shelf life beyond what cold storage alone would achieve"
+      },
+      "description": "A specialized, food-safety-regulated treatment specifically developed to address grapes' particular Botrytis susceptibility during extended storage — distinct from treatments used on most other fruits on this platform, reflecting grapes' specific spoilage-risk profile",
+      "defects": "Excessive SO₂ exposure → residue levels exceeding permitted limits and potential off-flavor/bleaching effects on the fruit; inadequate treatment → insufficient Botrytis control for extended storage",
+      "fssaiImpact": "SO₂ residue limits under FSS (Contaminants, Toxins & Residues) Regulations 2011 specifically apply to this treatment; sulfite-sensitive individuals represent a recognized allergen/sensitivity consideration relevant to this specific treatment"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "Perforated plastic clamshells or bags within corrugated cartons (export/premium retail), simpler crates for domestic/local market",
+        "Storage Temp": "-1 to 0°C, 90–95% RH",
+        "Shelf Life": "4–8 weeks (cold storage with SO₂ treatment); 1–2 weeks (without SO₂ treatment)"
+      },
+      "description": "Packaging and storage specifically optimized for this disease-susceptible, non-climacteric fruit, with SO₂ treatment representing the key differentiator enabling extended storage/export viability",
+      "defects": "Inadequate cold-chain maintenance → accelerated Botrytis development and quality loss, particularly consequential given this fruit's specific disease-susceptibility profile",
+      "fssaiImpact": "FSSAI labelling and SO₂ residue compliance are particularly relevant regulatory considerations for export-grade and extended-storage table grapes from India's significant Maharashtra-centered grape industry"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Generally lower documented direct pathogen-outbreak association compared to some other fresh produce categories, though standard fresh-produce contamination pathways (irrigation water, soil contact) remain applicable in principle"
+    ],
+    "spoilage": [
+      "Botrytis cinerea (grey mold — the single most significant post-harvest disease for table grapes, capable of spreading rapidly between berries in a bunch under humid storage conditions, which is precisely why SO₂ treatment is so widely used specifically for this crop)",
+      "Rhizopus stolonifer and other secondary rot organisms, particularly on berries with any mechanical damage",
+      "Natural berry drop/shatter from the stem (rachis) — not microbial, but a common post-harvest quality issue affecting bunch presentation"
+    ],
+    "storage": "-1 to 0°C, 90–95% RH for extended storage — among the lowest optimal storage temperatures of common fresh fruits, just above freezing, which significantly slows both Botrytis development and general quality decline. Shelf life 4–8 weeks under proper cold storage with SO₂ treatment for extended/export storage; considerably shorter (1-2 weeks) without SO₂ treatment given Botrytis's tendency to spread rapidly through a bunch once established on even one berry."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Excessive or improperly-timed pesticide/fungicide residue, given grapes' susceptibility to various pests and diseases (notably Botrytis cinerea) often prompting intensive spray programs, particularly for export-oriented production",
+      "detection": "Multi-residue GC-MS/LC-MS pesticide screening",
+      "health": "Regulated under FSS (Contaminants, Toxins & Residues) Regulations 2011 MRLs; this is a genuinely significant practical consideration for export-grade Indian grapes given stringent international MRL requirements in destination markets"
+    },
+    {
+      "adulterant": "Excessive/non-compliant SO₂ treatment beyond permitted limits in stored/exported grapes",
+      "detection": "Monier-Williams testing against FSSAI permitted maximums",
+      "health": "Within permitted limits, SO₂ treatment is considered safe; exceeding limits raises sulfite-sensitivity concerns for susceptible individuals (a recognized food allergen/sensitivity category) and represents a regulatory violation"
+    }
+  ],
+  "storage": "0–2°C, 90–95% RH",
+  "shelfLife": "2–4 weeks",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Fresh Fruits Schedule. SO₂ residue limits under FSS (Contaminants, Toxins & Residues) Regulations 2011, specifically relevant given grapes' standard commercial SO₂ treatment practice for extended storage. Pesticide MRLs under the same regulation, particularly significant for export-grade grapes given stringent destination-market requirements. Agmark and export-quality grading standards apply.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1599819177626-b65bdab35d4c?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}

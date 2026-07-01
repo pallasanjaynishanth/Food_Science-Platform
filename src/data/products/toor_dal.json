@@ -1,0 +1,158 @@
+{
+  "id": "toor_dal",
+  "slug": "toor_dal",
+  "name": "Toor Dal (Arhar, Split)",
+  "scientificName": "Cajanus cajan (L.) Millsp. (split, de-husked)",
+  "nova": 1,
+  "icon": "🫘",
+  "image": "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop",
+  "origin": "Indian subcontinent (pigeon pea is believed to have been domesticated in India); toor dal (split pigeon pea) is among the most widely consumed dals in India, forming the base of staple preparations like sambar across South India and dal preparations nationally",
+  "category": "Pulses & Legumes",
+  "subcategory": "dals",
+  "overview": "Toor dal is a NOVA 1 pulse — whole pigeon pea (toor/arhar) that has been de-husked and split via milling, with no substances added, distinguishing it as a mechanically-processed derivative of the whole legume rather than an ingredient or fermented product. A distinctive processing consideration for this specific dal is its notably oily seed coat/surface characteristic, which has historically led to a particular adulteration concern involving unauthorized application of mineral oil to enhance shine — a long-documented, specific issue for this dal that has received particular regulatory attention.",
+  "nutrition": {
+    "moisture": 11.4,
+    "protein": 22.3,
+    "fat": 1.7,
+    "ash": 3.8,
+    "fibre": 1.5,
+    "carbs": 57.6
+  },
+  "labValues": {
+    "moisture": 11.4,
+    "protein": 22.3,
+    "fat": 1.7,
+    "ash": 3.8,
+    "fibre": 1.5,
+    "carbs": 57.6
+  },
+  "qualityParameters": [
+    {
+      "name": "Moisture Content",
+      "fssai": "Max 12% (general pulse storage guidance)",
+      "unit": "%",
+      "principle": "Controls storage stability and mold risk",
+      "method": "Air oven method",
+      "typical": "10–12%"
+    },
+    {
+      "name": "Splitting Uniformity",
+      "fssai": "Not regulated; quality grading parameter",
+      "unit": "% intact split pieces versus broken/powder",
+      "principle": "Reflects milling quality and efficiency, similar in principle to the grading consideration already discussed for chana dal",
+      "method": "Sieve-based classification",
+      "typical": "Premium grades show high intact-piece proportion"
+    },
+    {
+      "name": "Surface Oil/Shine (Natural vs. Adulterated)",
+      "fssai": "Specifically relevant given toor dal's documented mineral-oil adulteration history; unauthorized non-food-grade oil application is prohibited",
+      "unit": "qualitative visual assessment + chemical testing if suspected",
+      "principle": "Toor dal naturally has a somewhat more lustrous/oily surface appearance than some other dals even without any added treatment — this natural characteristic has historically been exploited by unscrupulous traders applying additional (sometimes non-food-grade mineral) oil to make older or lower-quality stock appear more attractive, a recognized, specific adulteration pattern for this particular dal",
+      "method": "Visual inspection combined with chemical extraction/identification testing when mineral oil adulteration is suspected",
+      "typical": "Natural surface characteristic should not be confused with deliberately added oil treatment; the latter requires chemical testing to confirm"
+    },
+    {
+      "name": "Protein Content",
+      "fssai": "Not regulated; key compositional indicator",
+      "unit": "%",
+      "principle": "Reflects the dal's significant protein contribution to Indian dietary patterns",
+      "method": "Kjeldahl method",
+      "typical": "21–23%"
+    }
+  ],
+  "processingFlow": [
+    {
+      "step": "Cleaning of Whole Pigeon Pea",
+      "icon": "🧹",
+      "specs": {
+        "Equipment": "Sieves, aspirators, destoners",
+        "Goal": "Remove foreign matter and damaged/discolored peas before milling"
+      },
+      "description": "Pre-milling cleaning of the whole pigeon pea raw material",
+      "defects": "Inadequate cleaning → foreign matter or stone contamination in the milled product",
+      "fssaiImpact": "Primary physical-hazard control point for the dal-milling process"
+    },
+    {
+      "step": "Conditioning",
+      "icon": "💧",
+      "specs": {
+        "Method": "Edible oil and moisture conditioning to soften the husk for splitting, similar in principle to the chana dal conditioning step already documented on this platform",
+        "Time": "Several hours of conditioning period"
+      },
+      "description": "Traditional conditioning treatment to loosen husk attachment and improve splitting efficiency — using legitimate, food-grade edible oil as a processing aid, distinct from the illegitimate mineral-oil adulteration practice noted above",
+      "defects": "Inadequate conditioning → poor husk separation and increased breakage during milling",
+      "fssaiImpact": "This step's use of legitimate food-grade oil (as a small-quantity processing aid) should not be confused with the much larger-quantity, non-food-grade mineral oil application that constitutes the adulteration concern specific to this dal"
+    },
+    {
+      "step": "Dehusking & Splitting",
+      "icon": "⚙️",
+      "specs": {
+        "Equipment": "Roller mills or traditional milling equipment",
+        "Output": "Split, de-husked toor dal + husk/bran (by-product, animal feed use)"
+      },
+      "description": "Mechanical milling removing the husk and splitting the cotyledon into the familiar dal form",
+      "defects": "Excessive milling force → increased breakage/powder yield",
+      "fssaiImpact": "Milling efficiency determines premium versus lower-grade product recovery"
+    },
+    {
+      "step": "Grading & Sorting",
+      "icon": "⚖️",
+      "specs": {
+        "Criteria": "Size uniformity, color, broken-percentage classification, and — given the documented adulteration history — visual screening for suspicious excessive shine/oiliness",
+        "Equipment": "Manual and mechanical sorting"
+      },
+      "description": "Sorting into market grades, with quality screening for this specific dal appropriately including attention to the documented mineral-oil adulteration risk pattern",
+      "defects": "Inadequate screening → adulterated product reaching market undetected",
+      "fssaiImpact": "Given the documented history, market surveillance/testing for this specific adulterant is a recognized area of regulatory attention for toor dal"
+    },
+    {
+      "step": "Packaging & Storage",
+      "icon": "📦",
+      "specs": {
+        "Packaging": "PP/jute bags (bulk), retail pouches",
+        "Storage": "Cool, dry, airtight, <12% moisture",
+        "Shelf Life": "9–12 months under good conditions"
+      },
+      "description": "Final packaging and storage for market distribution",
+      "defects": "Poor storage → mold risk and insect infestation, a notably common practical concern for this widely-stored, high-volume dal",
+      "fssaiImpact": "FSSAI labelling: FSSAI license, MFG/packing date"
+    }
+  ],
+  "microbiology": {
+    "pathogens": [
+      "Aflatoxin-producing Aspergillus flavus/parasiticus risk under inadequate moisture control, consistent with the general legume storage risk category"
+    ],
+    "spoilage": [
+      "Aspergillus and Penicillium spp. (mold) above safe moisture thresholds",
+      "Insect infestation (pulse beetles, a notably common practical concern for toor dal specifically given its widespread, large-volume storage in Indian markets) in poorly sealed/managed storage"
+    ],
+    "storage": "Cool, dry, airtight storage at <12% moisture. Shelf life 9–12 months under good conditions."
+  },
+  "adulteration": [
+    {
+      "adulterant": "Mineral oil application to enhance shine/appearance — a long-documented, specific adulteration concern particularly associated with toor dal given its naturally somewhat lustrous surface characteristic that traders have historically exploited to disguise older stock",
+      "detection": "Visual inspection for excessive/unnatural shine; chemical extraction and identification of mineral oil if present (mineral oil is non-saponifiable and chemically distinguishable from any legitimate edible oil that might be used as a processing aid)",
+      "health": "Mineral oil is not metabolized as a normal dietary fat and carries genuine toxicological concern with chronic exposure (certain mineral oil fractions are of particular concern) — this is one of the more well-documented, serious adulteration issues specifically associated with this dal, not merely a generic or theoretical concern"
+    },
+    {
+      "adulterant": "Unauthorized synthetic coloring to enhance the dal's characteristic yellow color",
+      "detection": "Chemical/chromatographic dye testing",
+      "health": "Unauthorized synthetic colorants carry toxicity/allergy risk and represent a clear regulatory violation when detected"
+    }
+  ],
+  "storage": "Cool, dry, airtight",
+  "shelfLife": "9–12 months",
+  "fssai": {
+    "reference": "FSSAI FSS Act 2006 — Pulses and Legumes Schedule. Mineral oil adulteration is a specifically documented, recognized concern for toor dal given its natural surface characteristics — subject to ongoing regulatory market surveillance attention. Unauthorized synthetic colorants strictly prohibited under FSS Act 2006. Aflatoxin limits under FSS (Contaminants, Toxins & Residues) Regulations 2011.",
+    "note": "Subject to FSS Act 2006 fresh food provisions; pesticide/contaminant MRLs apply under FSS (Contaminants, Toxins & Residues) Regulations 2011."
+  },
+  "references": [],
+  "keywords": [],
+  "tags": [],
+  "images": [
+    "https://images.unsplash.com/photo-1612257999691-7b9c8c5b9c1f?w=600&auto=format&fit=crop"
+  ],
+  "isByproduct": false,
+  "source": "legacy-migration",
+  "schemaVersion": 1
+}
