@@ -33,6 +33,10 @@ const QuizRoute         = lazy(() => import("../pages/OtherRoutes.jsx").then(m =
 const FlashcardsRoute   = lazy(() => import("../pages/OtherRoutes.jsx").then(m => ({ default: m.FlashcardsRoute })));
 const FSSAIRoute        = lazy(() => import("../pages/OtherRoutes.jsx").then(m => ({ default: m.FSSAIRoute })));
 
+// Admin is fully isolated — zero admin JS appears in the public bundle.
+// Visiting /admin for the first time fetches the admin chunk on demand.
+const AdminApp = lazy(() => import("../admin/AdminApp.jsx"));
+
 // ─── ROUTE WRAPPER ────────────────────────────────────────────────────────────
 // Each route gets its own ErrorBoundary so a crash in one page doesn't
 // unmount the nav shell or other routes.
@@ -69,6 +73,15 @@ export function AppRoutes() {
       <Route path="/quiz"         element={<Page><QuizRoute /></Page>} />
       <Route path="/flashcards"   element={<Page><FlashcardsRoute /></Page>} />
       <Route path="/fssai"        element={<Page><FSSAIRoute /></Page>} />
+
+      {/* Admin — entirely separate bundle, zero cost to public visitors */}
+      <Route path="/admin/*" element={
+        <ErrorBoundary>
+          <Suspense fallback={<PageSkeleton cards={4} />}>
+            <AdminApp />
+          </Suspense>
+        </ErrorBoundary>
+      } />
 
       {/* 404 catch-all */}
       <Route path="*" element={<NotFound />} />
